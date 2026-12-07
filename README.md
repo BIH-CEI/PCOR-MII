@@ -6,26 +6,25 @@ stellt die im PCOR-MII-Projekt benötigten **FHIR Questionnaires** bereit und er
 
 - **Veröffentlichter IG:** https://bih-cei.github.io/PCOR-MII/
 - **Betreuung:** [BIH – Core Unit eHealth & Interoperability (CEI)](https://www.bihealth.org/) an der [Charité](https://www.charite.de/)
-- **Lizenz:** CC-BY-4.0 · **FHIR-Version:** 4.0.1 (R4) · **Status:** draft (v0.1.0)
+- **Lizenz:** CC-BY-4.0 · **FHIR-Version:** 4.0.1 (R4) · **Status:** active (v1.0.0)
 
-> **Aktueller Stand (2026-06-04):** Grundgerüst steht und ist live deployed. Die konkreten
-> Questionnaires werden noch nicht geliefert — wir warten auf die Festlegung, **welche** Fragebögen
-> aus dem MII-PRO-Modul übernommen werden. Siehe [docs/decisions.md](docs/decisions.md).
+> **Aktueller Stand (2026-12-07):** Release 1.0.0. Drei Use Cases (PSS, AN, NTx) mit
+> Manifesten (CRMI-Manifest-Library), 25 eigene Questionnaires und die Batterie-Bögen aus dem
+> MII-PRO-Modul. Änderungen siehe [Release-Notes](https://bih-cei.github.io/PCOR-MII/Release-Notes.html).
 
 ## Questionnaire-Strategie
 
-Die Questionnaires werden **nicht** neu geschrieben, sondern aus dem bereits spezifizierten
-**MII-PRO-Modul** übernommen:
+Was das **MII-PRO-Modul** spezifiziert, wird nicht neu geschrieben, sondern referenziert oder per
+`Questionnaire.derivedFrom` abgeleitet. Eigene Questionnaires gibt es nur für Bögen, die das Modul
+nicht führt.
 
 | | |
 |---|---|
 | Paket | `de.medizininformatikinitiative.kerndatensatz.pros` |
-| Version | 2026.3.0 (FHIR 4.0.1) |
+| Version | 2027.0.0-ballot.2 (FHIR 4.0.1) |
 | IG | https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_PRO/ |
 
-Sobald die Auswahl feststeht, wird das Modul als Dependency in `sushi-config.yaml` eingetragen und
-die benötigten Fragebögen entweder direkt referenziert oder per `Questionnaire.derivedFrom`
-abgeleitet. Details und Begründung in [docs/decisions.md](docs/decisions.md).
+Details und Begründungen in den [Designentscheidungen](https://bih-cei.github.io/PCOR-MII/Designentscheidungen.html).
 
 Die fachliche Auswahl-/Mapping-Referenz ist die Datei `MASTER_3EntitiesOverview.xlsx` (liegt eine
 Ebene oberhalb dieses Repos, nicht eingecheckt) — ein PRO-Daten-Dictionary über die Entitäten

@@ -2,7 +2,15 @@
 
 Pre-built HAPI FHIR Server mit **MII PRO-Modul 2027.0.0-ballot.2** und **PCOR-MII** vorinstalliert. Kein Cold-Start, kein Online-Package-Download zur Laufzeit.
 
-## Quick Start (lokal)
+## Quick Start
+
+Fertiges Image (nur `linux/amd64`; auf Apple Silicon mit `--platform linux/amd64`):
+
+```bash
+docker run -p 8097:8080 ghcr.io/bih-cei/pcor-mii-fhir-server:1.0.0
+```
+
+Selbst bauen:
 
 ```bash
 cd docker/
@@ -18,9 +26,9 @@ Dann erreichbar unter:
 
 | Package | Version | Quelle |
 |---------|---------|--------|
-| `de.medizininformatikinitiative.kerndatensatz.pros` | 2027.0.0-ballot.2 | Simplifier (Build-Time-Download) |
+| `de.medizininformatikinitiative.kerndatensatz.pros` | 2027.0.0-ballot.2 | versionierte Publikation des Moduls (Build-Time-Download) |
 | `hl7.fhir.uv.sdc` | 4.0.0 | über MII PRO als Dependency |
-| `pcor-mii` | 0.9.0 | aus diesem Repo (FSH → SUSHI → in den Container) |
+| `pcor-mii` | 1.0.0 | aus diesem Repo (FSH → SUSHI → in den Container) |
 
 Konkrete Ressourcen ad-hoc anzeigen:
 - `GET /fhir/Questionnaire?_summary=true` — alle Questionnaires
@@ -33,6 +41,12 @@ Bei jedem Push auf `main` wird das Image gebaut und nach GitHub Container Regist
 - `ghcr.io/bih-cei/pcor-mii-fhir-server:latest` (main)
 - `ghcr.io/bih-cei/pcor-mii-fhir-server:vX.Y.Z` (bei Tags)
 - `ghcr.io/bih-cei/pcor-mii-fhir-server:main-<sha>` (jeder main-Commit)
+
+## Tests
+
+Dieselben Prüfungen laufen in der CI (Smoke-Test im PR) und lokal: `scripts/container-checks.sh [BASE_URL]` prüft einen laufenden Container — erreichbar, PRO- und PCOR-MII-Questionnaires geladen, Suche funktioniert, alle eigenen Beispielantworten per `$validate` ohne Fehler, eine Negativprobe wird abgelehnt.
+
+Lokal ohne Image-Build (z. B. wenn Docker Hub hängt): `scripts/container-local.sh` baut die Pakete auf dem Host wie das `Dockerfile`, mountet sie in das HAPI-Basis-Image, startet es auf Port 8097 und ruft die Prüfungen auf; mit `--keep` bleibt der Server danach laufen.
 
 ## Validierung gegen den laufenden Server
 
@@ -48,7 +62,7 @@ Erwartet: `OperationOutcome` mit issue-severity `information` (alle drei PCOR-MI
 
 ### MII PRO Version bumpen
 
-`docker-compose.yml`: `args.MII_PRO_VERSION` setzen + neu builden.
+`MII_PRO_VERSION` im `Dockerfile` (bzw. `args` in `docker-compose.yml`) **und** `version` unter `implementationguides.mii-pro` in `application.yaml` setzen, dann neu builden. Beide Stellen müssen übereinstimmen.
 
 ### HAPI-Konfig
 
@@ -59,6 +73,9 @@ Erwartet: `OperationOutcome` mit issue-severity `information` (alle drei PCOR-MI
 In `application.yaml` einen Postgres/MySQL-Datasource-Block ergänzen und entsprechenden Service in `docker-compose.yml` aufnehmen.
 
 ## Limitations
+
+- **Nur Ressourcen mit `status = active`** — HAPI übernimmt aus Paketen keine `draft`-Ressourcen. Seit 1.0.0 sind alle PCOR-MII-Questionnaires `active`; vom MII-PRO-Modul fehlen die dort noch als `draft` geführten Bögen (z. B. die vollständige PROMIS Global Health).
+- **Kein Terminologieserver** — LOINC- und SNOMED-Codes werden nicht gegen das Codesystem geprüft (Warnung „codeSystem … is not supported“); Codes aus den Antwortoptionen der Questionnaires und aus den eigenen CodeSystems schon.
 
 - **Kein Auth** — Pilot-Setup. Für produktive Daten muss mindestens HTTPS + Basic Auth oder OIDC ergänzt werden.
 - **H2 in-memory DB** — Restarts löschen alle Daten. Für Persistence externe DB anbinden.

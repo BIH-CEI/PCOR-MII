@@ -22,18 +22,56 @@ hapi:
     auto_create_placeholder_reference_targets: true
     default_pretty_print: true
 
-    # Implementation Guides: vorinstalliert via lokaler Tarballs (kein Online-Download zur Bootzeit)
+    # Implementation Guides: vorinstalliert via lokaler Tarballs (kein Online-Download zur Bootzeit).
+    # Der Schlüssel heißt packageUrl, nicht url: mit url ignoriert HAPI den Tarball und sucht in der
+    # Registry, findet pcor-mii dort nicht und bricht den Start ab (HAPI-1301).
+    # installResourceTypes: ohne die Liste speichert HAPI nur Terminologie und Profile, keine
+    # Questionnaires — dann kann $validate eine Antwort nicht gegen ihren Fragebogen prüfen.
     implementationguides:
+      # Abhängigkeiten nur in den Package-Cache (STORE_ONLY): der Validator löst daraus Profile
+      # und Extensions auf, gespeichert werden sie nicht. Müssen vor dem PRO-Modul stehen.
+      isik:
+        packageUrl: file:///opt/hapi/packages/deps/de.gematik.isik-6.0.0.tgz
+        name: de.gematik.isik
+        version: 6.0.0
+        installMode: STORE_ONLY
+      extensions:
+        packageUrl: file:///opt/hapi/packages/deps/hl7.fhir.uv.extensions.r4-5.2.0.tgz
+        name: hl7.fhir.uv.extensions.r4
+        version: 5.2.0
+        installMode: STORE_ONLY
+      basisprofil:
+        packageUrl: file:///opt/hapi/packages/deps/de.basisprofil.r4-1.6.0.tgz
+        name: de.basisprofil.r4
+        version: 1.6.0
+        installMode: STORE_ONLY
+      mii-meta:
+        packageUrl: file:///opt/hapi/packages/deps/de.medizininformatikinitiative.kerndatensatz.meta-2027.0.0-ballot.tgz
+        name: de.medizininformatikinitiative.kerndatensatz.meta
+        version: 2027.0.0-ballot
+        installMode: STORE_ONLY
+      crmi:
+        packageUrl: file:///opt/hapi/packages/deps/hl7.fhir.uv.crmi-2.0.0.tgz
+        name: hl7.fhir.uv.crmi
+        version: 2.0.0
+        installMode: STORE_ONLY
+      sdc:
+        packageUrl: file:///opt/hapi/packages/deps/hl7.fhir.uv.sdc-4.0.0.tgz
+        name: hl7.fhir.uv.sdc
+        version: 4.0.0
+        installMode: STORE_ONLY
       mii-pro:
-        url: file:///opt/hapi/packages/mii-pro.tgz
+        packageUrl: file:///opt/hapi/packages/mii-pro.tgz
         name: de.medizininformatikinitiative.kerndatensatz.pros
         version: 2027.0.0-ballot.2
         installMode: STORE_AND_INSTALL
+        installResourceTypes: [NamingSystem, CodeSystem, ValueSet, StructureDefinition, ConceptMap, SearchParameter, Questionnaire, Library]
       pcor-mii:
-        url: file:///opt/hapi/packages/pcor-mii.tgz
+        packageUrl: file:///opt/hapi/packages/pcor-mii.tgz
         name: pcor-mii
-        version: 0.9.0
+        version: 1.0.0
         installMode: STORE_AND_INSTALL
+        installResourceTypes: [NamingSystem, CodeSystem, ValueSet, StructureDefinition, ConceptMap, SearchParameter, Questionnaire, Library]
 
     # Terminology
     terminology:
@@ -50,7 +88,9 @@ hapi:
         refuse_to_fetch_third_party_urls: false
         fhir_version: R4
 
-    # Validation auf POST/PUT — strikt, aber nicht blockend (warnings only)
+    # Validierung über $validate. requests_enabled prüft zusätzlich jedes POST/PUT.
+    # responses_enabled bleibt aus: sonst validiert HAPI auch seine eigenen Suchergebnisse,
+    # und eine Suche scheitert, sobald ein Profil oder eine Extension unbekannt ist.
     validation:
       requests_enabled: true
-      responses_enabled: true
+      responses_enabled: false

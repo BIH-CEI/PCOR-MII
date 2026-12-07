@@ -21,7 +21,7 @@
 //   "Verstorbenenspende").
 //
 // RECHTELAGE: Standortitems der MHH, in der DIZ-Implementierungsliste nicht geführt; keine
-//   dokumentierte Freigabe (Muster UKHD-Zusatzitems). status = draft, experimental = true.
+//   dokumentierte Freigabe (Muster UKHD-Zusatzitems). status = active, experimental = false (Entscheidung 2026-12-07, Freigabe des Wortlauts weiter offen).
 // ─────────────────────────────────────────────────────────────────────────────
 
 CodeSystem: MhiNtxSpendeartCS
@@ -29,9 +29,10 @@ Id: mhi-ntx-spendeart
 Title: "MHI-NTx Spendeart (Codes)"
 Description: "Art der erhaltenen Nierenspende (`MHH_DON`): Lebendspende oder Verstorbenenspende. Nominal, Dictionary-Codes 1–2."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendeart"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #1 "Lebendspende"
 * #2 "Verstorbenenspende"
@@ -41,13 +42,14 @@ Id: mhi-ntx-spendeart-vs
 Title: "MHI-NTx Spendeart"
 Description: "Art der erhaltenen Nierenspende (`MHH_DON`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mhi-ntx-spendeart-vs"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system MhiNtxSpendeartCS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendeart|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendeart|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendeart"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "Lebendspende"
@@ -63,9 +65,10 @@ Id: mhi-ntx-spendernieren
 Title: "MHI-NTx Anzahl Spendernieren (Codes)"
 Description: "Die wievielte Spenderniere aktuell (`MHH_PRIOR_TX`): eine, zwei, drei, mehr als drei. Ordinal; `itemWeight` = Dictionary-Code = Anzahl bis drei, Stufe 4 offen nach oben."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendernieren"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -89,13 +92,14 @@ Id: mhi-ntx-spendernieren-vs
 Title: "MHI-NTx Anzahl Spendernieren"
 Description: "Die wievielte Spenderniere aktuell (`MHH_PRIOR_TX`), `itemWeight` 1–4."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mhi-ntx-spendernieren-vs"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system MhiNtxSpendernierenCS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendernieren|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendernieren|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendernieren"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "eine"
@@ -124,8 +128,8 @@ Description: "Ergänzung zur Medical History für Empfänger einer Nierentranspl
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#mhi-ntx "MHI-NTx — Transplantationsanamnese"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-11-05"
 * publisher = "BIH-CEI"

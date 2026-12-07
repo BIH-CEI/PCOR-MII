@@ -283,7 +283,7 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/DEM|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/DEM|1.0.0",
         "_questionnaire": {
           "extension": [
             {
@@ -626,7 +626,7 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/MHI|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/MHI|1.0.0",
         "_questionnaire": {
           "extension": [
             {
@@ -831,7 +831,7 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/OPDSFK|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/OPDSFK|1.0.0",
         "status": "completed",
         "subject": {
           "reference": "Patient/pcor-mii-exa-patient-pss"
@@ -884,7 +884,7 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/GSLTPAQ|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/GSLTPAQ|1.0.0",
         "status": "completed",
         "subject": {
           "reference": "Patient/pcor-mii-exa-patient-pss"
@@ -929,7 +929,7 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/EXPECT|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/EXPECT|1.0.0",
         "status": "completed",
         "subject": {
           "reference": "Patient/pcor-mii-exa-patient-pss"
@@ -958,7 +958,7 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/IPQS|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/IPQS|1.0.0",
         "status": "completed",
         "subject": {
           "reference": "Patient/pcor-mii-exa-patient-pss"
@@ -1016,7 +1016,7 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/WAI|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/WAI|1.0.0",
         "status": "completed",
         "subject": {
           "reference": "Patient/pcor-mii-exa-patient-pss"
@@ -1085,12 +1085,57 @@
           }
         ],
         "language": "de-DE",
-        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PHQPANIK|0.9.0",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PHQPANIK|1.0.0",
         "status": "completed",
         "subject": {
           "reference": "Patient/pcor-mii-exa-patient-pss"
         },
         "authored": "2026-06-25T12:05:00+02:00"
+      }
+    },
+    {
+      "fullUrl": "https://bih-cei.github.io/PCOR-MII/QuestionnaireResponse/PROMISGHResponse",
+      "resource": {
+        "resourceType": "QuestionnaireResponse",
+        "id": "PROMISGHResponse",
+        "meta": {
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response"
+          ]
+        },
+        "item": [
+          {
+            "answer": [
+              {
+                "valueCoding": {
+                  "code": "LA8968-5",
+                  "system": "http://loinc.org",
+                  "display": "Fair"
+                }
+              }
+            ],
+            "linkId": "Global01"
+          },
+          {
+            "answer": [
+              {
+                "valueCoding": {
+                  "code": "LA8967-7",
+                  "system": "http://loinc.org",
+                  "display": "Good"
+                }
+              }
+            ],
+            "linkId": "Global02"
+          }
+        ],
+        "language": "de-DE",
+        "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PROMISGH|1.0.0",
+        "status": "completed",
+        "subject": {
+          "reference": "Patient/pcor-mii-exa-patient-pss"
+        },
+        "authored": "2026-06-25T10:05:00+02:00"
       }
     },
     {

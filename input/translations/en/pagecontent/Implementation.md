@@ -33,7 +33,7 @@ This keeps every captured answer unambiguously attached to its question, includi
     ]
   },
   "language": "de-DE",
-  "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PHQPANIK|0.9.0",
+  "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PHQPANIK|1.0.0",
   "status": "completed",
   "subject": { "reference": "Patient/pcor-mii-exa-patient-pss" },
   "authored": "2026-06-25T12:05:00+02:00",
@@ -65,7 +65,7 @@ They are worth reading before writing a mapper, because both cost time when disc
 
 **Item order is normative.** A `QuestionnaireResponse` must list its items in the order of the `Questionnaire`. Grouping them by subscale — which reads more naturally — is rejected by the validator with *"structural error: elements in the wrong order"*. SUSHI does not catch this; it only surfaces during validation. Some instruments make the point explicitly: the official ERQ form instructs that item order must not be changed, because items 1 and 3 define the terms "positive emotion" and "negative emotion" for everything that follows.
 
-**Pin the questionnaire version.** Every PCOR-MII response references its questionnaire as a versioned canonical (`…/Questionnaire/ERQ6|0.9.0`). Without the pin it is not possible to tell from a response which wording the person was actually shown — and with instruments that carry several language layers, or that are item subsets, that is precisely the information an analysis needs.
+**Pin the questionnaire version.** Every PCOR-MII response references its questionnaire as a versioned canonical (`…/Questionnaire/ERQ6|1.0.0`). Without the pin it is not possible to tell from a response which wording the person was actually shown — and with instruments that carry several language layers, or that are item subsets, that is precisely the information an analysis needs.
 
 ### Validation
 

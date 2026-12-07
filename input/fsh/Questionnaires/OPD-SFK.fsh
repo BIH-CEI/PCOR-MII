@@ -50,8 +50,9 @@ Id: opd-sfk-antwort
 Title: "OPD-SFK Antwortskala (Codes)"
 Description: "5-stufige Antwortskala des OPD-SFK (0 = trifft gar nicht zu ... 4 = trifft völlig zu). itemWeight-Property je Konzept für SDC-Summenscoring via .weight()."
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiCodeSystem
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -78,12 +79,13 @@ Id: opd-sfk-antwort-vs
 Title: "OPD-SFK Antwortskala"
 Description: "5-stufige Antwortskala des OPD-SFK (0 = trifft gar nicht zu ... 4 = trifft völlig zu)."
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiValueSet
+* ^status = #active
+* ^experimental = false
 * include codes from system OpdSfkAntwortCS
 * ^expansion.timestamp = "2026-09-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort"
 * ^expansion.contains[=].code = #trifft-gar-nicht-zu
 * ^expansion.contains[=].display = "Trifft gar nicht zu"
@@ -114,8 +116,8 @@ Description: "OPD-Strukturfragebogen Kurzform (OPD-SFK): 12 Items, 5-stufige Ska
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#opd-sfk "OPD-SFK"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-01"
 * publisher = "BIH-CEI"

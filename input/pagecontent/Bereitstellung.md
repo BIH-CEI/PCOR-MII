@@ -18,17 +18,19 @@ Vorgebauter HAPI FHIR Server mit MII PRO + PCOR-MII pre-loaded. Best für: Bundl
 
 ```mermaid
 flowchart LR
-    SIMPLIFIER[("Simplifier")] -->|"mii-pro@2027.0.0-ballot.2"| HAPI
+    PUB[("MII-PRO-Publikation")] -->|"mii-pro@2027.0.0-ballot.2"| HAPI
     REPO[("PCOR-MII Repo")] -->|"als Package"| HAPI
     HAPI_BASE["hapiproject/hapi:v8.12.0"] --> HAPI["PCOR-MII Container<br/>localhost:8097"]
     HAPI -->|"$validate, GET Questionnaire?…"| CLIENT["Implementierer"]
 
     style HAPI fill:#ffe1e1
-    style SIMPLIFIER fill:#e1f5ff
+    style PUB fill:#e1f5ff
     style REPO fill:#e1f5ff
 ```
 
 ```bash
+docker run -p 8097:8080 ghcr.io/bih-cei/pcor-mii-fhir-server:1.0.0   # fertiges Image (linux/amd64)
+# oder selbst bauen:
 docker compose -f docker/docker-compose.yml up --build
 curl http://localhost:8097/fhir/Questionnaire?_summary=true            # alle Definitionen
 curl http://localhost:8097/fhir/Questionnaire?url=…/mii-qst-pro-promis-16   # gezielt
@@ -52,7 +54,7 @@ dependencies:
   hl7.fhir.uv.sdc: 4.0.0
 ```
 
-PCOR-MII selbst liegt in **keinem Package-Register**; das Package jeder Veröffentlichung gibt es als `package.tgz` auf dem IG (`https://bih-cei.github.io/PCOR-MII/package.tgz`) (entpacken nach `~/.fhir/packages/pcor-mii#<version>/package/`). Das MII-PRO-Modul erscheint nach jedem Release zuerst als `package.tgz` seiner [formalen Publikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/package.tgz) und erst danach im Register — 2027.0.0-ballot.2 ist dort noch nicht angekommen; die CI dieses IG installiert es deshalb aus der Publikation.
+PCOR-MII selbst liegt in **keinem Package-Register**; das Package jeder Veröffentlichung gibt es als `package.tgz` auf dem IG (`https://bih-cei.github.io/PCOR-MII/package.tgz`) (entpacken nach `~/.fhir/packages/pcor-mii#<version>/package/`). Das MII-PRO-Modul erscheint nach jedem Release zuerst als versioniertes `package.tgz` seiner [formalen Publikation](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot.2/package.tgz) und danach in den Registern; 2027.0.0-ballot.2 liegt inzwischen auf packages.fhir.org und auf dem HL7-Register packages2.fhir.org. Fehlt eine gepinnte Version noch in den Registern, holt die CI dieses IG sie aus der versionierten Publikation — so bleibt der Build unabhängig von Simplifier.
 
 ### 3. Direkter Repo-Zugriff (für Scripting, Doku-Tools)
 

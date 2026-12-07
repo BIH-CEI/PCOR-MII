@@ -7,8 +7,9 @@
 #   3) hapi         → finale Runtime mit gemounteten MII PRO + PCOR-MII Packages
 #
 # Pre-loaded packages (im Build):
-#   - de.medizininformatikinitiative.kerndatensatz.pros  (MII PRO-Modul, von Simplifier)
-#   - hl7.fhir.uv.sdc                                    (Structured Data Capture)
+#   - de.medizininformatikinitiative.kerndatensatz.pros  (MII PRO-Modul, versionierte Publikation)
+#   - Abhängigkeiten des PRO-Moduls (ISiK, Extensions, Basisprofil, MII Meta, CRMI, SDC),
+#     nur für den Validator (STORE_ONLY), aus packages2.fhir.org
 #   - pcor-mii                                           (lokal aus diesem Repo)
 #
 # Kein Cold-Start IG-Download, kein Terminology-Bootstrap zur Laufzeit.
@@ -51,10 +52,24 @@ RUN cd /build/package && \
 # Tarball bauen (übliches NPM-Package-Format: alles unter package/ in tarball)
 RUN cd /build && tar -czf /pcor-mii.tgz package/
 
-# MII PRO aus Simplifier ziehen
+# MII PRO aus der versionierten Publikation des Moduls ziehen (wie buildIG.yml),
+# nicht von Simplifier. Die Version muss zu docker/application.yaml passen.
 ARG MII_PRO_VERSION=2027.0.0-ballot.2
-RUN curl -L --fail "https://packages.simplifier.net/de.medizininformatikinitiative.kerndatensatz.pros/${MII_PRO_VERSION}" \
+RUN curl -L --fail "https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/${MII_PRO_VERSION}/package.tgz" \
        -o /mii-pro.tgz
+
+# Abhängigkeiten des PRO-Moduls, die der Validator für Profile und Extensions braucht
+# (ISiK-Formulardaten, artifact-versionAlgorithm aus den Extensions, CRMI usw.).
+# Quelle: HL7-Registry packages2.fhir.org. Versionen = package.json des PRO-Moduls.
+RUN mkdir -p /deps && cd /deps && \
+    for p in de.gematik.isik/6.0.0 \
+             hl7.fhir.uv.extensions.r4/5.2.0 \
+             de.basisprofil.r4/1.6.0 \
+             de.medizininformatikinitiative.kerndatensatz.meta/2027.0.0-ballot \
+             hl7.fhir.uv.crmi/2.0.0 \
+             hl7.fhir.uv.sdc/4.0.0; do \
+      curl -L --fail "https://packages2.fhir.org/packages/$p" -o "$(echo $p | tr / -).tgz"; \
+    done
 
 # ─── Stage 3: HAPI Runtime ───────────────────────────────────────────────────
 FROM hapiproject/hapi:v8.12.0-1
@@ -62,6 +77,7 @@ FROM hapiproject/hapi:v8.12.0-1
 # Pre-load: Packages in HAPI's package cache mount
 COPY --from=package-build /pcor-mii.tgz   /opt/hapi/packages/pcor-mii.tgz
 COPY --from=package-build /mii-pro.tgz    /opt/hapi/packages/mii-pro.tgz
+COPY --from=package-build /deps/          /opt/hapi/packages/deps/
 
 # HAPI-Konfig
 COPY docker/application.yaml /opt/hapi/application.yaml

@@ -16,13 +16,11 @@
 //   inline mit itemWeight 5…1, Katalogcode promis-global-health). Dieser Bogen
 //   ist seitdem per derivedFrom als 2-Item-Zuschnitt davon ausgewiesen.
 //
-//   OFFEN (Entscheidung Maintainer, nicht Teil von 0.9.0):
-//   - linkIds: hier die Dictionary-Variablen Global01/Global02, upstream
-//     promis-global01/promis-global02. ADR-008 (Original-IDs der Langform)
-//     spräche für die Upstream-IDs — Breaking Change für Bestandsantworten.
-//   - Fortbestand: entfällt der lokale Bogen zugunsten der Upstream-Definition,
-//     erheben die Standorte 10 statt 2 Items — das entscheidet der
-//     Erhebungsplan, nicht die Technik.
+//   ENTSCHIEDEN 2026-12-07 (Maintainer): Der 2-Item-Bogen bleibt, die linkIds
+//   bleiben die Dictionary-Variablen Global01/Global02 (upstream
+//   promis-global01/02) — kein Breaking Change fuer Bestandsantworten. Die
+//   vollstaendige GH-10 bleibt im MII-PRO-Modul (finale Version 2027.0.0).
+//   scripts/check-promis-gh.py prueft Codes, Wortlaut und Skala gegen upstream.
 //
 // ABGRENZUNG Global07: Das dritte GHS-Einzelitem der Mastertabelle, Global07
 //   ("PROMIS Numeric Rating Scale - Pain Intensity 1a", LOINC 61583-1), ist hier
@@ -76,8 +74,9 @@ Id: promis-global-skala-5-vs
 Title: "PROMIS Global Health Antwortskala 5-stufig (Ausgezeichnet–Schlecht)"
 Description: "5-stufige Antwortskala der PROMIS-Global-Health-Items Global01 und Global02 (LOINC-Answerlist LL4280-5): 5 = Ausgezeichnet … 1 = Schlecht. Displays in der expansion sind die deutschen Formulierungen der validierten PROMIS-Übersetzung, die englischen LOINC-Displays als designation."
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiValueSet
+* ^status = #active
+* ^experimental = false
 * ^copyright = "LOINC® ist eingetragene Marke des Regenstrief Institute, Inc. LOINC-Codes und -Answerlists © Regenstrief Institute, Inc., Nutzung unter http://loinc.org/terms-of-use."
 * $LOINC#LA9206-9
 * $LOINC#LA13913-1
@@ -127,8 +126,8 @@ Description: "Die beiden in PCOR-MII erhobenen Einzelitems der PROMIS® Scale v1
 * derivedFrom = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-global-health|2027.0.0-ballot.2"
 * name = "PROMISGH"
 * insert Version
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-14"
 * publisher = "BIH-CEI"

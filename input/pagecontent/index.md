@@ -27,7 +27,7 @@ Dieser IG stellt einheitliche, interoperable Fragebögen bereit, mit denen patie
 3. **Beispiele** – drei Beispielpatient:innen, vier Termin-Bundles und alle Beispielantworten
 4. **Anwendung**, **Validierung**, **Bereitstellung** – vom Questionnaire zur Antwort, Prüfung und Bezug der Definitionen
 5. **Designentscheidungen** – die ADRs; **Rechtelage & offene Punkte** – Rechtelage aller Instrumente und alles, was noch auf Rückmeldung wartet
-6. **Release Notes** und **Kommende Änderungen** – Änderungshistorie und der Stand gegenüber dem MII-PRO-Modul 2027
+6. **Release Notes** – Änderungshistorie
 7. **Artefakte** – maschinenlesbare FHIR-Ressourcen (Questionnaires, ValueSets, CodeSysteme, Libraries, Beispiele)
 
 ### Kontakt

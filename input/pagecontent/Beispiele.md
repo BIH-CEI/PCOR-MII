@@ -1,4 +1,4 @@
-Diese Seite führt **alle Beispiele des IG an einer Stelle**: drei synthetische Beispielpatient:innen, vier Termin-Bundles und 45 Beispielantworten. Die Use-Case-Seiten [PSS](PSS.html), [AN](AN.html) und [NTx](NTx.html) verweisen hierher; die Tabellen dort nennen je Bogen die Beispielantwort, die ihn belegt.
+Diese Seite führt **alle Beispiele des IG an einer Stelle**: drei synthetische Beispielpatient:innen, vier Termin-Bundles, 46 Beispielantworten und drei generierte Testfälle. Die Use-Case-Seiten [PSS](PSS.html), [AN](AN.html) und [NTx](NTx.html) verweisen hierher; die Tabellen dort nennen je Bogen die Beispielantwort, die ihn belegt.
 
 Die Beispiele sind keine unverbundenen Testdaten, sondern **zusammenhängende Datensätze**: Jede Antwort gehört zu einer Person und einem Erhebungstermin, und die Antwortwerte sind aufeinander abgestimmt, nicht gewürfelt. Was zu einem Termin nicht erhoben wird, **fehlt** in dessen Bundle, statt leer dazustehen — so wird die `TIMING`-Spalte des Item Level Dictionary sichtbar, die in den Questionnaires bewusst nicht modelliert ist.
 
@@ -20,10 +20,10 @@ Je Erhebungstermin ein `Bundle` vom Typ `collection` mit der Patientenressource 
 |---|---|---|--:|---|
 | [AN — Initial](Bundle-pcor-mii-exa-bundle-an-initial.html) | AN | 18.06.2026 | 13 | DEM, MHI, die fünf AN-Instrumente und fünf UKHD-Zusatzbögen; UKHD-ND fehlt bewusst, weil keines seiner Items zum Initial-Termin erhoben wird |
 | [AN — Monitoring](Bundle-pcor-mii-exa-bundle-an-monitoring.html) | AN | 30.07.2026 | 10 | neun Verlaufsantworten sechs Wochen später, leicht gebessert, nicht remittiert: ERQ-6, EDE-Q6, ANSOCQ-2, SSUK-2, UKHD-PT (nur `bdkm16`), UKHD-CT, UKHD-LE, die **erste UKHD-ND-Antwort** und die metadata-only-Antwort zu UKHD-EDP. ACE, UKHD-ANB, UKHD-D und `bdkm15` sind Initial-Items und werden nicht wiederholt |
-| [PSS — Screening](Bundle-pcor-mii-exa-bundle-pss-screening.html) | PSS | 25.06.2026 | 21 | die vollständige PSS-Batterie: DEM, MHI, OPD-SFK, GSLTPAQ, EXPECT, IPQ-S, WAI und PHQ-D Panik-Block als PCOR-MII-Bögen plus zwölf Antworten auf MII-PRO-Questionnaires (PHQ-9, GAD-7, PHQ-15, SSD-12, WHODAS-12, EURONET-SOMA, WI-7, SCOFF, ISR-Z, PC-PTSD, PROMIS-16, PROMIS Cognitive Function). Der vollständige PHQ-9 ist beantwortet, weil der Screening-Termin ein Vor-Ort-Termin mit unmittelbarem Arztkontakt ist |
+| [PSS — Screening](Bundle-pcor-mii-exa-bundle-pss-screening.html) | PSS | 25.06.2026 | 22 | die vollständige PSS-Batterie: DEM, MHI, OPD-SFK, GSLTPAQ, EXPECT, IPQ-S, WAI, PHQ-D Panik-Block und PROMIS-GH als PCOR-MII-Bögen plus zwölf Antworten auf MII-PRO-Questionnaires (PHQ-9, GAD-7, PHQ-15, SSD-12, WHODAS-12, EURONET-SOMA, WI-7, SCOFF, ISR-Z, PC-PTSD, PROMIS-16, PROMIS Cognitive Function). Der vollständige PHQ-9 ist beantwortet, weil der Screening-Termin ein Vor-Ort-Termin mit unmittelbarem Arztkontakt ist |
 | [NTx — Erstbefragung](Bundle-pcor-mii-exa-bundle-ntx-erstbefragung.html) | NTx | 06.10.2026 | 5 | MHI-NTx (Screening), NTx-Verlaufsbefragung und die beiden **metadata-only-Antworten** zu BAASIS und MTSOSD-R59 (nur `linkId`s und Codes, kein Wortlaut) |
 
-Die Antworten auf MII-PRO-Questionnaires liegen als JSON unter `input/examples/` und referenzieren die Upstream-Canonicals mit Versionspin `|2027.0.0-ballot.2`; die Antworten auf PCOR-MII-Bögen sind FHIR-Shorthand-Instanzen mit Pin `|0.9.0`. Beide Formen stehen gleichberechtigt im Bundle.
+Die Antworten auf MII-PRO-Questionnaires liegen als JSON unter `input/examples/` und referenzieren die Upstream-Canonicals mit Versionspin `|2027.0.0-ballot.2`; die Antworten auf PCOR-MII-Bögen sind FHIR-Shorthand-Instanzen mit Pin `|1.0.0`. Beide Formen stehen gleichberechtigt im Bundle.
 
 ### Alle Beispielantworten
 
@@ -66,12 +66,13 @@ Die Spalte **Zeigt** nennt, was die Antwort über die bloße Gültigkeit hinaus 
 |---|---|---|
 | [DEMPSSResponse](QuestionnaireResponse-DEMPSSResponse.html) | [DEM](Questionnaire-DEM.html) | Soziodemographie des PSS-Patienten |
 | [MHIPSSResponse](QuestionnaireResponse-MHIPSSResponse.html) | [MHI](Questionnaire-MHI.html) | Vorgeschichte **ohne** die AN-Gruppe; Diagnose, Anthropometrie und Medikation der PSS-Geschichte |
-| [OPDSFKResponse](QuestionnaireResponse-OPDSFKResponse.html) | [OPDSFK](Questionnaire-OPDSFK.html) | zwölf Items, der berechnete Globalwert (Summe 26 von 48; bis 0.9.0 stand hier fälschlich ein Mittelwert) und die drei explorativen Subskalen (11, 8, 7) |
+| [OPDSFKResponse](QuestionnaireResponse-OPDSFKResponse.html) | [OPDSFK](Questionnaire-OPDSFK.html) | zwölf Items, der berechnete Globalwert (Summe 26 von 48; bis 1.0.0 stand hier fälschlich ein Mittelwert) und die drei explorativen Subskalen (11, 8, 7) |
 | [GSLTPAQResponse](QuestionnaireResponse-GSLTPAQResponse.html) | [GSLTPAQ](Questionnaire-GSLTPAQ.html) | Freizeitaktivität |
 | [EXPECTResponse](QuestionnaireResponse-EXPECTResponse.html) | [EXPECT](Questionnaire-EXPECT.html) | drei NRS-Werte zur Verlaufserwartung |
 | [IPQSResponse](QuestionnaireResponse-IPQSResponse.html) | [IPQS](Questionnaire-IPQS.html) | offene Ursachenfrage als Freitext |
 | [WAIResponse](QuestionnaireResponse-WAIResponse.html) | [WAI](Questionnaire-WAI.html) | Antwort auf den metadata-only-Bogen WAI (6/10) |
 | [PHQPANIKResponse](QuestionnaireResponse-PHQPANIKResponse.html) | [PHQPANIK](Questionnaire-PHQPANIK.html) | Panik-Block mit Sprungregel: `phq-phq3a` bejaht, damit sind die Folgeitems freigeschaltet und beantwortet (3b ja, 3c nein, 3d ja); der Auszug auf [Anwendung](Implementation.html) stammt hieraus |
+| [PROMISGHResponse](QuestionnaireResponse-PROMISGHResponse.html) | [PROMISGH](Questionnaire-PROMISGH.html) | Gesundheitszustand „Einigermaßen“, Lebensqualität „Gut“ — zwei verschiedene Werte, damit vertauschte Items auffallen; kein Score, weil GPH/GMH je vier Items der GH-10 brauchen |
 | [PHQ-9](QuestionnaireResponse-pcor-mii-exa-pss-phq-9-response.html) | MII PRO | vollständiger PHQ-9 (PHQ-8 = 9 plus Suizidalitäts-Item), zulässig nur am Vor-Ort-Termin |
 | [GAD-7](QuestionnaireResponse-pcor-mii-exa-pss-gad-7-response.html) | MII PRO | GAD-7 = 7 |
 | [PHQ-15](QuestionnaireResponse-pcor-mii-exa-pss-phq-15-response.html) | MII PRO | PHQ-15 = 12, Displays aus den deutschen Designations des Modul-CodeSystems |
@@ -95,6 +96,20 @@ Die Spalte **Zeigt** nennt, was die Antwort über die bloße Gültigkeit hinaus 
 | [MTSOSDR59Response](QuestionnaireResponse-MTSOSDR59Response.html) | [MTSOSDR59](Questionnaire-MTSOSDR59.html) | elf aufgetretene Symptome, Belastung nur dort; Tremor und Durchfall am belastendsten; keine Freitext-Symptome |
 
 Die Antworten zu BAASIS und MTSOSD-R59 tragen nur `linkId`s und Codes, keinen Wortlaut — genau so, wie Antworten auf lizenzierte Bögen im Austausch ankommen ([ADR-014](Designentscheidungen.html)).
+
+<a name="tests"></a>
+
+### Testfälle
+
+Für [PROMIS-GH](Questionnaire-PROMISGH.html) gibt es Tests nach dem Muster des MII-PRO-Moduls. Eine Fall-Datei (`scripts/data/test-cases/promis-gh-cases.json`) ist die einzige Quelle. Daraus erzeugt `scripts/generate-promis-gh-tests.py` drei Fixtures und den TestScript [promis-gh](TestScript-promis-gh.html).
+
+| Ebene | Was läuft | Wo |
+|---|---|---|
+| Definition | Der Zuschnitt gegen die GH-10 des MII-PRO-Moduls (`mii-qst-pro-promis-global-health`): `derivedFrom`-Pin, LOINC-Codes, deutscher Wortlaut, Antwortskala samt Reihenfolge und Gewichten, Testfälle und alle Beispielantworten | `scripts/check-promis-gh.py` (CI) |
+| Fixtures | Untergrenze, Obergrenze, asymmetrisch: [promis-gh-floor](QuestionnaireResponse-promis-gh-floor.html), [promis-gh-ceil](QuestionnaireResponse-promis-gh-ceil.html), [promis-gh-asym](QuestionnaireResponse-promis-gh-asym.html) | vom IG Publisher bei jedem Build validiert |
+| Server | Je Fall `$validate` ohne Fehler und `create` | [TestScript promis-gh](TestScript-promis-gh.html), lauffähig mit [AEGIS Touchstone](https://touchstone.aegis.net/) oder der [testscript-engine](https://github.com/fhir-crucible/testscript-engine); noch nicht in der CI |
+
+Einen Score gibt es nicht. Die Fall-Datei hält deshalb als Erwartung das Gewicht je Antwort aus der Upstream-Definition fest.
 
 ### Validierungsstand
 

@@ -68,8 +68,8 @@ Description: "Die vier Ja/Nein-Screeningfragen zu Angst- und Panikattacken des P
 * language = #en
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#phq-panik "PHQ-D Panik-Block"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-11-05"
 * publisher = "BIH-CEI"

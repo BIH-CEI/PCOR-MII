@@ -1,0 +1,29 @@
+{
+  "_comment": "Einzige Quelle der PROMIS-GH-Testfaelle. Daraus erzeugt scripts/generate-promis-gh-tests.py die Fixtures (QuestionnaireResponse-Beispiele) und den TestScript; scripts/check-promis-gh.py prueft die Faelle gegen die Upstream-Definition. PROMIS-GH hat keinen Score (GPH/GMH brauchen je vier Items der GH-10), deshalb steht als Erwartung das Upstream-itemWeight je Antwort statt eines Scores.",
+  "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PROMISGH",
+  "patient": "pcor-mii-exa-patient-pss",
+  "authored": "2026-06-25T10:00:00+02:00",
+  "cases": [
+    {
+      "id": "floor",
+      "title": "Untergrenze",
+      "description": "Beide Items am unteren Rand der Skala (Schlecht, LOINC Poor, Gewicht 1).",
+      "answers": {"Global01": "LA8969-3", "Global02": "LA8969-3"},
+      "expectedWeight": {"Global01": 1, "Global02": 1}
+    },
+    {
+      "id": "ceil",
+      "title": "Obergrenze",
+      "description": "Beide Items am oberen Rand der Skala (Ausgezeichnet, LOINC Excellent, Gewicht 5).",
+      "answers": {"Global01": "LA9206-9", "Global02": "LA9206-9"},
+      "expectedWeight": {"Global01": 5, "Global02": 5}
+    },
+    {
+      "id": "asym",
+      "title": "Asymmetrisch",
+      "description": "Verschiedene Werte je Item (Sehr gut / Einigermaßen), damit vertauschte Items oder verschobene Stufen auffallen.",
+      "answers": {"Global01": "LA13913-1", "Global02": "LA8968-5"},
+      "expectedWeight": {"Global01": 4, "Global02": 2}
+    }
+  ]
+}

@@ -40,8 +40,8 @@ Description: "Drei numerische Rating-Items (0-10) zur Erwartung an die kommenden
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#expect "EXPECT"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-02"
 * publisher = "BIH-CEI"

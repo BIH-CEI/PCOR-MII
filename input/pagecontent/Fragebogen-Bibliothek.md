@@ -50,7 +50,7 @@ Sortierung: erst die projektübergreifenden Sammelbögen, dann nach Use-Case-Bre
 
 ### Beispielpatienten und Bundles
 
-Drei synthetische Beispielpatient:innen (AN, PSS, NTx), vier Termin-Bundles und 45 Beispielantworten sind auf der Seite [Beispiele](Beispiele.html) beschrieben — mit Profil, Termin, Inhalt der Bundles und dem, was jede Antwort belegt. In den Tabellen oben steht je Bogen die zugehörige Beispielantwort.
+Drei synthetische Beispielpatient:innen (AN, PSS, NTx), vier Termin-Bundles und 46 Beispielantworten sind auf der Seite [Beispiele](Beispiele.html) beschrieben — mit Profil, Termin, Inhalt der Bundles und dem, was jede Antwort belegt. In den Tabellen oben steht je Bogen die zugehörige Beispielantwort.
 
 <a name="use-cases"></a>
 

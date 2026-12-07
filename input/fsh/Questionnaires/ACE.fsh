@@ -109,9 +109,10 @@ Id: ukhd-an-ereignishaeufigkeit
 Title: "UKHD-AN Ereignis einmalig oder wiederholt (Codes)"
 Description: "Einmaliges oder wiederholtes Ereignis (`traumaspecific1`, `traumaspecific3`, `traumaspecific5`), `itemWeight` 1–2. Die Displays sind Satzfragmente, die den Itemtext fortsetzen — so im Item Level Dictionary."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereignishaeufigkeit"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -129,13 +130,14 @@ Id: ukhd-an-ereignishaeufigkeit-vs
 Title: "UKHD-AN Ereignis einmalig oder wiederholt"
 Description: "Einmaliges oder wiederholtes Ereignis (`traumaspecific1`, `traumaspecific3`, `traumaspecific5`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-ereignishaeufigkeit-vs"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system UkhdAnEreignishaeufigkeitCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereignishaeufigkeit|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereignishaeufigkeit|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereignishaeufigkeit"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "um ein einmaliges"
@@ -154,9 +156,10 @@ Id: ukhd-an-ereigniszeitpunkt
 Title: "UKHD-AN Ereignis vor oder nach Beginn der Essstoerung (Codes)"
 Description: "Zeitliche Lage des Ereignisses relativ zu den ersten Anzeichen der Essstörung (`traumaspecific2`, `traumaspecific4`, `traumaspecific6`). Nominal — bewusst ohne `itemWeight`; Stufe 3 ist eine erhobene Nicht-Antwort."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereigniszeitpunkt"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #1 "vor den ersten Anzeichen der Essstörung"
 * #2 "nach den ersten Anzeichen der Essstörung"
@@ -167,13 +170,14 @@ Id: ukhd-an-ereigniszeitpunkt-vs
 Title: "UKHD-AN Ereignis vor oder nach Beginn der Essstoerung"
 Description: "Zeitliche Lage des Ereignisses relativ zu den ersten Anzeichen der Essstörung (`traumaspecific2`, `traumaspecific4`, `traumaspecific6`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-ereigniszeitpunkt-vs"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system UkhdAnEreigniszeitpunktCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereigniszeitpunkt|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereigniszeitpunkt|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereigniszeitpunkt"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "vor den ersten Anzeichen der Essstörung"
@@ -227,8 +231,8 @@ Description: "**PCOR-MII-spezifisches Komposit**, nicht der ACE allein: die erst
 // die deutsche ACE-D-Fassung hängt als translation daran; die sechs UKHD-CTT-Items sind deutsch.
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ace "ACE + Zeitangaben"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-23"
 * publisher = "BIH-CEI"

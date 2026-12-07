@@ -164,8 +164,9 @@ Id: ssuk-antwort
 Title: "SSUK Antwortskala (Codes)"
 Description: "5-stufige Häufigkeitsskala der SSUK (0 = nie ... 4 = immer). itemWeight-Property je Konzept. Jedes Item trägt in `item.code` seine PCOR-MII-Dictionary-Variable — das ist der PCOR-MII-Code des Items. Hier stimmt sie mit der Itemnummer überein."
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiCodeSystem
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -192,12 +193,13 @@ Id: ssuk-antwort-vs
 Title: "SSUK Antwortskala"
 Description: "5-stufige Häufigkeitsskala der SSUK (0 = nie ... 4 = immer)."
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiValueSet
+* ^status = #active
+* ^experimental = false
 * include codes from system SsukAntwortCS
 * ^expansion.timestamp = "2026-09-23T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ssuk-antwort|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ssuk-antwort|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ssuk-antwort"
 * ^expansion.contains[=].code = #0
 * ^expansion.contains[=].display = "nie"
@@ -225,8 +227,8 @@ Description: "Zwei Items aus den Skalen zur Sozialen Unterstützung bei Krankhei
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ssuk-2 "SSUK-2"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-23"
 * publisher = "BIH-CEI"

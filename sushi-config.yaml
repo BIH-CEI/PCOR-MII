@@ -8,11 +8,11 @@ canonical: https://bih-cei.github.io/PCOR-MII
 name: PCOR_MII
 title: PCOR-MII Implementation Guide
 # description: Example Implementation Guide for getting started with SUSHI
-status: draft # draft | active | retired | unknown
-version: 0.9.0
+status: active # draft | active | retired | unknown
+version: 1.0.0
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
-releaseLabel: draft
+releaseLabel: release
 license: CC-BY-4.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 language: de
 jurisdiction: urn:iso:std:iso:3166#DE "Germany" # https://www.hl7.org/fhir/valueset-jurisdiction.html
@@ -135,8 +135,6 @@ pages:
     title: Designentscheidungen
   Rechtelage.md:
     title: Rechtelage und offene Punkte
-  Kommende-Aenderungen.md:
-    title: Kommende Änderungen (2027 / SDC 4.0.0)
   Release-Notes.md:
     title: Release Notes
 
@@ -172,7 +170,6 @@ menu:
   Designentscheidungen: Designentscheidungen.html
   Rechtelage & offene Punkte: Rechtelage.html
   Release Notes: Release-Notes.html
-  Kommende Änderungen: Kommende-Aenderungen.html
   Artefakte: artifacts.html
 
 # ╭──────────────────────────────────────────SUSHI flags───────────────────────────────────────────╮

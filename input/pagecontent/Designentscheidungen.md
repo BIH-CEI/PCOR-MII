@@ -42,7 +42,7 @@ Entscheidungslog für den PCOR-MII IG — die Architektur-Entscheidungen (ADRs),
 
 **Regel.** Generische Ja/Nein-Antworten werden als SNOMED CT `373066001` (Yes) und `373067005` (No) kodiert, inline als `answerOption` über das RuleSet `JaNeinSnomed` (`input/fsh/rulesets/antwortskalen.fsh`), ohne hartkodierte deutsche Übersetzung, weil SNOMED CT die Designations selbst führt. Das ist die Empfehlung des Leitfadens *Best Practice bei der Implementierung und Spezifizierung mit HL7* (TC Terminologien, HL7 Deutschland / Interop Council), und das MII-PRO-Modul setzt sie seit 2026.6.0 so um (SCOFF, PC-PTSD, WI-7, SSD-12). Ein eigenes CodeSystem für Ja/Nein ist eine Doppelung standardisierter Terminologie.
 
-**Bestand.** Die sieben Bestandsbögen mit dem lokalen `dem-ja-nein` (CodeSystem `dem-antwort`) sind am 2026-11-10 für Release 0.9.0 migriert; das CodeSystem ist entfernt. „Nicht zutreffend“ und „Möchte ich nicht sagen“ sind als Level-0- bzw. Level-1-Konzepte derselben Empfehlung kodiert (`385432009`, `LA31066-6`), nicht als Projektcodes.
+**Bestand.** Die sieben Bestandsbögen mit dem lokalen `dem-ja-nein` (CodeSystem `dem-antwort`) sind am 2026-11-10 für Release 1.0.0 migriert; das CodeSystem ist entfernt. „Nicht zutreffend“ und „Möchte ich nicht sagen“ sind als Level-0- bzw. Level-1-Konzepte derselben Empfehlung kodiert (`385432009`, `LA31066-6`), nicht als Projektcodes.
 
 #### ✅ ADR-012 — Use-Case-spezifische Instrumente bleiben in PCOR-MII, auch wenn sie frei wären
 **Entschieden 2026-11-05 (Maintainer des MII-PRO-Moduls).** Anlass: Für den PHQ-D-Panik-Block und die drei NTx-Instrumente BAASIS, ABQ und MTSOSD-R59 lagen Entwürfe für das MII-PRO-Modul vor.

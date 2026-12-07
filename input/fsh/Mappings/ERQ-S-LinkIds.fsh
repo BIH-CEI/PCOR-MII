@@ -50,8 +50,9 @@ Description: "Bildet die sequenziellen Variablen-IDs des PCOR-MII Item Level Dic
 * url = "https://bih-cei.github.io/PCOR-MII/ConceptMap/pcor-cm-erq-s-linkids"
 * name = "PcorCmErqSLinkIds"
 * insert InstanceVersion
-* status = #draft
-* experimental = true
+* insert CrmiConceptMap
+* status = #active
+* experimental = false
 * date = "2026-09-29"
 * publisher = "BIH-CEI"
 * purpose = "Lesehilfe für die Übernahme von Studiendaten, die unter den Variablennamen des Item Level Dictionary erhoben wurden, in QuestionnaireResponses zum ERQ-6-Questionnaire."

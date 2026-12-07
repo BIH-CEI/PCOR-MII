@@ -63,8 +63,9 @@ Title: "UKHD-EDP Antwortstufen (neutralisiert, 6-stufig)"
 Description: "Sechsstufige Zustimmungsskala des UKHD-EDP, **neutral benannt**. Die Originalbezeichnungen der Antwortstufen sind bewusst nicht abgebildet (metadata-only, siehe Questionnaire). `itemWeight` 1–6 bildet die Stufenfolge ab, damit eine spätere Auswertung möglich bleibt."
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-edp-stufe-6"
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiCodeSystem
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -96,8 +97,9 @@ Title: "UKHD-EDP Antwortstufen (neutralisiert)"
 Description: "Antwortstufen des UKHD-EDP in neutralisierter Form — siehe CodeSystem."
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-edp-stufe-6-vs"
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiValueSet
+* ^status = #active
+* ^experimental = false
 * include codes from system UkhdEdpStufe6CS
 
 
@@ -112,8 +114,8 @@ Description: "Elf Items zur Essstörungspathologie aus der AN-Batterie des UKHD.
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ukhd-edp "UKHD-EDP"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-10-01"
 * publisher = "BIH-CEI"

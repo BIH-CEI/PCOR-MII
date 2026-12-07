@@ -60,8 +60,9 @@ Title: "MTSOSD-R59 Auftreten 5-stufig (Codes)"
 Description: "Neutral benannte 5-stufige Auftretensskala des MTSOSD-R59 (Stufe 0 bis Stufe 4). METADATA-ONLY: Die Originalbezeichnungen der Antwortstufen dürfen nicht veröffentlicht werden. Stufe 0 = Symptom nicht aufgetreten. itemWeight-Property je Konzept (0-4) ermöglicht eine spätere Auswertung."
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-auftreten-5"
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiCodeSystem
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -90,12 +91,13 @@ Title: "MTSOSD-R59 Auftreten 5-stufig"
 Description: "Neutral benannte 5-stufige Auftretensskala des MTSOSD-R59 (Stufe 0 bis Stufe 4). Metadata-only, siehe MtsosdR59Auftreten5CS."
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mtsosd-r59-auftreten-5-vs"
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiValueSet
+* ^status = #active
+* ^experimental = false
 * include codes from system MtsosdR59Auftreten5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-auftreten-5|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-auftreten-5|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-auftreten-5"
 * ^expansion.contains[=].code = #stufe-0
 * ^expansion.contains[=].display = "Stufe 0"
@@ -118,8 +120,9 @@ Title: "MTSOSD-R59 Belastung 5-stufig (Codes)"
 Description: "Neutral benannte 5-stufige Belastungsskala des MTSOSD-R59 (Stufe 0 bis Stufe 4). Quelle: Blatt Visual Scale MTSOSD-R59 des Item Level Dictionary — eine Linie mit den Stufen 0-4 und zwei verbalen Ankern, entsprechend der Originalskala (Dobbels et al. 2008). METADATA-ONLY: Die Ankertexte dürfen nicht veröffentlicht werden. Stufe 0 = keine Belastung. itemWeight-Property je Konzept (0-4)."
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-belastung-5"
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiCodeSystem
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -148,12 +151,13 @@ Title: "MTSOSD-R59 Belastung 5-stufig"
 Description: "Neutral benannte 5-stufige Belastungsskala des MTSOSD-R59 (Stufe 0 bis Stufe 4). Metadata-only, siehe MtsosdR59Belastung5CS."
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mtsosd-r59-belastung-5-vs"
 * insert PR_CS_VS_Version
-* ^status = #draft
-* ^experimental = true
+* insert CrmiValueSet
+* ^status = #active
+* ^experimental = false
 * include codes from system MtsosdR59Belastung5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-belastung-5|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-belastung-5|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-belastung-5"
 * ^expansion.contains[=].code = #stufe-0
 * ^expansion.contains[=].display = "Stufe 0"
@@ -186,8 +190,8 @@ Description: "Symptomfragebogen mit 59 Symptomen und 3 Freitext-Symptomen aus de
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#mtsosd-r59 "MTSOSD-R59"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-11-05"
 * publisher = "BIH-CEI"
