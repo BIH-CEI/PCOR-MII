@@ -91,8 +91,8 @@ Description: "Projektspezifischer 6-Item-Zuschnitt des Emotion Regulation Questi
 * language = #en
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#erq-6 "ERQ-6"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-23"
 * publisher = "BIH-CEI"

@@ -206,8 +206,8 @@ Title: "ANSOCQ Item 3 — Körperteile (Codes)"
 Description: "Fünf Feststellungen des ANSOCQ-Items 3 (Körperteile bei Gewichtszunahme), Stadien 1-5. itemWeight-Property je Konzept. Jedes Item trägt in `item.code` seine PCOR-MII-Dictionary-Variable — das ist der PCOR-MII-Code des Items. Hier stimmt sie mit der Itemnummer überein."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -255,8 +255,8 @@ Title: "ANSOCQ Item 3 — Körperteile"
 Description: "Fünf Feststellungen des ANSOCQ-Items 3 (Körperteile bei Gewichtszunahme), Stadien 1-5."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system AnsocqKoerperteileCS
 * ^expansion.timestamp = "2026-09-23T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -283,8 +283,8 @@ Title: "ANSOCQ Item 14 — Gedanken an Nahrung und Gewicht (Codes)"
 Description: "Fünf Feststellungen des ANSOCQ-Items 14 (Zeit mit Gedanken an Nahrung und Gewicht), Stadien 1-5. itemWeight-Property je Konzept."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -332,8 +332,8 @@ Title: "ANSOCQ Item 14 — Gedanken an Nahrung und Gewicht"
 Description: "Fünf Feststellungen des ANSOCQ-Items 14 (Zeit mit Gedanken an Nahrung und Gewicht), Stadien 1-5."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system AnsocqGedankenCS
 * ^expansion.timestamp = "2026-09-23T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -364,8 +364,8 @@ Description: "Zwei Items aus dem Anorexia Nervosa Stages of Change Questionnaire
 * name = "ANSOCQ2"
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ansocq-2 "ANSOCQ-2"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * language = #en
 * subjectType = #Patient
 * date = "2026-09-23"

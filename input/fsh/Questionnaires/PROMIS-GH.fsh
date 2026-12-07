@@ -75,8 +75,8 @@ Title: "PROMIS Global Health Antwortskala 5-stufig (Ausgezeichnet–Schlecht)"
 Description: "5-stufige Antwortskala der PROMIS-Global-Health-Items Global01 und Global02 (LOINC-Answerlist LL4280-5): 5 = Ausgezeichnet … 1 = Schlecht. Displays in der expansion sind die deutschen Formulierungen der validierten PROMIS-Übersetzung, die englischen LOINC-Displays als designation."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^copyright = "LOINC® ist eingetragene Marke des Regenstrief Institute, Inc. LOINC-Codes und -Answerlists © Regenstrief Institute, Inc., Nutzung unter http://loinc.org/terms-of-use."
 * $LOINC#LA9206-9
 * $LOINC#LA13913-1
@@ -126,8 +126,8 @@ Description: "Die beiden in PCOR-MII erhobenen Einzelitems der PROMIS® Scale v1
 * derivedFrom = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-global-health|2027.0.0-ballot.2"
 * name = "PROMISGH"
 * insert Version
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-14"
 * publisher = "BIH-CEI"

@@ -135,8 +135,8 @@ Title: "EDE-Q6 Häufigkeit in 28 Tagen (Codes)"
 Description: "7-stufige Häufigkeitsskala der EDE-Q-Items über die letzten 28 Tage (0 = kein Tag ... 6 = jeden Tag). itemWeight-Property je Konzept für SDC-Scoring via .weight(). Jedes Item trägt in `item.code` seine PCOR-MII-Dictionary-Variable — das ist der PCOR-MII-Code des Items. Hier stimmt sie mit der Itemnummer überein."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -184,8 +184,8 @@ Title: "EDE-Q6 Häufigkeit in 28 Tagen"
 Description: "7-stufige Häufigkeitsskala der EDE-Q-Items über die letzten 28 Tage (0 = kein Tag ... 6 = jeden Tag)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system EdeQ6TageCS
 * ^expansion.timestamp = "2026-09-23T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -239,8 +239,8 @@ Description: "Sechs Items aus dem Eating Disorder Examination-Questionnaire (EDE
 * language = #en
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ede-q6 "EDE-Q6"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-23"
 * publisher = "BIH-CEI"

@@ -111,8 +111,8 @@ Description: "Einmaliges oder wiederholtes Ereignis (`traumaspecific1`, `traumas
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereignishaeufigkeit"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^property[+].code = #itemWeight
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#itemWeight"
@@ -132,8 +132,8 @@ Description: "Einmaliges oder wiederholtes Ereignis (`traumaspecific1`, `traumas
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-ereignishaeufigkeit-vs"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system UkhdAnEreignishaeufigkeitCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -158,8 +158,8 @@ Description: "Zeitliche Lage des Ereignisses relativ zu den ersten Anzeichen der
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-ereigniszeitpunkt"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #1 "vor den ersten Anzeichen der Essstörung"
 * #2 "nach den ersten Anzeichen der Essstörung"
@@ -172,8 +172,8 @@ Description: "Zeitliche Lage des Ereignisses relativ zu den ersten Anzeichen der
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-ereigniszeitpunkt-vs"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system UkhdAnEreigniszeitpunktCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -231,8 +231,8 @@ Description: "**PCOR-MII-spezifisches Komposit**, nicht der ACE allein: die erst
 // die deutsche ACE-D-Fassung hängt als translation daran; die sechs UKHD-CTT-Items sind deutsch.
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ace "ACE + Zeitangaben"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-23"
 * publisher = "BIH-CEI"

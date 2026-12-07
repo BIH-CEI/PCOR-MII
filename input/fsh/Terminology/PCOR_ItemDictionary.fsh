@@ -54,8 +54,8 @@ Description: "Variablen-IDs des PCOR-MII Item Level Dictionary als Codes, damit 
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/pcor-item-dictionary"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^date = "2026-09-30"
 * ^publisher = "BIH-CEI"
 * ^caseSensitive = true

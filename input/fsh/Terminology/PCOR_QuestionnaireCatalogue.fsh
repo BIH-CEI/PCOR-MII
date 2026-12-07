@@ -44,8 +44,8 @@ Description: "Ein Code je PCOR-MII-eigenem Questionnaire, für `Questionnaire.co
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/pcor-questionnaire-catalogue"
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^date = "2026-10-01"
 * ^publisher = "BIH-CEI"
 * ^caseSensitive = true

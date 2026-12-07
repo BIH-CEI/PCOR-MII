@@ -40,8 +40,8 @@ Description: "Eine offene Frage nach den drei wichtigsten subjektiven Ursachen d
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ipq-s "IPQ-S"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-02"
 * publisher = "BIH-CEI"

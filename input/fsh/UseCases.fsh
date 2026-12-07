@@ -64,8 +64,8 @@ Description: "Die vier klinischen Use Cases des PCOR-MII-Erhebungsplans (Blatt D
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/pcor-use-case"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * #pss "PSS — Persistierende somatische Symptome"
@@ -87,8 +87,8 @@ RuleSet: UseCaseLibrary(code, display)
 * type = http://terminology.hl7.org/CodeSystem/library-type#asset-collection
 * useContext.code = http://terminology.hl7.org/CodeSystem/usage-context-type#program
 * useContext.valueCodeableConcept = PcorUseCaseCS#{code} "{display}"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * date = "2026-10-04"
 * publisher = "BIH-CEI"
 

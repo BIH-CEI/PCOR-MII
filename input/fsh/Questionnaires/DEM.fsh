@@ -35,8 +35,8 @@ Title: "DEM Häufigkeit (5-stufig) (Codes)"
 Description: "5-stufige Häufigkeitsskala für finanzielle Sorgen (MONMEAL/MONRENT/MONBILLS). Quelle: Commonwealth Fund 2017."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #staendig "Always"
   * ^designation[+].language = #de-DE
@@ -60,8 +60,8 @@ Title: "DEM Leichtigkeit Unterstützung (6-stufig) (Codes)"
 Description: "Skala zur erlebten Leichtigkeit, Unterstützung zu erhalten (WHODIS1/WHODIS2)."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #sehr-einfach "Very easy"
   * ^designation[+].language = #de-DE
@@ -88,8 +88,8 @@ Title: "DEM Bildungsabschluss (ISCED-2011/KMK)"
 Description: "Höchster Bildungsabschluss nach ISCED-2011 / KMK-Systematik (Q_ISCED)."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #primar "Primarstufe (inkl. 4-6 Jahre Grund- o. Förderschule)"
 * #sek1 "Sekundarstufe I (inkl. Hauptschule, Realschule, Gymnasium, Gesamtschule)"
@@ -105,8 +105,8 @@ Title: "DEM Erwerbsstatus (OECD)"
 Description: "Aktuelle Arbeitssituation nach OECD Measuring Financial Literacy (Q_OECDLIT5a)."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #selbststaendig "Self-employed [work for yourself]"
   * ^designation[+].language = #de
@@ -148,8 +148,8 @@ Title: "DEM Haushaltseinkommen (Bänder)"
 Description: "Netto-Haushaltseinkommen in Kategorien (Q_OECDLIT7a). Die ursprüngliche deutsche Übersetzung liegt in de-CH vor (Schweizer PaRIS-Fassung, Bänder bis CHF 3630 / zwischen CHF 3630 und CHF 6050 / ab CHF 6050 pro Monat). Für PCOR-MII sind die Bänder auf deutsche Gehaltsdaten angepasst: EUR-Terzile nach IW Köln (Institut der deutschen Wirtschaft, Niehues/Stockhausen). Das ist KEINE Währungsumrechnung, sondern eine eigenständige Skala — CHF 3630 entspräche grob 3.800 EUR, nicht 2.300 EUR. Weil der Wortlaut damit deutsch und nicht schweizerisch ist, tragen die Designations hier de-DE; die übrigen DEM-Antwortskalen behalten ihren Schweizer Wortlaut nach ADR-005 bewusst bei."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #band-niedrig "Up to €2,300 a month"
   * ^designation[+].language = #de-DE
@@ -173,8 +173,8 @@ Title: "DEM Urbanizität (Codes)"
 Description: "Beschreibung des Wohnorts (Q_OECDLITii)."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #stadt "City"
   * ^designation[+].language = #de
@@ -195,8 +195,8 @@ Title: "DEM Rentenstatus (Codes)"
 Description: "Rentenstatus (GIPS10)."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #keine "Keine Rente"
 * #laufend "Laufendes Rentenverfahren"
@@ -209,8 +209,8 @@ Title: "DEM Zigaretten pro Tag (Bänder)"
 Description: "Anzahl Zigaretten pro Tag in Bändern (GIPS57b)."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #b1 "1-10"
 * #b2 "11-20"
@@ -223,8 +223,8 @@ Title: "DEM Beziehungsstatus (Codes)"
 Description: "Partnerschaftsstatus (GIPS04)."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #keine-feste "Keine feste Partnerschaft"
 * #feste "Feste Partnerschaft"
@@ -235,8 +235,8 @@ Title: "DEM Geschlecht (Selbstbeschreibung)"
 Description: "Selbstbeschriebenes Geschlecht (Q_SEX). HINWEIS: Im MII-Kontext bevorzugt an das MII-Person-Modul (Geschlecht / gender-amtlich-de) angleichen."
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #weiblich "Female"
   * ^designation[+].language = #de-DE
@@ -271,8 +271,8 @@ Title: "DEM Häufigkeit (5-stufig)"
 Description: "5-stufige Häufigkeitsskala (MONMEAL/MONRENT/MONBILLS)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemHaeufigkeit5CS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -299,8 +299,8 @@ Title: "DEM Leichtigkeit Unterstützung (6-stufig)"
 Description: "Leichtigkeit, Unterstützung zu erhalten (WHODIS1/2)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemLeichtigkeit6CS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -330,8 +330,8 @@ Title: "DEM Bildungsabschluss (ISCED)"
 Description: "Höchster Bildungsabschluss (Q_ISCED)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemIscedCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -364,8 +364,8 @@ Title: "DEM Erwerbsstatus"
 Description: "Aktuelle Arbeitssituation (Q_OECDLIT5a)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemErwerbsstatusCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -410,8 +410,8 @@ Title: "DEM Haushaltseinkommen"
 Description: "Einkommensbänder (Q_OECDLIT7a)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemEinkommenCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -438,8 +438,8 @@ Title: "DEM Urbanizität"
 Description: "Wohnort-Typ (Q_OECDLITii)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemUrbanizitaetCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -463,8 +463,8 @@ Title: "DEM Rentenstatus"
 Description: "Rentenstatus (GIPS10)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemRentenstatusCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -488,8 +488,8 @@ Title: "DEM Zigaretten pro Tag"
 Description: "Zigaretten/Tag in Bändern (GIPS57b)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemZigarettenBandCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -513,8 +513,8 @@ Title: "DEM Beziehungsstatus"
 Description: "Partnerschaftsstatus (GIPS04)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemBeziehungsstatusCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -532,8 +532,8 @@ Title: "DEM Geschlecht"
 Description: "Selbstbeschriebenes Geschlecht (Q_SEX)."
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system DemGeschlechtCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -581,8 +581,8 @@ Description: "Screening-Fragebogen zur Soziodemographie (Kategorie DEM). Folgt d
 * language = #en
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#dem "PCOR-MII Demographie (DEM)"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-06-09"
 * publisher = "BIH-CEI"

@@ -60,8 +60,8 @@ Description: "Neutral benannte 5-stufige Anzahl-Skala der BAASIS-Teilfragen 1A_a
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-5"
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -91,8 +91,8 @@ Description: "Neutral benannte 5-stufige Anzahl-Skala der BAASIS-Teilfragen 1A_a
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/baasis-haeufigkeit-5-vs"
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system BaasisHaeufigkeit5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -120,8 +120,8 @@ Description: "Neutral benannte 5-stufige Häufigkeitsskala der BAASIS-Teilfrage 
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-zeit-5"
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -151,8 +151,8 @@ Description: "Neutral benannte 5-stufige Häufigkeitsskala der BAASIS-Teilfrage 
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/baasis-haeufigkeit-zeit-5-vs"
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system BaasisHaeufigkeitZeit5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -189,8 +189,8 @@ Description: "Basel Assessment of Adherence to Immunosuppressive Medications Sca
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#baasis "BAASIS"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-11-05"
 * publisher = "BIH-CEI"

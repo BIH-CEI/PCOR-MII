@@ -23,6 +23,8 @@ Jede Änderung ist einer der folgenden Kategorien zugeordnet:
 
 **`improve`** **CRMI 2.0.0 auf allen definitorischen Ressourcen:** 25 Questionnaires, 42 CodeSystems, 39 ValueSets, 5 Manifest-Libraries und 2 ConceptMaps tragen zusätzlich zu ihrem Fachprofil die CRMI-Profile *shareable* und *publishable*. Dazu überall `artifact-versionAlgorithm` (SemVer); CodeSystems und ValueSets haben jetzt `publisher` und `date` (Release-Datum, sofern kein eigenes geführt wird). Alles zentral in `input/fsh/rulesets/version.fsh`
 
+**`improve`** **Status `active`:** IG, 17 Questionnaires, alle CodeSystems, ValueSets, Manifeste und ConceptMaps stehen auf `status = active`, `experimental = false`. **Bewusst weiter `draft`/`experimental`** bleiben die acht Standortbögen ohne dokumentierte Freigabe des Wortlauts — UKHD-ANB, -CT, -D, -LE, -ND, -PT, MHI-NTx und NTx-Verlaufsbefragung (siehe [Rechtelage](Rechtelage.html)) — samt ihren Antwortskalen, außerdem der TestScript `promis-gh`. Die Manifeste führen diese Bögen weiter; ihr Status ändert sich mit der Freigabe durch die Standorte
+
 **`improve`** **PROMIS-GH entschieden** (2026-12-07): Der 2-Item-Zuschnitt bleibt in PCOR-MII, die `linkId`s bleiben `Global01`/`Global02` (kein Breaking Change für Bestandsantworten). Die vollständige GH-10 liegt seit ballot.2 im MII-PRO-Modul und bleibt dort in der finalen Version. Damit ist der letzte offene Punkt der [Kommenden Änderungen](Kommende-Aenderungen.html) erledigt
 
 

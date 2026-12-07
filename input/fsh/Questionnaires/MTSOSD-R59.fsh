@@ -61,8 +61,8 @@ Description: "Neutral benannte 5-stufige Auftretensskala des MTSOSD-R59 (Stufe 0
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-auftreten-5"
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -92,8 +92,8 @@ Description: "Neutral benannte 5-stufige Auftretensskala des MTSOSD-R59 (Stufe 0
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mtsosd-r59-auftreten-5-vs"
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system MtsosdR59Auftreten5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -121,8 +121,8 @@ Description: "Neutral benannte 5-stufige Belastungsskala des MTSOSD-R59 (Stufe 0
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mtsosd-r59-belastung-5"
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -152,8 +152,8 @@ Description: "Neutral benannte 5-stufige Belastungsskala des MTSOSD-R59 (Stufe 0
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mtsosd-r59-belastung-5-vs"
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system MtsosdR59Belastung5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -190,8 +190,8 @@ Description: "Symptomfragebogen mit 59 Symptomen und 3 Freitext-Symptomen aus de
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#mtsosd-r59 "MTSOSD-R59"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-11-05"
 * publisher = "BIH-CEI"

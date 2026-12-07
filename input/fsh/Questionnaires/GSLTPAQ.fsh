@@ -108,8 +108,8 @@ Description: "Godin-Shephard Leisure-Time Physical Activity Questionnaire (GSLTP
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#gsltpaq "GSLTPAQ"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-09-01"
 * publisher = "BIH-CEI"

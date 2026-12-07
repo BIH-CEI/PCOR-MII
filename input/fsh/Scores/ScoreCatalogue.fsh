@@ -24,8 +24,8 @@ Description: "Lokaler Score-Katalog für PCOR-MII. Enthält ausschließlich Scor
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/pcor-score-catalogue"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 

@@ -64,8 +64,8 @@ Description: "Sechsstufige Zustimmungsskala des UKHD-EDP, **neutral benannt**. D
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-edp-stufe-6"
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^property[+].code = #itemWeight
@@ -98,8 +98,8 @@ Description: "Antwortstufen des UKHD-EDP in neutralisierter Form — siehe CodeS
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-edp-stufe-6-vs"
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system UkhdEdpStufe6CS
 
 
@@ -114,8 +114,8 @@ Description: "Elf Items zur Essstörungspathologie aus der AN-Batterie des UKHD.
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ukhd-edp "UKHD-EDP"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-10-01"
 * publisher = "BIH-CEI"
