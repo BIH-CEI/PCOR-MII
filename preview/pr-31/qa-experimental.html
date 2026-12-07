@@ -1,0 +1,305 @@
+<!DOCTYPE HTML>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <title>PCOR_MII : Experimental Content Report</title>
+  <link href="fhir.css" rel="stylesheet"/>
+  <meta charset="utf-8"/>
+  <style>
+    span.flip  { background-color: #4CAF50; color: white; border: solid 1px #a6d8a8; padding: 2px }
+    span.toggle  { background-color: #e6f2ff; color: black; border: solid 1px #0056b3; padding: 2px; font-size: 10px }
+    span.toggle  { font-size: 10px }
+  </style>
+</head>
+<body style="margin: 20px; background-color: #ffffff">
+ <h1>Experimental Content Report for PCOR_MII</h1>
+ <p>Generated Mon Dec 07 10:08:45 UTC 2026, FHIR version 4.0.1 for pcor-mii#1.0.0 (canonical = <a href="https://bih-cei.github.io/PCOR-MII">https://bih-cei.github.io/PCOR-MII</a> (<a href="https://bih-cei.github.io/PCOR-MII/history.html">history</a>))</p>
+<p>25 of the 172 resources in this IG are marked as experimental:</p>
+<table class="grid">
+  <tr>
+    <th>Resource</th>
+    <th>Name</th>
+    <th>URL</th>
+    <th>Status</th>
+    <th>Example</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-mhh-nierenersatz.html">CodeSystem/mhh-nierenersatz</a>
+    </td>
+    <td>NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhh-nierenersatz</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-mhi-ntx-spendeart.html">CodeSystem/mhi-ntx-spendeart</a>
+    </td>
+    <td>MHI-NTx Spendeart (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendeart</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-mhi-ntx-spendernieren.html">CodeSystem/mhi-ntx-spendernieren</a>
+    </td>
+    <td>MHI-NTx Anzahl Spendernieren (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-ntx-spendernieren</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-ukhd-an-arztbesuche.html">CodeSystem/ukhd-an-arztbesuche</a>
+    </td>
+    <td>UKHD-AN Arztbesuche in den letzten 4 Wochen (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-arztbesuche</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-ukhd-an-behandlungsstatus.html">CodeSystem/ukhd-an-behandlungsstatus</a>
+    </td>
+    <td>UKHD-AN Aktueller Behandlungsstatus (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-behandlungsstatus</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-ukhd-an-bmi-angabe.html">CodeSystem/ukhd-an-bmi-angabe</a>
+    </td>
+    <td>UKHD-AN Niedrigster BMI — Angabe-Status (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-bmi-angabe</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-ukhd-an-dauer-angabe.html">CodeSystem/ukhd-an-dauer-angabe</a>
+    </td>
+    <td>UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-dauer-angabe</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="CodeSystem-ukhd-an-psychotherapie.html">CodeSystem/ukhd-an-psychotherapie</a>
+    </td>
+    <td>UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell (Codes)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-psychotherapie</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-MHINTX.html">Questionnaire/MHINTX</a>
+    </td>
+    <td>MHI-NTx — Transplantationsanamnese (Ergänzung zum MHI, Nierentransplantation)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/MHINTX</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-NTXVERLAUF.html">Questionnaire/NTXVERLAUF</a>
+    </td>
+    <td>NTx-Verlaufsbefragung — Verlaufsanamnese nach Nierentransplantation (MHH)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/NTXVERLAUF</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-UKHDANB.html">Questionnaire/UKHDANB</a>
+    </td>
+    <td>UKHD-ANB — Essstörungsanamnese (UKHD-Zusatzitems AN)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/UKHDANB</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-UKHDCT.html">Questionnaire/UKHDCT</a>
+    </td>
+    <td>UKHD-CT — Aktuelle Behandlung (UKHD-Zusatzitems AN)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/UKHDCT</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-UKHDD.html">Questionnaire/UKHDD</a>
+    </td>
+    <td>UKHD-D — Diagnosen bei Aufnahme (UKHD-Zusatzitems AN)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/UKHDD</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-UKHDLE.html">Questionnaire/UKHDLE</a>
+    </td>
+    <td>UKHD-LE — Belastende Lebensereignisse (UKHD-Zusatzitems AN)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/UKHDLE</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-UKHDND.html">Questionnaire/UKHDND</a>
+    </td>
+    <td>UKHD-ND — Neue Diagnosen (UKHD-Zusatzitems AN)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/UKHDND</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="Questionnaire-UKHDPT.html">Questionnaire/UKHDPT</a>
+    </td>
+    <td>UKHD-PT — Vorbehandlung (UKHD-Zusatzitems AN)</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/Questionnaire/UKHDPT</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="TestScript-promis-gh.html">TestScript/promis-gh</a>
+    </td>
+    <td>PROMIS-GH — Validierung und Persistenz</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/TestScript/promis-gh</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-mhh-nierenersatz-vs.html">ValueSet/mhh-nierenersatz-vs</a>
+    </td>
+    <td>NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/mhh-nierenersatz-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-mhi-ntx-spendeart-vs.html">ValueSet/mhi-ntx-spendeart-vs</a>
+    </td>
+    <td>MHI-NTx Spendeart</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/mhi-ntx-spendeart-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-mhi-ntx-spendernieren-vs.html">ValueSet/mhi-ntx-spendernieren-vs</a>
+    </td>
+    <td>MHI-NTx Anzahl Spendernieren</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/mhi-ntx-spendernieren-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-ukhd-an-arztbesuche-vs.html">ValueSet/ukhd-an-arztbesuche-vs</a>
+    </td>
+    <td>UKHD-AN Arztbesuche in den letzten 4 Wochen</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-arztbesuche-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-ukhd-an-behandlungsstatus-vs.html">ValueSet/ukhd-an-behandlungsstatus-vs</a>
+    </td>
+    <td>UKHD-AN Aktueller Behandlungsstatus</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-behandlungsstatus-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-ukhd-an-bmi-angabe-vs.html">ValueSet/ukhd-an-bmi-angabe-vs</a>
+    </td>
+    <td>UKHD-AN Niedrigster BMI — Angabe-Status</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-bmi-angabe-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-ukhd-an-dauer-angabe-vs.html">ValueSet/ukhd-an-dauer-angabe-vs</a>
+    </td>
+    <td>UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-dauer-angabe-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="ValueSet-ukhd-an-psychotherapie-vs.html">ValueSet/ukhd-an-psychotherapie-vs</a>
+    </td>
+    <td>UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell</td>
+    <td>
+      <code>https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-psychotherapie-vs</code>
+    </td>
+    <td>draft</td>
+    <td>No</td>
+  </tr>
+</table>
+<p>
+  <i>Note: only the content of this IG is checked; content in dependencies is not.</i>
+</p>
+</body>
+</html>

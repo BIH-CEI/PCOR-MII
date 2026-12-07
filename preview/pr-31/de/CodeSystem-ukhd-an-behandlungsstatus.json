@@ -1,0 +1,63 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "ukhd-an-behandlungsstatus",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0"]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem ukhd-an-behandlungsstatus</b></p><a name=\"ukhd-an-behandlungsstatus\"> </a><a name=\"hcukhd-an-behandlungsstatus\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profils: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html\">CRMI Shareable CodeSystem</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html\">CRMI Publishable CodeSystem</a> version: 2.0.0</p></div><p>This case-sensitive code system <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-behandlungsstatus</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"ukhd-an-behandlungsstatus-1\"> </a></td><td>nein</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"ukhd-an-behandlungsstatus-2\"> </a></td><td>nein, aber es ist eine Behandlung geplant oder ich befinde mich noch auf der Suche</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"ukhd-an-behandlungsstatus-3\"> </a></td><td>Ja, ich befinde mich zurzeit in ambulanter psychotherapeutischer Behandlung</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"ukhd-an-behandlungsstatus-4\"> </a></td><td>ja, ich befinde mich aktuell in einer klinischen (stationären) oder tagesklinischen (teilstationären) Behandlung</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-behandlungsstatus",
+  "version" : "1.0.0",
+  "name" : "UkhdAnBehandlungsstatusCS",
+  "title" : "UKHD-AN Aktueller Behandlungsstatus (Codes)",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "Vier Stufen des aktuellen psychotherapeutischen Behandlungsstatus (`treatment_outpatient`). Bewusst ohne `itemWeight`: Die Skala mischt Behandlungsstatus (Stufen 1/2) und Setting (Stufen 3/4).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "1",
+    "display" : "nein"
+  },
+  {
+    "code" : "2",
+    "display" : "nein, aber es ist eine Behandlung geplant oder ich befinde mich noch auf der Suche"
+  },
+  {
+    "code" : "3",
+    "display" : "Ja, ich befinde mich zurzeit in ambulanter psychotherapeutischer Behandlung"
+  },
+  {
+    "code" : "4",
+    "display" : "ja, ich befinde mich aktuell in einer klinischen (stationären) oder tagesklinischen (teilstationären) Behandlung"
+  }]
+}

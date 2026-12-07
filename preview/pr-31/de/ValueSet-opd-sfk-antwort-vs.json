@@ -1,0 +1,81 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "opd-sfk-antwort-vs",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|2.0.0"]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet opd-sfk-antwort-vs</b></p><a name=\"opd-sfk-antwort-vs\"> </a><a name=\"hcopd-sfk-antwort-vs\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profils: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html\">CRMI Shareable ValueSet</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablevalueset.html\">CRMI Publishable ValueSet</a> version: 2.0.0</p></div><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion based on <a href=\"CodeSystem-opd-sfk-antwort.html\">codesystem OPD-SFK Antwortskala (Codes) v1.0.0 (CodeSystem)</a></p><p>This value set expansion contains 5 concepts.</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a name=\"opd-sfk-antwort-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort-trifft-gar-nicht-zu\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-opd-sfk-antwort.html#opd-sfk-antwort-trifft-gar-nicht-zu\">trifft-gar-nicht-zu</a></td><td>Trifft gar nicht zu</td></tr><tr><td><a name=\"opd-sfk-antwort-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort-trifft-eher-nicht-zu\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-opd-sfk-antwort.html#opd-sfk-antwort-trifft-eher-nicht-zu\">trifft-eher-nicht-zu</a></td><td>Trifft eher nicht zu</td></tr><tr><td><a name=\"opd-sfk-antwort-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort-teils-teils\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-opd-sfk-antwort.html#opd-sfk-antwort-teils-teils\">teils-teils</a></td><td>Teils/teils</td></tr><tr><td><a name=\"opd-sfk-antwort-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort-trifft-eher-zu\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-opd-sfk-antwort.html#opd-sfk-antwort-trifft-eher-zu\">trifft-eher-zu</a></td><td>Trifft eher zu</td></tr><tr><td><a name=\"opd-sfk-antwort-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort-trifft-voellig-zu\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-opd-sfk-antwort.html#opd-sfk-antwort-trifft-voellig-zu\">trifft-voellig-zu</a></td><td>Trifft völlig zu</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/ValueSet/opd-sfk-antwort-vs",
+  "version" : "1.0.0",
+  "name" : "OpdSfkAntwortVS",
+  "title" : "OPD-SFK Antwortskala",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "5-stufige Antwortskala des OPD-SFK (0 = trifft gar nicht zu ... 4 = trifft völlig zu).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort"
+    }]
+  },
+  "expansion" : {
+    "timestamp" : "2026-09-01T00:00:00Z",
+    "parameter" : [{
+      "name" : "used-codesystem",
+      "valueUri" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort|1.0.0"
+    }],
+    "contains" : [{
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort",
+      "code" : "trifft-gar-nicht-zu",
+      "display" : "Trifft gar nicht zu"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort",
+      "code" : "trifft-eher-nicht-zu",
+      "display" : "Trifft eher nicht zu"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort",
+      "code" : "teils-teils",
+      "display" : "Teils/teils"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort",
+      "code" : "trifft-eher-zu",
+      "display" : "Trifft eher zu"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/opd-sfk-antwort",
+      "code" : "trifft-voellig-zu",
+      "display" : "Trifft völlig zu"
+    }]
+  }
+}

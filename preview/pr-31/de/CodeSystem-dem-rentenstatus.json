@@ -1,0 +1,63 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "dem-rentenstatus",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0"]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem dem-rentenstatus</b></p><a name=\"dem-rentenstatus\"> </a><a name=\"hcdem-rentenstatus\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profils: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html\">CRMI Shareable CodeSystem</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html\">CRMI Publishable CodeSystem</a> version: 2.0.0</p></div><p>This case-sensitive code system <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-rentenstatus</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">keine<a name=\"dem-rentenstatus-keine\"> </a></td><td>Keine Rente</td></tr><tr><td style=\"white-space:nowrap\">laufend<a name=\"dem-rentenstatus-laufend\"> </a></td><td>Laufendes Rentenverfahren</td></tr><tr><td style=\"white-space:nowrap\">auf-zeit<a name=\"dem-rentenstatus-auf-zeit\"> </a></td><td>Rente auf Zeit</td></tr><tr><td style=\"white-space:nowrap\">auf-dauer<a name=\"dem-rentenstatus-auf-dauer\"> </a></td><td>Rente auf Dauer</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-rentenstatus",
+  "version" : "1.0.0",
+  "name" : "DemRentenstatusCS",
+  "title" : "DEM Rentenstatus (Codes)",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "Rentenstatus (GIPS10).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "keine",
+    "display" : "Keine Rente"
+  },
+  {
+    "code" : "laufend",
+    "display" : "Laufendes Rentenverfahren"
+  },
+  {
+    "code" : "auf-zeit",
+    "display" : "Rente auf Zeit"
+  },
+  {
+    "code" : "auf-dauer",
+    "display" : "Rente auf Dauer"
+  }]
+}

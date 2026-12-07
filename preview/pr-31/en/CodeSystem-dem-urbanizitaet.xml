@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="dem-urbanizitaet"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|2.0.0"/>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem dem-urbanizitaet</b></p><a name="en-dem-urbanizitaet"> </a><a name="en-hcdem-urbanizitaet"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html">CRMI Shareable CodeSystem</a> version: 2.0.0, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html">CRMI Publishable CodeSystem</a> version: 2.0.0</p></div><p>This case-sensitive code system <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-urbanizitaet</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Deutsch (German, de)</b></td></tr><tr><td style="white-space:nowrap">stadt<a name="en-dem-urbanizitaet-stadt"> </a></td><td>City</td><td>Stadt</td></tr><tr><td style="white-space:nowrap">dorf-vorort<a name="en-dem-urbanizitaet-dorf-vorort"> </a></td><td>Town or suburb</td><td>Dorf oder Vorort</td></tr><tr><td style="white-space:nowrap">laendlich<a name="en-dem-urbanizitaet-laendlich"> </a></td><td>Rural area</td><td>Ländliche Region</td></tr><tr><td style="white-space:nowrap">weiss-nicht<a name="en-dem-urbanizitaet-weiss-nicht"> </a></td><td>Don't know</td><td>Ich weiss es nicht</td></tr></table></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+      <display value="SemVer"/>
+    </valueCoding>
+  </extension>
+  <url value="https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-urbanizitaet"/>
+  <version value="1.0.0"/>
+  <name value="DemUrbanizitaetCS"/>
+  <title value="DEM Urbanizität (Codes)"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-07"/>
+  <publisher value="BIH-CEI"/>
+  <contact>
+    <name value="BIH-CEI"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.bihealth.org/"/>
+    </telecom>
+  </contact>
+  <description value="Beschreibung des Wohnorts (Q_OECDLITii)."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="stadt"/>
+    <display value="City"/>
+    <designation>
+      <language value="de"/>
+      <value value="Stadt"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="dorf-vorort"/>
+    <display value="Town or suburb"/>
+    <designation>
+      <language value="de"/>
+      <value value="Dorf oder Vorort"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="laendlich"/>
+    <display value="Rural area"/>
+    <designation>
+      <language value="de"/>
+      <value value="Ländliche Region"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="weiss-nicht"/>
+    <display value="Don't know"/>
+    <designation>
+      <language value="de"/>
+      <value value="Ich weiss es nicht"/>
+    </designation>
+  </concept>
+</CodeSystem>

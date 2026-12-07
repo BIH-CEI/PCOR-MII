@@ -1,0 +1,66 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "dem-beziehungsstatus-vs",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|2.0.0"]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet dem-beziehungsstatus-vs</b></p><a name=\"dem-beziehungsstatus-vs\"> </a><a name=\"hcdem-beziehungsstatus-vs\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profils: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html\">CRMI Shareable ValueSet</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablevalueset.html\">CRMI Publishable ValueSet</a> version: 2.0.0</p></div><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion based on <a href=\"CodeSystem-dem-beziehungsstatus.html\">codesystem DEM Beziehungsstatus (Codes) v1.0.0 (CodeSystem)</a></p><p>This value set expansion contains 2 concepts.</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a name=\"dem-beziehungsstatus-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus-keine-feste\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-dem-beziehungsstatus.html#dem-beziehungsstatus-keine-feste\">keine-feste</a></td><td>Keine feste Partnerschaft</td></tr><tr><td><a name=\"dem-beziehungsstatus-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus-feste\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-dem-beziehungsstatus.html#dem-beziehungsstatus-feste\">feste</a></td><td>Feste Partnerschaft</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/ValueSet/dem-beziehungsstatus-vs",
+  "version" : "1.0.0",
+  "name" : "DemBeziehungsstatusVS",
+  "title" : "DEM Beziehungsstatus",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "Partnerschaftsstatus (GIPS04).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus"
+    }]
+  },
+  "expansion" : {
+    "timestamp" : "2026-06-10T00:00:00Z",
+    "parameter" : [{
+      "name" : "used-codesystem",
+      "valueUri" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus|1.0.0"
+    }],
+    "contains" : [{
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus",
+      "code" : "keine-feste",
+      "display" : "Keine feste Partnerschaft"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus",
+      "code" : "feste",
+      "display" : "Feste Partnerschaft"
+    }]
+  }
+}

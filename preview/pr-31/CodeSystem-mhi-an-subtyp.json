@@ -1,0 +1,62 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "mhi-an-subtyp",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mhi-an-subtyp</b></p><a name=\"mhi-an-subtyp\"> </a><a name=\"hcmhi-an-subtyp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profils: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html\">CRMI Shareable CodeSystem</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html\">CRMI Publishable CodeSystem</a> version: 2.0.0</p></div><p>This case-sensitive code system <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-an-subtyp</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"mhi-an-subtyp-1\"> </a></td><td>restriktiver Typ (Kontrolle des Gewichts vorwiegend über geringe Nahrungsaufnahme und/oder Sport)</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"mhi-an-subtyp-2\"> </a></td><td>Binge-Eating/Purging-Typ (Kontrolle des Gewichts z.B. durch Erbrechen, Abführmittel, exzessiven Sport mit Essanfällen)</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"mhi-an-subtyp-3\"> </a></td><td>Kenne beide Subtypen, aktuell eher restriktiver Subtyp</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"mhi-an-subtyp-4\"> </a></td><td>Kenne beide Subtypen, derzeit eher Binge-Eating/Purging-Typ</td></tr></table></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mhi-an-subtyp</b></p><a name=\"en-mhi-an-subtyp\"> </a><a name=\"en-hcmhi-an-subtyp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profiles: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html\">CRMI Shareable CodeSystem</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html\">CRMI Publishable CodeSystem</a> version: 2.0.0</p></div><p>This case-sensitive code system <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-an-subtyp</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"en-mhi-an-subtyp-1\"> </a></td><td>restriktiver Typ (Kontrolle des Gewichts vorwiegend über geringe Nahrungsaufnahme und/oder Sport)</td></tr><tr><td style=\"white-space:nowrap\">2<a name=\"en-mhi-an-subtyp-2\"> </a></td><td>Binge-Eating/Purging-Typ (Kontrolle des Gewichts z.B. durch Erbrechen, Abführmittel, exzessiven Sport mit Essanfällen)</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"en-mhi-an-subtyp-3\"> </a></td><td>Kenne beide Subtypen, aktuell eher restriktiver Subtyp</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"en-mhi-an-subtyp-4\"> </a></td><td>Kenne beide Subtypen, derzeit eher Binge-Eating/Purging-Typ</td></tr></table></div></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-an-subtyp",
+  "version" : "1.0.0",
+  "name" : "MhiAnSubtypCS",
+  "title" : "MHI Anorexia-nervosa-Subtyp (Codes)",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "Subtyp der Anorexia nervosa (AN_subtyp).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "1",
+    "display" : "restriktiver Typ (Kontrolle des Gewichts vorwiegend über geringe Nahrungsaufnahme und/oder Sport)"
+  },
+  {
+    "code" : "2",
+    "display" : "Binge-Eating/Purging-Typ (Kontrolle des Gewichts z.B. durch Erbrechen, Abführmittel, exzessiven Sport mit Essanfällen)"
+  },
+  {
+    "code" : "3",
+    "display" : "Kenne beide Subtypen, aktuell eher restriktiver Subtyp"
+  },
+  {
+    "code" : "4",
+    "display" : "Kenne beide Subtypen, derzeit eher Binge-Eating/Purging-Typ"
+  }]
+}

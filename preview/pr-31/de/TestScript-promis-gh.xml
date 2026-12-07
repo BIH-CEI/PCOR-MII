@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TestScript xmlns="http://hl7.org/fhir">
+  <id value="promis-gh"/>
+  <language value="de"/>
+  <url value="https://bih-cei.github.io/PCOR-MII/TestScript/promis-gh"/>
+  <version value="1.0.0"/>
+  <name value="PROMISGHTestScript"/>
+  <title value="PROMIS-GH — Validierung und Persistenz"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-07T10:07:03+00:00"/>
+  <publisher value="BIH-CEI"/>
+  <contact>
+    <name value="BIH-CEI"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.bihealth.org/"/>
+    </telecom>
+  </contact>
+  <description value="Je Testfall: QuestionnaireResponse serverseitig validieren ($validate, keine Fehler) und anlegen. Die Fixtures sind die IG-Beispiele promis-gh-*. Voraussetzung am Ziel: der Questionnaire PROMISGH samt ValueSet ist geladen. Muster wie die TestScripts des MII-PRO-Moduls."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <metadata>
+    <capability>
+      <required value="true"/>
+      <validated value="false"/>
+      <description value="FHIR R4 Server, PROMISGH-Questionnaire geladen"/>
+      <capabilities value="http://hl7.org/fhir/CapabilityStatement/base"/>
+    </capability>
+  </metadata>
+  <fixture id="qr-floor">
+    <autocreate value="false"/>
+    <autodelete value="false"/>
+    <resource>
+      <reference value="QuestionnaireResponse/promis-gh-floor"/>
+    </resource>
+  </fixture>
+  <fixture id="qr-ceil">
+    <autocreate value="false"/>
+    <autodelete value="false"/>
+    <resource>
+      <reference value="QuestionnaireResponse/promis-gh-ceil"/>
+    </resource>
+  </fixture>
+  <fixture id="qr-asym">
+    <autocreate value="false"/>
+    <autodelete value="false"/>
+    <resource>
+      <reference value="QuestionnaireResponse/promis-gh-asym"/>
+    </resource>
+  </fixture>
+  <test>
+    <name value="case-floor"/>
+    <description value="Beide Items am unteren Rand der Skala (Schlecht, LOINC Poor, Gewicht 1)."/>
+    <action>
+      <operation>
+        <encodeRequestUrl value="true"/>
+        <method value="post"/>
+        <sourceId value="qr-floor"/>
+        <url value="/QuestionnaireResponse/$validate"/>
+      </operation>
+    </action>
+    <action>
+      <assert>
+        <description value="keine Validierungsfehler"/>
+        <expression value="OperationOutcome.issue.where(severity = 'error')">
+          <extension url="http://hl7.org/fhir/4.0/StructureDefinition/extension-Expression.language">
+            <valueCode value="text/fhirpath"/>
+          </extension>
+        </expression>
+        <operator value="empty"/>
+        <warningOnly value="false"/>
+      </assert>
+    </action>
+    <action>
+      <operation>
+        <type>
+          <system value="http://terminology.hl7.org/CodeSystem/testscript-operation-codes"/>
+          <code value="create"/>
+        </type>
+        <resource value="QuestionnaireResponse"/>
+        <encodeRequestUrl value="true"/>
+        <sourceId value="qr-floor"/>
+      </operation>
+    </action>
+    <action>
+      <assert>
+        <description value="angelegt"/>
+        <response value="created"/>
+        <warningOnly value="false"/>
+      </assert>
+    </action>
+  </test>
+  <test>
+    <name value="case-ceil"/>
+    <description value="Beide Items am oberen Rand der Skala (Ausgezeichnet, LOINC Excellent, Gewicht 5)."/>
+    <action>
+      <operation>
+        <encodeRequestUrl value="true"/>
+        <method value="post"/>
+        <sourceId value="qr-ceil"/>
+        <url value="/QuestionnaireResponse/$validate"/>
+      </operation>
+    </action>
+    <action>
+      <assert>
+        <description value="keine Validierungsfehler"/>
+        <expression value="OperationOutcome.issue.where(severity = 'error')">
+          <extension url="http://hl7.org/fhir/4.0/StructureDefinition/extension-Expression.language">
+            <valueCode value="text/fhirpath"/>
+          </extension>
+        </expression>
+        <operator value="empty"/>
+        <warningOnly value="false"/>
+      </assert>
+    </action>
+    <action>
+      <operation>
+        <type>
+          <system value="http://terminology.hl7.org/CodeSystem/testscript-operation-codes"/>
+          <code value="create"/>
+        </type>
+        <resource value="QuestionnaireResponse"/>
+        <encodeRequestUrl value="true"/>
+        <sourceId value="qr-ceil"/>
+      </operation>
+    </action>
+    <action>
+      <assert>
+        <description value="angelegt"/>
+        <response value="created"/>
+        <warningOnly value="false"/>
+      </assert>
+    </action>
+  </test>
+  <test>
+    <name value="case-asym"/>
+    <description value="Verschiedene Werte je Item (Sehr gut / Einigermaßen), damit vertauschte Items oder verschobene Stufen auffallen."/>
+    <action>
+      <operation>
+        <encodeRequestUrl value="true"/>
+        <method value="post"/>
+        <sourceId value="qr-asym"/>
+        <url value="/QuestionnaireResponse/$validate"/>
+      </operation>
+    </action>
+    <action>
+      <assert>
+        <description value="keine Validierungsfehler"/>
+        <expression value="OperationOutcome.issue.where(severity = 'error')">
+          <extension url="http://hl7.org/fhir/4.0/StructureDefinition/extension-Expression.language">
+            <valueCode value="text/fhirpath"/>
+          </extension>
+        </expression>
+        <operator value="empty"/>
+        <warningOnly value="false"/>
+      </assert>
+    </action>
+    <action>
+      <operation>
+        <type>
+          <system value="http://terminology.hl7.org/CodeSystem/testscript-operation-codes"/>
+          <code value="create"/>
+        </type>
+        <resource value="QuestionnaireResponse"/>
+        <encodeRequestUrl value="true"/>
+        <sourceId value="qr-asym"/>
+      </operation>
+    </action>
+    <action>
+      <assert>
+        <description value="angelegt"/>
+        <response value="created"/>
+        <warningOnly value="false"/>
+      </assert>
+    </action>
+  </test>
+</TestScript>

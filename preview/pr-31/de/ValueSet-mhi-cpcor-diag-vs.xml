@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="mhi-cpcor-diag-vs"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset|2.0.0"/>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|2.0.0"/>
+  </meta>
+  <language value="de"/>
+  <text>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mhi-cpcor-diag-vs</b></p><a name="mhi-cpcor-diag-vs"> </a><a name="hcmhi-cpcor-diag-vs"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profils: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a> version: 2.0.0, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablevalueset.html">CRMI Publishable ValueSet</a> version: 2.0.0</p></div><p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion based on <a href="CodeSystem-mhi-cpcor-diag.html">codesystem MHI Diagnosegruppe (CPCOR) (Codes) v1.0.0 (CodeSystem)</a></p><p>This value set expansion contains 4 concepts.</p><table class="codes"><tr><td><b>System</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a name="mhi-cpcor-diag-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag-1"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag</code></td><td style="white-space:nowrap">  <a href="CodeSystem-mhi-cpcor-diag.html#mhi-cpcor-diag-1">1</a></td><td>Essstörung</td></tr><tr><td><a name="mhi-cpcor-diag-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag-2"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag</code></td><td style="white-space:nowrap">  <a href="CodeSystem-mhi-cpcor-diag.html#mhi-cpcor-diag-2">2</a></td><td>Nierenerkrankung</td></tr><tr><td><a name="mhi-cpcor-diag-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag-3"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag</code></td><td style="white-space:nowrap">  <a href="CodeSystem-mhi-cpcor-diag.html#mhi-cpcor-diag-3">3</a></td><td>Nierenspender</td></tr><tr><td><a name="mhi-cpcor-diag-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag-4"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag</code></td><td style="white-space:nowrap">  <a href="CodeSystem-mhi-cpcor-diag.html#mhi-cpcor-diag-4">4</a></td><td>Anhaltende körperliche Beschwerden</td></tr></table></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+      <display value="SemVer"/>
+    </valueCoding>
+  </extension>
+  <url value="https://bih-cei.github.io/PCOR-MII/ValueSet/mhi-cpcor-diag-vs"/>
+  <version value="1.0.0"/>
+  <name value="MhiCpcorDiagVS"/>
+  <title value="MHI Diagnosegruppe (CPCOR)"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-07"/>
+  <publisher value="BIH-CEI"/>
+  <contact>
+    <name value="BIH-CEI"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.bihealth.org/"/>
+    </telecom>
+  </contact>
+  <description value="Diagnosegruppe zur Selbstzuordnung (CPCOR-DIAG)."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag"/>
+    </include>
+  </compose>
+  <expansion>
+    <timestamp value="2026-06-17T00:00:00Z"/>
+    <parameter>
+      <name value="used-codesystem"/>
+      <valueUri value="https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag|1.0.0"/>
+    </parameter>
+    <contains>
+      <system value="https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag"/>
+      <code value="1"/>
+      <display value="Essstörung"/>
+    </contains>
+    <contains>
+      <system value="https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag"/>
+      <code value="2"/>
+      <display value="Nierenerkrankung"/>
+    </contains>
+    <contains>
+      <system value="https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag"/>
+      <code value="3"/>
+      <display value="Nierenspender"/>
+    </contains>
+    <contains>
+      <system value="https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag"/>
+      <code value="4"/>
+      <display value="Anhaltende körperliche Beschwerden"/>
+    </contains>
+  </expansion>
+</ValueSet>

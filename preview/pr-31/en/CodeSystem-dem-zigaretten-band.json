@@ -1,0 +1,63 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "dem-zigaretten-band",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem dem-zigaretten-band</b></p><a name=\"en-dem-zigaretten-band\"> </a><a name=\"en-hcdem-zigaretten-band\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profiles: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html\">CRMI Shareable CodeSystem</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html\">CRMI Publishable CodeSystem</a> version: 2.0.0</p></div><p>This case-sensitive code system <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-zigaretten-band</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">b1<a name=\"en-dem-zigaretten-band-b1\"> </a></td><td>1-10</td></tr><tr><td style=\"white-space:nowrap\">b2<a name=\"en-dem-zigaretten-band-b2\"> </a></td><td>11-20</td></tr><tr><td style=\"white-space:nowrap\">b3<a name=\"en-dem-zigaretten-band-b3\"> </a></td><td>21-30</td></tr><tr><td style=\"white-space:nowrap\">b4<a name=\"en-dem-zigaretten-band-b4\"> </a></td><td>&gt; 30</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-zigaretten-band",
+  "version" : "1.0.0",
+  "name" : "DemZigarettenBandCS",
+  "title" : "DEM Zigaretten pro Tag (Bänder)",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "Anzahl Zigaretten pro Tag in Bändern (GIPS57b).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "b1",
+    "display" : "1-10"
+  },
+  {
+    "code" : "b2",
+    "display" : "11-20"
+  },
+  {
+    "code" : "b3",
+    "display" : "21-30"
+  },
+  {
+    "code" : "b4",
+    "display" : "> 30"
+  }]
+}

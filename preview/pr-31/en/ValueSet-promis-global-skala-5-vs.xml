@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="promis-global-skala-5-vs"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset|2.0.0"/>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|2.0.0"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet promis-global-skala-5-vs</b></p><a name="en-promis-global-skala-5-vs"> </a><a name="en-hcpromis-global-skala-5-vs"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a> version: 2.0.0, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablevalueset.html">CRMI Publishable ValueSet</a> version: 2.0.0</p></div><p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion based on Loinc v2.83</p><p>This value set expansion contains 5 concepts.</p><table class="codes"><tr><td><b>System</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Display (English)</b></td></tr><tr><td><a name="en-promis-global-skala-5-vs-http://loinc.org-LA9206-9"> </a><code>http://loinc.org</code></td><td style="white-space:nowrap">  <a href="https://loinc.org/LA9206-9/">LA9206-9</a></td><td>Ausgezeichnet</td><td>Excellent</td></tr><tr><td><a name="en-promis-global-skala-5-vs-http://loinc.org-LA13913-1"> </a><code>http://loinc.org</code></td><td style="white-space:nowrap">  <a href="https://loinc.org/LA13913-1/">LA13913-1</a></td><td>Sehr gut</td><td>Very Good</td></tr><tr><td><a name="en-promis-global-skala-5-vs-http://loinc.org-LA8967-7"> </a><code>http://loinc.org</code></td><td style="white-space:nowrap">  <a href="https://loinc.org/LA8967-7/">LA8967-7</a></td><td>Gut</td><td>Good</td></tr><tr><td><a name="en-promis-global-skala-5-vs-http://loinc.org-LA8968-5"> </a><code>http://loinc.org</code></td><td style="white-space:nowrap">  <a href="https://loinc.org/LA8968-5/">LA8968-5</a></td><td>Einigermaßen</td><td>Fair</td></tr><tr><td><a name="en-promis-global-skala-5-vs-http://loinc.org-LA8969-3"> </a><code>http://loinc.org</code></td><td style="white-space:nowrap">  <a href="https://loinc.org/LA8969-3/">LA8969-3</a></td><td>Schlecht</td><td>Poor</td></tr></table></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+      <display value="SemVer"/>
+    </valueCoding>
+  </extension>
+  <url value="https://bih-cei.github.io/PCOR-MII/ValueSet/promis-global-skala-5-vs"/>
+  <version value="1.0.0"/>
+  <name value="PromisGlobalSkala5VS"/>
+  <title value="PROMIS Global Health Antwortskala 5-stufig (Ausgezeichnet–Schlecht)"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-07"/>
+  <publisher value="BIH-CEI"/>
+  <contact>
+    <name value="BIH-CEI"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.bihealth.org/"/>
+    </telecom>
+  </contact>
+  <description value="5-stufige Antwortskala der PROMIS-Global-Health-Items Global01 und Global02 (LOINC-Answerlist LL4280-5): 5 = Ausgezeichnet … 1 = Schlecht. Displays in der expansion sind die deutschen Formulierungen der validierten PROMIS-Übersetzung, die englischen LOINC-Displays als designation."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <copyright value="LOINC® ist eingetragene Marke des Regenstrief Institute, Inc. LOINC-Codes und -Answerlists © Regenstrief Institute, Inc., Nutzung unter http://loinc.org/terms-of-use."/>
+  <compose>
+    <include>
+      <system value="http://loinc.org"/>
+      <concept>
+        <code value="LA9206-9"/>
+      </concept>
+      <concept>
+        <code value="LA13913-1"/>
+      </concept>
+      <concept>
+        <code value="LA8967-7"/>
+      </concept>
+      <concept>
+        <code value="LA8968-5"/>
+      </concept>
+      <concept>
+        <code value="LA8969-3"/>
+      </concept>
+    </include>
+  </compose>
+  <expansion>
+    <timestamp value="2026-09-14T00:00:00Z"/>
+    <parameter>
+      <name value="used-codesystem"/>
+      <valueUri value="http://loinc.org|2.83"/>
+    </parameter>
+    <contains>
+      <system value="http://loinc.org"/>
+      <code value="LA9206-9"/>
+      <display value="Ausgezeichnet"/>
+      <designation>
+        <language value="en"/>
+        <value value="Excellent"/>
+      </designation>
+    </contains>
+    <contains>
+      <system value="http://loinc.org"/>
+      <code value="LA13913-1"/>
+      <display value="Sehr gut"/>
+      <designation>
+        <language value="en"/>
+        <value value="Very Good"/>
+      </designation>
+    </contains>
+    <contains>
+      <system value="http://loinc.org"/>
+      <code value="LA8967-7"/>
+      <display value="Gut"/>
+      <designation>
+        <language value="en"/>
+        <value value="Good"/>
+      </designation>
+    </contains>
+    <contains>
+      <system value="http://loinc.org"/>
+      <code value="LA8968-5"/>
+      <display value="Einigermaßen"/>
+      <designation>
+        <language value="en"/>
+        <value value="Fair"/>
+      </designation>
+    </contains>
+    <contains>
+      <system value="http://loinc.org"/>
+      <code value="LA8969-3"/>
+      <display value="Schlecht"/>
+      <designation>
+        <language value="en"/>
+        <value value="Poor"/>
+      </designation>
+    </contains>
+  </expansion>
+</ValueSet>

@@ -1,0 +1,81 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "dem-geschlecht-vs",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|2.0.0"]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet dem-geschlecht-vs</b></p><a name=\"dem-geschlecht-vs\"> </a><a name=\"hcdem-geschlecht-vs\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profils: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html\">CRMI Shareable ValueSet</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablevalueset.html\">CRMI Publishable ValueSet</a> version: 2.0.0</p></div><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion based on <a href=\"CodeSystem-dem-geschlecht.html\">codesystem DEM Geschlecht (Selbstbeschreibung) v1.0.0 (CodeSystem)</a></p><p>This value set expansion contains 5 concepts.</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a name=\"dem-geschlecht-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht-weiblich\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-dem-geschlecht.html#dem-geschlecht-weiblich\">weiblich</a></td><td>Female</td></tr><tr><td><a name=\"dem-geschlecht-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht-maennlich\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-dem-geschlecht.html#dem-geschlecht-maennlich\">maennlich</a></td><td>Male</td></tr><tr><td><a name=\"dem-geschlecht-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht-nicht-binaer\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-dem-geschlecht.html#dem-geschlecht-nicht-binaer\">nicht-binaer</a></td><td>Non-binary</td></tr><tr><td><a name=\"dem-geschlecht-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht-andere\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-dem-geschlecht.html#dem-geschlecht-andere\">andere</a></td><td>Other</td></tr><tr><td><a name=\"dem-geschlecht-vs-https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht-keine-angabe\"> </a><code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-dem-geschlecht.html#dem-geschlecht-keine-angabe\">keine-angabe</a></td><td>Prefer not to say</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/ValueSet/dem-geschlecht-vs",
+  "version" : "1.0.0",
+  "name" : "DemGeschlechtVS",
+  "title" : "DEM Geschlecht",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "Selbstbeschriebenes Geschlecht (Q_SEX).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht"
+    }]
+  },
+  "expansion" : {
+    "timestamp" : "2026-06-10T00:00:00Z",
+    "parameter" : [{
+      "name" : "used-codesystem",
+      "valueUri" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht|1.0.0"
+    }],
+    "contains" : [{
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht",
+      "code" : "weiblich",
+      "display" : "Female"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht",
+      "code" : "maennlich",
+      "display" : "Male"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht",
+      "code" : "nicht-binaer",
+      "display" : "Non-binary"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht",
+      "code" : "andere",
+      "display" : "Other"
+    },
+    {
+      "system" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht",
+      "code" : "keine-angabe",
+      "display" : "Prefer not to say"
+    }]
+  }
+}

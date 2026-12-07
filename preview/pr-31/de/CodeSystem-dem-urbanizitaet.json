@@ -1,0 +1,79 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "dem-urbanizitaet",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|2.0.0",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0"]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem dem-urbanizitaet</b></p><a name=\"dem-urbanizitaet\"> </a><a name=\"hcdem-urbanizitaet\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profils: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html\">CRMI Shareable CodeSystem</a> version: 2.0.0, <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishablecodesystem.html\">CRMI Publishable CodeSystem</a> version: 2.0.0</p></div><p>This case-sensitive code system <code>https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-urbanizitaet</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Deutsch (German, de)</b></td></tr><tr><td style=\"white-space:nowrap\">stadt<a name=\"dem-urbanizitaet-stadt\"> </a></td><td>City</td><td>Stadt</td></tr><tr><td style=\"white-space:nowrap\">dorf-vorort<a name=\"dem-urbanizitaet-dorf-vorort\"> </a></td><td>Town or suburb</td><td>Dorf oder Vorort</td></tr><tr><td style=\"white-space:nowrap\">laendlich<a name=\"dem-urbanizitaet-laendlich\"> </a></td><td>Rural area</td><td>Ländliche Region</td></tr><tr><td style=\"white-space:nowrap\">weiss-nicht<a name=\"dem-urbanizitaet-weiss-nicht\"> </a></td><td>Don't know</td><td>Ich weiss es nicht</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-urbanizitaet",
+  "version" : "1.0.0",
+  "name" : "DemUrbanizitaetCS",
+  "title" : "DEM Urbanizität (Codes)",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-07",
+  "publisher" : "BIH-CEI",
+  "contact" : [{
+    "name" : "BIH-CEI",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.bihealth.org/"
+    }]
+  }],
+  "description" : "Beschreibung des Wohnorts (Q_OECDLITii).",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "stadt",
+    "display" : "City",
+    "designation" : [{
+      "language" : "de",
+      "value" : "Stadt"
+    }]
+  },
+  {
+    "code" : "dorf-vorort",
+    "display" : "Town or suburb",
+    "designation" : [{
+      "language" : "de",
+      "value" : "Dorf oder Vorort"
+    }]
+  },
+  {
+    "code" : "laendlich",
+    "display" : "Rural area",
+    "designation" : [{
+      "language" : "de",
+      "value" : "Ländliche Region"
+    }]
+  },
+  {
+    "code" : "weiss-nicht",
+    "display" : "Don't know",
+    "designation" : [{
+      "language" : "de",
+      "value" : "Ich weiss es nicht"
+    }]
+  }]
+}
