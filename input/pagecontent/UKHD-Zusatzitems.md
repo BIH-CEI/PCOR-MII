@@ -73,7 +73,7 @@ Die DIZ-Implementierungsliste führt ausschließlich **publizierte** Instrumente
 
 Die Variablennamen geben dafür Hinweise: Die meisten sind sprechende Studiendatenbank-Namen (`weight_discharge`, `life_event1_screening`) — für solche Items ist das Risiko klein. Drei Gruppen tragen dagegen **fremde, opake Kürzelschemata**, die Signatur einer Fremdquelle: `bdkm15`/`bdkm16` ([UKHD-PT](Questionnaire-UKHDPT.html)), `erwEV24`–`erwEV26` (`UKHD-BI`, nicht modelliert) und `edp1`–`edp11` ([UKHD-EDP](UKHD-EDP.html), EDI-2-Verdacht). Dort kann ein Verlag betroffen sein.
 
-Dass der Wortlaut dennoch aufgenommen ist, ist eine **bewusste Projektentscheidung zur Erprobung und keine geklärte Rechtslage.** Jede der sechs Ressourcen trägt `status = draft`, `experimental = true` und ein `copyright`, das genau das sagt. Ergibt die Rückmeldung des Standorts eine Einschränkung, wird **je Gruppe** auf metadata-only umgestellt (Muster [WAI](WAI.html)); die Beispielantworten wären nicht betroffen — sie enthalten keine Itemtexte.
+Dass der Wortlaut dennoch aufgenommen ist, ist eine **bewusste Projektentscheidung zur Erprobung und keine geklärte Rechtslage.** Jede der sechs Ressourcen trägt ein `copyright`, das genau das sagt; seit 1.0.0 stehen sie trotzdem auf `status = active` (Projektentscheidung 2026-12-07). Ergibt die Rückmeldung des Standorts eine Einschränkung, wird **je Gruppe** auf metadata-only umgestellt (Muster [WAI](WAI.html)); die Beispielantworten wären nicht betroffen — sie enthalten keine Itemtexte.
 
 ### Offene Punkte zum Dictionary
 

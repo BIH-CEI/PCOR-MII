@@ -41,7 +41,7 @@
 //
 // RECHTELAGE: Standortitems der MHH, in der DIZ-Implementierungsliste nicht geführt; keine
 //   dokumentierte Freigabe, Herkunft des Wortlauts nicht belegt (Muster UKHD-Zusatzitems).
-//   status = draft, experimental = true; bei Einschränkung Umstellung auf metadata-only.
+//   status = active, experimental = false (Entscheidung 2026-12-07, Freigabe des Wortlauts weiter offen); bei Einschränkung Umstellung auf metadata-only.
 //
 // OFFEN (für MHH): (a) Gruppenlabel für MHH_PTH1/MHH_PTH2 im Dictionary nachtragen;
 //   (b) Freigabe des Wortlauts; (c) ob die Gruppen quartalsweise als ein Bogen oder
@@ -55,8 +55,8 @@ Description: "Zuletzt vor der Transplantation durchgeführte Form der Nierenersa
 * insert PR_CS_VS_Version
 * insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhh-nierenersatz"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^caseSensitive = true
 * #1 "Heim-Hämodialyse (Dialyse zu Hause)"
 * #2 "Bauchfelldialyse"
@@ -70,8 +70,8 @@ Description: "Zuletzt vor der Transplantation durchgeführte Form der Nierenersa
 * insert PR_CS_VS_Version
 * insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mhh-nierenersatz-vs"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * include codes from system MhhNierenersatzCS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
@@ -105,8 +105,8 @@ Description: "Quartalsweise Verlaufsbefragung des Standorts Hannover (MHH) für 
 * language = #de-DE
 * insert Version
 * code[+] = PcorQuestionnaireCatalogueCS#ntx-verlauf "NTx-Verlaufsbefragung (MHH)"
-* status = #draft
-* experimental = true
+* status = #active
+* experimental = false
 * subjectType = #Patient
 * date = "2026-11-05"
 * publisher = "BIH-CEI"
