@@ -18,6 +18,7 @@ Description: "Bildet die Variablen-IDs des PCOR-MII Item Level Dictionary (OPDSF
 * url = "https://bih-cei.github.io/PCOR-MII/ConceptMap/pcor-cm-opd-sfk-linkids"
 * name = "PcorCmOpdSfkLinkIds"
 * insert InstanceVersion
+* insert CrmiConceptMap
 * status = #draft
 * experimental = true
 * date = "2026-11-05"

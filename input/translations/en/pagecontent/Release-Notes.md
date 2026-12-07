@@ -23,6 +23,7 @@ Versions are maintained in one place, `input/fsh/rulesets/version.fsh`, and appl
 
 | Version | Date | Theme |
 |---|---|---|
+| **1.0.0** | 2026-12-07 | first stable release: MII PRO 2027 (ballot.2), CRMI, `itemWeight`, SNOMED yes/no, NTx |
 | **0.3.0** | 2026-09-30 | AN battery, design decisions, item mapping |
 | **0.2.0** | 2026-08-05 | PHQ family |
 | **0.1.0** | 2026-06-04 | Initial draft |

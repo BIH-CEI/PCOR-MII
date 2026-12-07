@@ -59,6 +59,7 @@ Title: "BAASIS Häufigkeit 5-stufig (Codes)"
 Description: "Neutral benannte 5-stufige Anzahl-Skala der BAASIS-Teilfragen 1A_a und 1B_a (Stufe 1 bis Stufe 5; offiziell fünf Kategorien von einmal bis mehr als viermal). METADATA-ONLY: Die Originalbezeichnungen der Antwortstufen dürfen nicht veröffentlicht werden. itemWeight-Property je Konzept (1-5) ermöglicht eine spätere Auswertung. Teilfrage 2_a nutzt die eigene Skala BaasisHaeufigkeitZeit5CS."
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-5"
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -89,12 +90,13 @@ Title: "BAASIS Häufigkeit 5-stufig"
 Description: "Neutral benannte 5-stufige Anzahl-Skala der BAASIS-Teilfragen 1A_a und 1B_a (Stufe 1 bis Stufe 5). Metadata-only, siehe BaasisHaeufigkeit5CS."
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/baasis-haeufigkeit-5-vs"
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system BaasisHaeufigkeit5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-5|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-5|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-5"
 * ^expansion.contains[=].code = #stufe-1
 * ^expansion.contains[=].display = "Stufe 1"
@@ -117,6 +119,7 @@ Title: "BAASIS Häufigkeit Zeitabweichung 5-stufig (Codes)"
 Description: "Neutral benannte 5-stufige Häufigkeitsskala der BAASIS-Teilfrage 2_a (Stufe 1 bis Stufe 5). Laut Item Level Dictionary ist diese Skala nicht die Anzahl-Skala der Teilfragen 1A_a/1B_a, sondern eine Raten-Skala (von einmalig bis fast täglich); deshalb ein eigenes CodeSystem, damit die Stufen nicht als dieselbe Skala ausgewertet werden. Die offizielle BAASIS-Erläuterung nennt für alle drei Teilfragen dieselben fünf Anzahl-Kategorien — die Abweichung ist gegen den lizenzierten deutschen Bogen (Version 2021) zu prüfen. METADATA-ONLY: Die Originalbezeichnungen der Antwortstufen dürfen nicht veröffentlicht werden. itemWeight-Property je Konzept (1-5)."
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-zeit-5"
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -147,12 +150,13 @@ Title: "BAASIS Häufigkeit Zeitabweichung 5-stufig"
 Description: "Neutral benannte 5-stufige Häufigkeitsskala der BAASIS-Teilfrage 2_a (Stufe 1 bis Stufe 5). Metadata-only, siehe BaasisHaeufigkeitZeit5CS."
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/baasis-haeufigkeit-zeit-5-vs"
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system BaasisHaeufigkeitZeit5CS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-zeit-5|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-zeit-5|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/baasis-haeufigkeit-zeit-5"
 * ^expansion.contains[=].code = #stufe-1
 * ^expansion.contains[=].display = "Stufe 1"

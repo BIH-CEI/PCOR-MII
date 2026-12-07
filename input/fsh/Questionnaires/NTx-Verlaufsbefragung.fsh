@@ -29,7 +29,7 @@
 //
 // JA/NEIN: nach TC-Terminologien-Best-Practice als SNOMED CT 373066001/373067005 inline
 //   (RuleSet JaNeinSnomed, ADR-013) — erster Bogen in PCOR-MII mit dieser Kodierung; die
-//   Bestandsbögen sind seit 0.9.0 ebenfalls umgestellt. ACHTUNG ETL: Das Dictionary kodiert "Nein"
+//   Bestandsbögen sind seit 1.0.0 ebenfalls umgestellt. ACHTUNG ETL: Das Dictionary kodiert "Nein"
 //   uneinheitlich — 0 bei MHH_DIAL1, MHH_PTX_DIAB, MHH_T01-03; 2 bei MHH_UTI01-04,
 //   MHH_Infekt1-3, MHH_Medi, MHH_PTH1-2. Die SNOMED-Codes sind davon unabhängig; wer
 //   Rohdaten einspielt, muss beide Kodierungen abbilden.
@@ -53,6 +53,7 @@ Id: mhh-nierenersatz
 Title: "NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation (Codes)"
 Description: "Zuletzt vor der Transplantation durchgeführte Form der Nierenersatztherapie (`MHH_DIAL2`). Nominal, Dictionary-Codes 1–4; Option 4 = präemptive Transplantation ohne vorherige Dialyse."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhh-nierenersatz"
 * ^status = #draft
 * ^experimental = true
@@ -67,13 +68,14 @@ Id: mhh-nierenersatz-vs
 Title: "NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation"
 Description: "Zuletzt vor der Transplantation durchgeführte Form der Nierenersatztherapie (`MHH_DIAL2`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/mhh-nierenersatz-vs"
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhhNierenersatzCS
 * ^expansion.timestamp = "2026-11-05T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhh-nierenersatz|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhh-nierenersatz|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhh-nierenersatz"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "Heim-Hämodialyse (Dialyse zu Hause)"

@@ -39,7 +39,7 @@ Nicht in NTx: OPD-SFK (nur PSS und AN) und PHQ-SI. PROMIS-16 und PROMIS-29 + Cog
 
 Die beiden lizenzierten Instrumente BAASIS und MTSOSD-R59 sind als **Variantenpaar** nach [ADR-014](Designentscheidungen.html) angelegt: Die öffentliche Definition hier trägt Struktur, `linkId`s, Antwortformate und Bedingungen ohne Originalwortlaut; die erfassbare Variante mit Wortlaut liegt außerhalb des IG und wird nur an lizenzierte Zentren ausgeliefert.
 
-> **ABQ entfernt (2026-11-16):** Der *Adherence Barriers Questionnaire* (Müller, Kohlmann & Wilke 2015) war bis 0.9.0 als metadata-only-Stub mit Summenscore enthalten. Seine Daten dürfen aus Lizenzgründen nicht an die DIZ übermittelt werden; der Bogen, seine Antwortskala, die Dictionary-Codes `ABQ_01`–`ABQ_16`, die Beispielantwort und der Eintrag im NTx-Manifest wurden deshalb entfernt. Die Auslöse-Bedingung aus dem BAASIS (Nichtadhärenz) ist damit im IG gegenstandslos. Siehe [Rechtelage](Rechtelage.html#ntx).
+> **ABQ entfernt (2026-11-16):** Der *Adherence Barriers Questionnaire* (Müller, Kohlmann & Wilke 2015) war bis 1.0.0 als metadata-only-Stub mit Summenscore enthalten. Seine Daten dürfen aus Lizenzgründen nicht an die DIZ übermittelt werden; der Bogen, seine Antwortskala, die Dictionary-Codes `ABQ_01`–`ABQ_16`, die Beispielantwort und der Eintrag im NTx-Manifest wurden deshalb entfernt. Die Auslöse-Bedingung aus dem BAASIS (Nichtadhärenz) ist damit im IG gegenstandslos. Siehe [Rechtelage](Rechtelage.html#ntx).
 
 **Scores**
 

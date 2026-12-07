@@ -14,7 +14,7 @@
 // Ja/Nein: SNOMED CT 373066001/373067005 inline über die RuleSets in
 //   rulesets/antwortskalen.fsh (ADR-013; JaNeinSnomed, JaNeinNichtZutreffendSnomed für
 //   Q_MONMED, JaNeinKeineAngabeSnomed für Q_GENDERID). Das frühere lokale CodeSystem
-//   dem-antwort mit seinen drei ValueSets ist mit 0.9.0 entfernt (Breaking Change).
+//   dem-antwort mit seinen drei ValueSets ist mit 1.0.0 entfernt (Breaking Change).
 //
 // OFFENE PUNKTE (siehe Mapping-Doc):
 //   - Q_SEX: Geschlecht-VS ggf. an MII-Person-Modul angleichen.
@@ -34,6 +34,7 @@ Id: dem-haeufigkeit-5
 Title: "DEM Häufigkeit (5-stufig) (Codes)"
 Description: "5-stufige Häufigkeitsskala für finanzielle Sorgen (MONMEAL/MONRENT/MONBILLS). Quelle: Commonwealth Fund 2017."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -58,6 +59,7 @@ Id: dem-leichtigkeit-6
 Title: "DEM Leichtigkeit Unterstützung (6-stufig) (Codes)"
 Description: "Skala zur erlebten Leichtigkeit, Unterstützung zu erhalten (WHODIS1/WHODIS2)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -85,6 +87,7 @@ Id: dem-isced-de
 Title: "DEM Bildungsabschluss (ISCED-2011/KMK)"
 Description: "Höchster Bildungsabschluss nach ISCED-2011 / KMK-Systematik (Q_ISCED)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -101,6 +104,7 @@ Id: dem-erwerbsstatus
 Title: "DEM Erwerbsstatus (OECD)"
 Description: "Aktuelle Arbeitssituation nach OECD Measuring Financial Literacy (Q_OECDLIT5a)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -143,6 +147,7 @@ Id: dem-einkommen
 Title: "DEM Haushaltseinkommen (Bänder)"
 Description: "Netto-Haushaltseinkommen in Kategorien (Q_OECDLIT7a). Die ursprüngliche deutsche Übersetzung liegt in de-CH vor (Schweizer PaRIS-Fassung, Bänder bis CHF 3630 / zwischen CHF 3630 und CHF 6050 / ab CHF 6050 pro Monat). Für PCOR-MII sind die Bänder auf deutsche Gehaltsdaten angepasst: EUR-Terzile nach IW Köln (Institut der deutschen Wirtschaft, Niehues/Stockhausen). Das ist KEINE Währungsumrechnung, sondern eine eigenständige Skala — CHF 3630 entspräche grob 3.800 EUR, nicht 2.300 EUR. Weil der Wortlaut damit deutsch und nicht schweizerisch ist, tragen die Designations hier de-DE; die übrigen DEM-Antwortskalen behalten ihren Schweizer Wortlaut nach ADR-005 bewusst bei."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -167,6 +172,7 @@ Id: dem-urbanizitaet
 Title: "DEM Urbanizität (Codes)"
 Description: "Beschreibung des Wohnorts (Q_OECDLITii)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -188,6 +194,7 @@ Id: dem-rentenstatus
 Title: "DEM Rentenstatus (Codes)"
 Description: "Rentenstatus (GIPS10)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -201,6 +208,7 @@ Id: dem-zigaretten-band
 Title: "DEM Zigaretten pro Tag (Bänder)"
 Description: "Anzahl Zigaretten pro Tag in Bändern (GIPS57b)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -214,6 +222,7 @@ Id: dem-beziehungsstatus
 Title: "DEM Beziehungsstatus (Codes)"
 Description: "Partnerschaftsstatus (GIPS04)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -225,6 +234,7 @@ Id: dem-geschlecht
 Title: "DEM Geschlecht (Selbstbeschreibung)"
 Description: "Selbstbeschriebenes Geschlecht (Q_SEX). HINWEIS: Im MII-Kontext bevorzugt an das MII-Person-Modul (Geschlecht / gender-amtlich-de) angleichen."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -260,12 +270,13 @@ Id: dem-haeufigkeit-5-vs
 Title: "DEM Häufigkeit (5-stufig)"
 Description: "5-stufige Häufigkeitsskala (MONMEAL/MONRENT/MONBILLS)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemHaeufigkeit5CS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-haeufigkeit-5|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-haeufigkeit-5|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-haeufigkeit-5"
 * ^expansion.contains[0].code = #staendig
 * ^expansion.contains[0].display = "Always"
@@ -287,12 +298,13 @@ Id: dem-leichtigkeit-6-vs
 Title: "DEM Leichtigkeit Unterstützung (6-stufig)"
 Description: "Leichtigkeit, Unterstützung zu erhalten (WHODIS1/2)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemLeichtigkeit6CS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-leichtigkeit-6|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-leichtigkeit-6|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-leichtigkeit-6"
 * ^expansion.contains[0].code = #sehr-einfach
 * ^expansion.contains[0].display = "Very easy"
@@ -317,12 +329,13 @@ Id: dem-isced-vs
 Title: "DEM Bildungsabschluss (ISCED)"
 Description: "Höchster Bildungsabschluss (Q_ISCED)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemIscedCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-isced-de|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-isced-de|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-isced-de"
 * ^expansion.contains[0].code = #primar
 * ^expansion.contains[0].display = "Primarstufe (inkl. 4-6 Jahre Grund- o. Förderschule)"
@@ -350,12 +363,13 @@ Id: dem-erwerbsstatus-vs
 Title: "DEM Erwerbsstatus"
 Description: "Aktuelle Arbeitssituation (Q_OECDLIT5a)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemErwerbsstatusCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-erwerbsstatus|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-erwerbsstatus|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-erwerbsstatus"
 * ^expansion.contains[0].code = #selbststaendig
 * ^expansion.contains[0].display = "Self-employed [work for yourself]"
@@ -395,12 +409,13 @@ Id: dem-einkommen-vs
 Title: "DEM Haushaltseinkommen"
 Description: "Einkommensbänder (Q_OECDLIT7a)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemEinkommenCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-einkommen|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-einkommen|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-einkommen"
 * ^expansion.contains[0].code = #band-niedrig
 * ^expansion.contains[0].display = "Up to €2,300 a month"
@@ -422,12 +437,13 @@ Id: dem-urbanizitaet-vs
 Title: "DEM Urbanizität"
 Description: "Wohnort-Typ (Q_OECDLITii)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemUrbanizitaetCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-urbanizitaet|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-urbanizitaet|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-urbanizitaet"
 * ^expansion.contains[0].code = #stadt
 * ^expansion.contains[0].display = "City"
@@ -446,12 +462,13 @@ Id: dem-rentenstatus-vs
 Title: "DEM Rentenstatus"
 Description: "Rentenstatus (GIPS10)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemRentenstatusCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-rentenstatus|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-rentenstatus|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-rentenstatus"
 * ^expansion.contains[0].code = #keine
 * ^expansion.contains[0].display = "Keine Rente"
@@ -470,12 +487,13 @@ Id: dem-zigaretten-band-vs
 Title: "DEM Zigaretten pro Tag"
 Description: "Zigaretten/Tag in Bändern (GIPS57b)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemZigarettenBandCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-zigaretten-band|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-zigaretten-band|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-zigaretten-band"
 * ^expansion.contains[0].code = #b1
 * ^expansion.contains[0].display = "1-10"
@@ -494,12 +512,13 @@ Id: dem-beziehungsstatus-vs
 Title: "DEM Beziehungsstatus"
 Description: "Partnerschaftsstatus (GIPS04)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemBeziehungsstatusCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-beziehungsstatus"
 * ^expansion.contains[0].code = #keine-feste
 * ^expansion.contains[0].display = "Keine feste Partnerschaft"
@@ -512,12 +531,13 @@ Id: dem-geschlecht-vs
 Title: "DEM Geschlecht"
 Description: "Selbstbeschriebenes Geschlecht (Q_SEX)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system DemGeschlechtCS
 * ^expansion.timestamp = "2026-06-10T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/dem-geschlecht"
 * ^expansion.contains[0].code = #weiblich
 * ^expansion.contains[0].display = "Female"
@@ -600,7 +620,7 @@ Description: "Screening-Fragebogen zur Soziodemographie (Kategorie DEM). Folgt d
 
 // Designentscheidungen direkt am Questionnaire (designNote)
 * extension[+].url = $designNote
-* extension[=].valueMarkdown = "**Wortlaut wird unverändert übernommen.** Der deutsche Text der PaRIS-Blöcke stammt aus der **Schweizer** PaRIS-Fassung (Belege: „einschliesslich“ in `WHODIS1`, sechsmal „Ich weiss es nicht“, CHF-Einkommensbänder im Layoutblatt des Item Level Dictionary). Die Helvetismen werden **bewusst beibehalten** und nicht eingedeutscht. Drei Gründe: (1) **Validierung** — der Wortlaut ist im TRAPD-Verfahren sprachlich validiert; eine Änderung macht aus dem validierten Item ein anderes. (2) **Rechte** — eine unveränderte Übernahme bleibt Nachnutzung von OECD-Material; eine Bearbeitung würde PCOR-MII zum Urheber einer Adaption machen und den Adaptions-Disclaimer der OECD-Bedingungen auslösen. (3) **Vergleichbarkeit** — der Wortlaut entspricht dem, unter dem die Schweizer PaRIS-Daten erhoben wurden.\n\n**Mehrsprachigkeit — umgesetzt (2026-09-29):** `item.text` trägt den englischen Originalwortlaut aus dem publizierten PaRIS-PQ; die Schweizer Fassung hängt als `translation`-Extension mit `de-CH` daran (19 Items). Ebenso tragen die sechs DEM-eigenen Antwortskalen englische Displays mit `de-CH`-Designation (36 Konzepte). Muster und RuleSets stammen aus dem MII-PRO-Modul.\n\n**Bewusst deutsch-primär geblieben:** `AGE` (in PCOR-MII auf Geburtsdatum umgestellt, entspricht nicht mehr dem PaRIS-Altersband), `Q_GENDERID` (im PaRIS-PQ nur als länderspezifische Frage ohne Wortlaut geführt), `Zipcode` und `CPCOR_REQ` (nicht aus PaRIS), `GIPS04`/`GIPS10` samt ihrer Antwortskalen (GI-PS — dessen Lizenz untersagt eine Übersetzung ausdrücklich), `DemIscedCS` (Bildungsabschlüsse nach deutschem KMK-System, keine Übersetzung des PaRIS-Wortlauts, sondern eigenständige Anpassung) sowie die Ja/Nein-Antworten, die seit 0.9.0 als SNOMED CT inline kodiert sind (ADR-013) und ihre Designations aus SNOMED CT beziehen. Siehe <https://bih-cei.github.io/PCOR-MII/Designentscheidungen.html>."
+* extension[=].valueMarkdown = "**Wortlaut wird unverändert übernommen.** Der deutsche Text der PaRIS-Blöcke stammt aus der **Schweizer** PaRIS-Fassung (Belege: „einschliesslich“ in `WHODIS1`, sechsmal „Ich weiss es nicht“, CHF-Einkommensbänder im Layoutblatt des Item Level Dictionary). Die Helvetismen werden **bewusst beibehalten** und nicht eingedeutscht. Drei Gründe: (1) **Validierung** — der Wortlaut ist im TRAPD-Verfahren sprachlich validiert; eine Änderung macht aus dem validierten Item ein anderes. (2) **Rechte** — eine unveränderte Übernahme bleibt Nachnutzung von OECD-Material; eine Bearbeitung würde PCOR-MII zum Urheber einer Adaption machen und den Adaptions-Disclaimer der OECD-Bedingungen auslösen. (3) **Vergleichbarkeit** — der Wortlaut entspricht dem, unter dem die Schweizer PaRIS-Daten erhoben wurden.\n\n**Mehrsprachigkeit — umgesetzt (2026-09-29):** `item.text` trägt den englischen Originalwortlaut aus dem publizierten PaRIS-PQ; die Schweizer Fassung hängt als `translation`-Extension mit `de-CH` daran (19 Items). Ebenso tragen die sechs DEM-eigenen Antwortskalen englische Displays mit `de-CH`-Designation (36 Konzepte). Muster und RuleSets stammen aus dem MII-PRO-Modul.\n\n**Bewusst deutsch-primär geblieben:** `AGE` (in PCOR-MII auf Geburtsdatum umgestellt, entspricht nicht mehr dem PaRIS-Altersband), `Q_GENDERID` (im PaRIS-PQ nur als länderspezifische Frage ohne Wortlaut geführt), `Zipcode` und `CPCOR_REQ` (nicht aus PaRIS), `GIPS04`/`GIPS10` samt ihrer Antwortskalen (GI-PS — dessen Lizenz untersagt eine Übersetzung ausdrücklich), `DemIscedCS` (Bildungsabschlüsse nach deutschem KMK-System, keine Übersetzung des PaRIS-Wortlauts, sondern eigenständige Anpassung) sowie die Ja/Nein-Antworten, die seit 1.0.0 als SNOMED CT inline kodiert sind (ADR-013) und ihre Designations aus SNOMED CT beziehen. Siehe <https://bih-cei.github.io/PCOR-MII/Designentscheidungen.html>."
 
 // ── Gruppe: Medizinische Vorgeschichte (Anthropometrie) ───────────────────────
 // Anthropometrie (Q_WB151/152) ist laut Item Level Dictionary Kategorie MHI

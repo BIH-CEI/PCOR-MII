@@ -27,6 +27,7 @@ Id: ukhd-an-dauer-angabe
 Title: "UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status (Codes)"
 Description: "Einheit bzw. Angabe-Status für die Dauer der Essstörung (`AN_biography`): Monate, Jahre oder „weiß ich nicht“. Der Zahlenwert steht im Hilfsitem `AN_biography-wert`."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-dauer-angabe"
 * ^status = #draft
 * ^experimental = true
@@ -40,13 +41,14 @@ Id: ukhd-an-dauer-angabe-vs
 Title: "UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status"
 Description: "Einheit bzw. Angabe-Status für die Dauer der Essstörung (`AN_biography`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-dauer-angabe-vs"
 * ^status = #draft
 * ^experimental = true
 * include codes from system UkhdAnDauerAngabeCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-dauer-angabe|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-dauer-angabe|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-dauer-angabe"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "seit … Monaten"
@@ -64,6 +66,7 @@ Id: ukhd-an-bmi-angabe
 Title: "UKHD-AN Niedrigster BMI — Angabe-Status (Codes)"
 Description: "Angabe-Status für den niedrigsten BMI (`lowBMI`): Wert wird angegeben oder „weiß ich nicht“. Der Zahlenwert steht im Hilfsitem `lowBMI-wert`."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-bmi-angabe"
 * ^status = #draft
 * ^experimental = true
@@ -76,13 +79,14 @@ Id: ukhd-an-bmi-angabe-vs
 Title: "UKHD-AN Niedrigster BMI — Angabe-Status"
 Description: "Angabe-Status für den niedrigsten BMI (`lowBMI`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-bmi-angabe-vs"
 * ^status = #draft
 * ^experimental = true
 * include codes from system UkhdAnBmiAngabeCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-bmi-angabe|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-bmi-angabe|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-bmi-angabe"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "BMI-Wert"

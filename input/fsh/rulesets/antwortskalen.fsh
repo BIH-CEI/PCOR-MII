@@ -28,7 +28,7 @@
 //   Ja/Nein zählt, ist die itemWeight-Extension an der answerOption nachzurüsten
 //   (SDC 3, Muster [[itemweight-statt-ordinalvalue]] im Modul: itemWeight).
 //
-// MIGRATION (2026-11-10, Release 0.9.0): Alle sieben Bestandsbögen (DEM, MHI, ACE,
+// MIGRATION (2026-11-10, Release 1.0.0): Alle sieben Bestandsbögen (DEM, MHI, ACE,
 //   EDE-Q6, UKHD-LE, UKHD-ND, PHQ-D Panik-Block; 26 Items) sind auf diese RuleSets
 //   umgestellt; das lokale CodeSystem dem-antwort und seine drei ValueSets sind entfernt.
 //   Breaking Change gegenüber 0.3.0 (Release-Notes). Die beiden dreiwertigen Fälle des DEM

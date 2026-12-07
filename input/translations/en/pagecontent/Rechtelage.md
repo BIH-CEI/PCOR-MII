@@ -30,7 +30,7 @@ In practice: **freely accessible is not freely reusable.** A publisher offering 
 | Instrument | Rights situation | Modelling in PCOR-MII | Open |
 |---|---|---|---|
 | PHQ-9/-8, PHQ-15, GAD-7, EURONET-SOMA, SSD-12, WI-7, SCOFF, ISR-Z, PC-PTSD, WHODAS 2.0, PROMIS-16/-29/Cognitive Function, EQ-5D-5L | governed in the **MII PRO module** (free or usage agreement CPCOR, WHO, EuroQol) | referenced, not rebuilt ([ADR-002](Designentscheidungen.html)) | — |
-| [PROMIS-GH](PROMIS.html) (Global01/02) | CPCOR agreement | 2-item subset, `derivedFrom` the module definition | `linkId`s and continued existence — [below](#promis-gh) |
+| [PROMIS-GH](PROMIS.html) (Global01/02) | CPCOR agreement | 2-item subset, `derivedFrom` the module definition | decided 2026-12-07 — [below](#promis-gh) |
 | [DEM](Demographie.html) | OECD items: non-commercial use and translation permitted ✅ · four PaRIS third-party instruments (NHIS, Commonwealth Fund, MED-HIMS, WHO Model Disability Survey): check open · GI-PS (2 items): consent required | complete, `copyright` with provenance breakdown and OECD disclaimer | [DEM/MHI provenance](#dem-mhi) |
 | [MHI](MHI.html) | GI-PS (9 items): consent required · 34 site items (UKHD-W, UKHD-AN, UKHD-MEDI, UKE-MEDI): no documented clearance, trivial factual questions | complete | [DEM/MHI provenance](#dem-mhi), [site groups](#standortgruppen) |
 | [OPD-SFK](OPD-SFK.html) | published, rights with authors/publisher — free **after consultation** | complete with sum score | — |
@@ -159,9 +159,11 @@ The two instruments are metadata-only with a private collectable variant ([ADR-0
 <a name="promis-gh"></a>
 
 #### PROMIS-GH — `linkId`s and continued existence of the 2-item questionnaire
-**Status:** open, added 2026-11-11 · **Decision:** maintainer and use-case lead
+**Status:** **decided 2026-12-07** (added 2026-11-11) · **Decision:** maintainer
 
-Since 2027.0.0-ballot.2 the MII PRO module carries the complete PROMIS Scale v1.2 – Global Health (`mii-qst-pro-promis-global-health`, 10 items, status `draft`; German translation there so far only for Global01, Global02 and Global07). [`PROMISGH`](Questionnaire-PROMISGH.html) is declared via `derivedFrom` as its 2-item subset. Two questions: (1) the `linkId`s here are the dictionary variables `Global01`/`Global02`, upstream the same items are `promis-global01`/`promis-global02` — [ADR-008](Designentscheidungen.html) would argue for the upstream IDs, which would be a breaking change for existing responses. (2) If the local questionnaire is dropped in favour of the module definition, the sites collect ten items instead of two — that is decided by the collection plan, not by the technology.
+**Decision:** the 2-item questionnaire stays in PCOR-MII, the `linkId`s stay `Global01`/`Global02` — no breaking change for existing responses. The complete GH-10 stays in the MII PRO module and comes with its final version. CI checks that codes, wording and scale match the module definition ([test cases](Beispiele.html#tests)).
+
+**Background:** since 2027.0.0-ballot.2 the MII PRO module carries the complete PROMIS Scale v1.2 – Global Health (`mii-qst-pro-promis-global-health`, 10 items, status `draft`; German translation there so far only for Global01, Global02 and Global07). [`PROMISGH`](Questionnaire-PROMISGH.html) is declared via `derivedFrom` as its 2-item subset. Two questions: (1) the `linkId`s here are the dictionary variables `Global01`/`Global02`, upstream the same items are `promis-global01`/`promis-global02` — [ADR-008](Designentscheidungen.html) would argue for the upstream IDs, which would be a breaking change for existing responses. (2) If the local questionnaire is dropped in favour of the module definition, the sites collect ten items instead of two — that is decided by the collection plan, not by the technology.
 
 <a name="an-scoring"></a>
 

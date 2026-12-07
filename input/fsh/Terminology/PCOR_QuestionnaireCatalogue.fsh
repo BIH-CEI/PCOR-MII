@@ -43,6 +43,7 @@ Title: "PCOR-MII Questionnaire-Katalog"
 Description: "Ein Code je PCOR-MII-eigenem Questionnaire, für `Questionnaire.code`. Anders als die Canonical, die das **Artefakt** identifiziert, bezeichnet der Katalogcode das **Instrument** — damit mehrere Fassungen desselben Bogens als solche erkennbar sind (ADR-007). Lokal vergeben, weil weder LOINC noch SNOMED CT noch der MII-Questionnaire-Katalog Codes für diese Bögen führen; `Questionnaire.code` ist `0..*`, ein späterer Code wird also ergänzt statt ersetzt (ADR-004)."
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/pcor-questionnaire-catalogue"
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^date = "2026-10-01"

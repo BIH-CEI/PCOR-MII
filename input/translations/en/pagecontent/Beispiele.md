@@ -23,7 +23,7 @@ One `Bundle` of type `collection` per assessment visit, with the patient resourc
 | [PSS — screening](Bundle-pcor-mii-exa-bundle-pss-screening.html) | PSS | 2026-06-25 | 22 | the complete PSS battery: DEM, MHI, OPD-SFK, GSLTPAQ, EXPECT, IPQ-S, WAI, PHQ-D panic block and PROMIS-GH as PCOR-MII questionnaires plus twelve responses to MII PRO questionnaires (PHQ-9, GAD-7, PHQ-15, SSD-12, WHODAS-12, EURONET-SOMA, WI-7, SCOFF, ISR-Z, PC-PTSD, PROMIS-16, PROMIS Cognitive Function). The full PHQ-9 is answered because the screening visit is an on-site visit with an immediate physician contact |
 | [NTx — initial assessment](Bundle-pcor-mii-exa-bundle-ntx-erstbefragung.html) | NTx | 2026-10-06 | 5 | MHI-NTx (screening), NTx follow-up questionnaire and the two **metadata-only responses** to BAASIS and MTSOSD-R59 (only `linkId`s and codes, no wording) |
 
-The responses to MII PRO questionnaires are JSON files under `input/examples/` and reference the upstream canonicals with the version pin `|2027.0.0-ballot.2`; the responses to PCOR-MII questionnaires are FHIR Shorthand instances with the pin `|0.9.0`. Both forms sit side by side in the bundle.
+The responses to MII PRO questionnaires are JSON files under `input/examples/` and reference the upstream canonicals with the version pin `|2027.0.0-ballot.2`; the responses to PCOR-MII questionnaires are FHIR Shorthand instances with the pin `|1.0.0`. Both forms sit side by side in the bundle.
 
 ### All example responses
 
@@ -66,7 +66,7 @@ The **Shows** column names what the response demonstrates beyond mere validity. 
 |---|---|---|
 | [DEMPSSResponse](QuestionnaireResponse-DEMPSSResponse.html) | [DEM](Questionnaire-DEM.html) | demographics of the PSS patient |
 | [MHIPSSResponse](QuestionnaireResponse-MHIPSSResponse.html) | [MHI](Questionnaire-MHI.html) | medical history **without** the AN group; diagnosis, anthropometry and medication of the PSS history |
-| [OPDSFKResponse](QuestionnaireResponse-OPDSFKResponse.html) | [OPDSFK](Questionnaire-OPDSFK.html) | twelve items, the calculated global score (sum 26 of 48; until 0.9.0 this wrongly held a mean) and the three exploratory subscales (11, 8, 7) |
+| [OPDSFKResponse](QuestionnaireResponse-OPDSFKResponse.html) | [OPDSFK](Questionnaire-OPDSFK.html) | twelve items, the calculated global score (sum 26 of 48; until 1.0.0 this wrongly held a mean) and the three exploratory subscales (11, 8, 7) |
 | [GSLTPAQResponse](QuestionnaireResponse-GSLTPAQResponse.html) | [GSLTPAQ](Questionnaire-GSLTPAQ.html) | leisure-time activity |
 | [EXPECTResponse](QuestionnaireResponse-EXPECTResponse.html) | [EXPECT](Questionnaire-EXPECT.html) | three NRS values on the expected course |
 | [IPQSResponse](QuestionnaireResponse-IPQSResponse.html) | [IPQS](Questionnaire-IPQS.html) | open causal question as free text |

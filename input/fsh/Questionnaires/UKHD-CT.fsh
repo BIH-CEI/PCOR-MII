@@ -36,6 +36,7 @@ Id: ukhd-an-behandlungsstatus
 Title: "UKHD-AN Aktueller Behandlungsstatus (Codes)"
 Description: "Vier Stufen des aktuellen psychotherapeutischen Behandlungsstatus (`treatment_outpatient`). Bewusst ohne `itemWeight`: Die Skala mischt Behandlungsstatus (Stufen 1/2) und Setting (Stufen 3/4)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-behandlungsstatus"
 * ^status = #draft
 * ^experimental = true
@@ -50,13 +51,14 @@ Id: ukhd-an-behandlungsstatus-vs
 Title: "UKHD-AN Aktueller Behandlungsstatus"
 Description: "Vier Stufen des aktuellen psychotherapeutischen Behandlungsstatus (`treatment_outpatient`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-behandlungsstatus-vs"
 * ^status = #draft
 * ^experimental = true
 * include codes from system UkhdAnBehandlungsstatusCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-behandlungsstatus|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-behandlungsstatus|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-behandlungsstatus"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "nein"

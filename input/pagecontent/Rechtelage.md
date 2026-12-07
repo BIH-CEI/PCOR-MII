@@ -30,7 +30,7 @@ Praktisch folgt daraus: **Frei zugänglich ist nicht frei nachnutzbar.** Dass ei
 | Instrument | Rechtelage | Modellierung in PCOR-MII | Offen |
 |---|---|---|---|
 | PHQ-9/-8, PHQ-15, GAD-7, EURONET-SOMA, SSD-12, WI-7, SCOFF, ISR-Z, PC-PTSD, WHODAS 2.0, PROMIS-16/-29/Cognitive Function, EQ-5D-5L | im **MII-PRO-Modul** geregelt (frei bzw. Nutzungsvereinbarung CPCOR, WHO, EuroQol) | referenziert, nicht nachgebaut ([ADR-002](Designentscheidungen.html)) | — |
-| [PROMIS-GH](PROMIS.html) (Global01/02) | CPCOR-Vereinbarung | 2-Item-Zuschnitt, `derivedFrom` der Modul-Definition | `linkId`s und Fortbestand — [unten](#promis-gh) |
+| [PROMIS-GH](PROMIS.html) (Global01/02) | CPCOR-Vereinbarung | 2-Item-Zuschnitt, `derivedFrom` der Modul-Definition | entschieden 2026-12-07 — [unten](#promis-gh) |
 | [DEM](Demographie.html) | OECD-Items: Nutzung und Übersetzung nicht-kommerziell erlaubt ✅ · vier PaRIS-Drittinstrumente (NHIS, Commonwealth Fund, MED-HIMS, WHO Model Disability Survey): Prüfung offen · GI-PS (2 Items): Zustimmung nötig | vollständig, `copyright` mit Herkunftsaufschlüsselung und OECD-Disclaimer | [DEM/MHI-Herkunft](#dem-mhi) |
 | [MHI](MHI.html) | GI-PS (9 Items): Zustimmung nötig · 34 Standort-Items (UKHD-W, UKHD-AN, UKHD-MEDI, UKE-MEDI): keine Freigabe dokumentiert, triviale Faktenfragen | vollständig | [DEM/MHI-Herkunft](#dem-mhi), [Standortgruppen](#standortgruppen) |
 | [OPD-SFK](OPD-SFK.html) | publiziert, Rechte bei Autor:innen/Verlag — frei **nach erfolgter Rücksprache** | vollständig mit Summenscore | — |
@@ -166,9 +166,11 @@ Die beiden Instrumente sind metadata-only mit privater erfassbarer Variante ([AD
 <a name="promis-gh"></a>
 
 #### PROMIS-GH — `linkId`s und Fortbestand des 2-Item-Bogens
-**Status:** offen, aufgenommen 2026-11-11 · **Entscheidung:** Maintainer und Use-Case-Leitung
+**Status:** **entschieden 2026-12-07** (aufgenommen 2026-11-11) · **Entscheidung:** Maintainer
 
-Das MII-PRO-Modul führt seit 2027.0.0-ballot.2 die vollständige PROMIS Scale v1.2 – Global Health (`mii-qst-pro-promis-global-health`, 10 Items, Status `draft`; deutsche Übersetzung dort bisher nur für Global01, Global02 und Global07). [`PROMISGH`](Questionnaire-PROMISGH.html) ist per `derivedFrom` als 2-Item-Zuschnitt davon ausgewiesen. Zwei Fragen: (1) Die `linkId`s hier sind die Dictionary-Variablen `Global01`/`Global02`, upstream heißen dieselben Items `promis-global01`/`promis-global02` — [ADR-008](Designentscheidungen.html) spräche für die Upstream-IDs, das wäre ein Breaking Change für Bestandsantworten. (2) Entfällt der lokale Bogen zugunsten der Modul-Definition, erheben die Standorte zehn statt zwei Items — das entscheidet der Erhebungsplan, nicht die Technik.
+**Entscheidung:** Der 2-Item-Bogen bleibt in PCOR-MII, die `linkId`s bleiben `Global01`/`Global02` — kein Breaking Change für Bestandsantworten. Die vollständige GH-10 bleibt im MII-PRO-Modul und kommt mit dessen finaler Version. Die Übereinstimmung von Codes, Wortlaut und Skala mit der Modul-Definition prüft die CI ([Testfälle](Beispiele.html#tests)).
+
+**Ausgangslage:** Das MII-PRO-Modul führt seit 2027.0.0-ballot.2 die vollständige PROMIS Scale v1.2 – Global Health (`mii-qst-pro-promis-global-health`, 10 Items, Status `draft`; deutsche Übersetzung dort bisher nur für Global01, Global02 und Global07). [`PROMISGH`](Questionnaire-PROMISGH.html) ist per `derivedFrom` als 2-Item-Zuschnitt davon ausgewiesen. Zwei Fragen: (1) Die `linkId`s hier sind die Dictionary-Variablen `Global01`/`Global02`, upstream heißen dieselben Items `promis-global01`/`promis-global02` — [ADR-008](Designentscheidungen.html) spräche für die Upstream-IDs, das wäre ein Breaking Change für Bestandsantworten. (2) Entfällt der lokale Bogen zugunsten der Modul-Definition, erheben die Standorte zehn statt zwei Items — das entscheidet der Erhebungsplan, nicht die Technik.
 
 <a name="an-scoring"></a>
 

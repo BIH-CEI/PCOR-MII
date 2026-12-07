@@ -205,6 +205,7 @@ Id: ansocq-koerperteile
 Title: "ANSOCQ Item 3 — Körperteile (Codes)"
 Description: "Fünf Feststellungen des ANSOCQ-Items 3 (Körperteile bei Gewichtszunahme), Stadien 1-5. itemWeight-Property je Konzept. Jedes Item trägt in `item.code` seine PCOR-MII-Dictionary-Variable — das ist der PCOR-MII-Code des Items. Hier stimmt sie mit der Itemnummer überein."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -253,12 +254,13 @@ Id: ansocq-koerperteile-vs
 Title: "ANSOCQ Item 3 — Körperteile"
 Description: "Fünf Feststellungen des ANSOCQ-Items 3 (Körperteile bei Gewichtszunahme), Stadien 1-5."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system AnsocqKoerperteileCS
 * ^expansion.timestamp = "2026-09-23T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ansocq-koerperteile|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ansocq-koerperteile|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ansocq-koerperteile"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "There is no way I would be prepared to gain weight on these body parts."
@@ -280,6 +282,7 @@ Id: ansocq-gedanken
 Title: "ANSOCQ Item 14 — Gedanken an Nahrung und Gewicht (Codes)"
 Description: "Fünf Feststellungen des ANSOCQ-Items 14 (Zeit mit Gedanken an Nahrung und Gewicht), Stadien 1-5. itemWeight-Property je Konzept."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -328,12 +331,13 @@ Id: ansocq-gedanken-vs
 Title: "ANSOCQ Item 14 — Gedanken an Nahrung und Gewicht"
 Description: "Fünf Feststellungen des ANSOCQ-Items 14 (Zeit mit Gedanken an Nahrung und Gewicht), Stadien 1-5."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system AnsocqGedankenCS
 * ^expansion.timestamp = "2026-09-23T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ansocq-gedanken|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ansocq-gedanken|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ansocq-gedanken"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "There is nothing wrong with the amount of time I spend thinking about food and my weight."

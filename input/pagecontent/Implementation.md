@@ -33,7 +33,7 @@ Dadurch bleibt jede erfasste Antwort eindeutig der Frage zugeordnet – auch üb
     ]
   },
   "language": "de-DE",
-  "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PHQPANIK|0.9.0",
+  "questionnaire": "https://bih-cei.github.io/PCOR-MII/Questionnaire/PHQPANIK|1.0.0",
   "status": "completed",
   "subject": { "reference": "Patient/pcor-mii-exa-patient-pss" },
   "authored": "2026-06-25T12:05:00+02:00",

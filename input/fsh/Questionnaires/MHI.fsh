@@ -3,6 +3,7 @@ Id: mhi-cpcor-diag
 Title: "MHI Diagnosegruppe (CPCOR) (Codes)"
 Description: "Diagnosegruppe zur Selbstzuordnung (CPCOR-DIAG)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -16,12 +17,13 @@ Id: mhi-cpcor-diag-vs
 Title: "MHI Diagnosegruppe (CPCOR)"
 Description: "Diagnosegruppe zur Selbstzuordnung (CPCOR-DIAG)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhiCpcorDiagCS
 * ^expansion.timestamp = "2026-06-17T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-cpcor-diag"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "Essstörung"
@@ -40,6 +42,7 @@ Id: mhi-chronisch
 Title: "MHI Chronische Erkrankungen (GIPS13) (Codes)"
 Description: "Liste chronischer Erkrankungen (GIPS13, Mehrfachauswahl)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -74,12 +77,13 @@ Id: mhi-chronisch-vs
 Title: "MHI Chronische Erkrankungen (GIPS13)"
 Description: "Liste chronischer Erkrankungen (GIPS13, Mehrfachauswahl)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhiChronischCS
 * ^expansion.timestamp = "2026-06-17T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-chronisch|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-chronisch|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-chronisch"
 * ^expansion.contains[=].code = #0
 * ^expansion.contains[=].display = "keine chronische Erkrankung"
@@ -161,6 +165,7 @@ Id: mhi-einnahmezeit
 Title: "MHI Einnahmezeitpunkt Medikament (Codes)"
 Description: "Tageszeit der Medikamenteneinnahme (medi_02_time)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -175,12 +180,13 @@ Id: mhi-einnahmezeit-vs
 Title: "MHI Einnahmezeitpunkt Medikament"
 Description: "Tageszeit der Medikamenteneinnahme (medi_02_time)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhiEinnahmezeitCS
 * ^expansion.timestamp = "2026-06-17T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-einnahmezeit|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-einnahmezeit|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-einnahmezeit"
 * ^expansion.contains[=].code = #0
 * ^expansion.contains[=].display = "morgens"
@@ -202,6 +208,7 @@ Id: mhi-gewichtsmethode
 Title: "MHI Gewichtsmessung Methode (Codes)"
 Description: "Wie wurde das Gewicht ermittelt? (weight_outpatient_2)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -217,12 +224,13 @@ Id: mhi-gewichtsmethode-vs
 Title: "MHI Gewichtsmessung Methode"
 Description: "Wie wurde das Gewicht ermittelt? (weight_outpatient_2)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhiGewichtsmethodeCS
 * ^expansion.timestamp = "2026-06-17T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-gewichtsmethode|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-gewichtsmethode|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-gewichtsmethode"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "Hausarzt"
@@ -247,6 +255,7 @@ Id: mhi-an-subtyp
 Title: "MHI Anorexia-nervosa-Subtyp (Codes)"
 Description: "Subtyp der Anorexia nervosa (AN_subtyp)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -260,12 +269,13 @@ Id: mhi-an-subtyp-vs
 Title: "MHI Anorexia-nervosa-Subtyp"
 Description: "Subtyp der Anorexia nervosa (AN_subtyp)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhiAnSubtypCS
 * ^expansion.timestamp = "2026-06-17T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-an-subtyp|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-an-subtyp|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-an-subtyp"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "restriktiver Typ (Kontrolle des Gewichts vorwiegend über geringe Nahrungsaufnahme und/oder Sport)"
@@ -284,6 +294,7 @@ Id: mhi-gewicht-angabe
 Title: "MHI Gewichtsangabe (Codes)"
 Description: "Einheit/Angabe-Status für Gewicht (Q_WB151)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -296,12 +307,13 @@ Id: mhi-gewicht-angabe-vs
 Title: "MHI Gewichtsangabe"
 Description: "Einheit/Angabe-Status für Gewicht (Q_WB151)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhiGewichtAngabeCS
 * ^expansion.timestamp = "2026-06-17T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-gewicht-angabe|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-gewicht-angabe|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-gewicht-angabe"
 * ^expansion.contains[=].code = #kg
 * ^expansion.contains[=].display = "kg"
@@ -317,6 +329,7 @@ Id: mhi-groesse-angabe
 Title: "MHI Größenangabe (Codes)"
 Description: "Einheit/Angabe-Status für Körpergröße (Q_WB152)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^status = #draft
 * ^experimental = true
 * ^caseSensitive = true
@@ -329,12 +342,13 @@ Id: mhi-groesse-angabe-vs
 Title: "MHI Größenangabe"
 Description: "Einheit/Angabe-Status für Körpergröße (Q_WB152)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^status = #draft
 * ^experimental = true
 * include codes from system MhiGroesseAngabeCS
 * ^expansion.timestamp = "2026-06-17T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-groesse-angabe|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-groesse-angabe|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/mhi-groesse-angabe"
 * ^expansion.contains[=].code = #cm
 * ^expansion.contains[=].display = "cm"

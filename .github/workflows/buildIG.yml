@@ -75,17 +75,19 @@ jobs:
           cp -rn .fhir-package-store/packages/* ~/.fhir/packages/ || true
           rm -rf .fhir-package-store
 
-      # Das MII-PRO-Modul wird formal unter seinem GitHub-Pages-Canonical publiziert
-      # (package.tgz), bevor es im Simplifier-Register liegt. Solange die gepinnte
-      # Version dort fehlt, holt dieser Schritt sie aus der Publikation; liegt sie
-      # schon im Cache (Registry oder actions/cache), passiert nichts.
+      # Das MII-PRO-Modul wird formal unter seinem GitHub-Pages-Canonical publiziert,
+      # je Version unter <version>/package.tgz, bevor es in den Registern liegt.
+      # Solange die gepinnte Version dort fehlt, holt dieser Schritt sie aus der
+      # versionierten Publikation (nicht aus dem Root, der immer die neueste Version
+      # traegt); liegt sie schon im Cache, passiert nichts. Bleibt bewusst drin:
+      # Der Build soll nicht an Simplifier haengen.
       - name: MII-PRO-Modul aus der formalen Publikation installieren, falls nicht im Cache
         run: |
           PKG=de.medizininformatikinitiative.kerndatensatz.pros
           VER=$(grep -E "^  $PKG:" sushi-config.yaml | awk '{print $2}')
           DIR="$HOME/.fhir/packages/$PKG#$VER"
           if [ -d "$DIR/package" ]; then echo "im Cache: $PKG#$VER"; exit 0; fi
-          curl -fsSL "https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/package.tgz" -o /tmp/pros.tgz
+          curl -fsSL "https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/$VER/package.tgz" -o /tmp/pros.tgz
           mkdir -p /tmp/pros && tar -xzf /tmp/pros.tgz -C /tmp/pros
           GOT=$(python3 -c "import json;print(json.load(open('/tmp/pros/package/package.json'))['version'])")
           if [ "$GOT" != "$VER" ]; then echo "Publikation liefert $GOT, gepinnt ist $VER" >&2; exit 1; fi

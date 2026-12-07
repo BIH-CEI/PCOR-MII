@@ -23,7 +23,7 @@ Je Erhebungstermin ein `Bundle` vom Typ `collection` mit der Patientenressource 
 | [PSS — Screening](Bundle-pcor-mii-exa-bundle-pss-screening.html) | PSS | 25.06.2026 | 22 | die vollständige PSS-Batterie: DEM, MHI, OPD-SFK, GSLTPAQ, EXPECT, IPQ-S, WAI, PHQ-D Panik-Block und PROMIS-GH als PCOR-MII-Bögen plus zwölf Antworten auf MII-PRO-Questionnaires (PHQ-9, GAD-7, PHQ-15, SSD-12, WHODAS-12, EURONET-SOMA, WI-7, SCOFF, ISR-Z, PC-PTSD, PROMIS-16, PROMIS Cognitive Function). Der vollständige PHQ-9 ist beantwortet, weil der Screening-Termin ein Vor-Ort-Termin mit unmittelbarem Arztkontakt ist |
 | [NTx — Erstbefragung](Bundle-pcor-mii-exa-bundle-ntx-erstbefragung.html) | NTx | 06.10.2026 | 5 | MHI-NTx (Screening), NTx-Verlaufsbefragung und die beiden **metadata-only-Antworten** zu BAASIS und MTSOSD-R59 (nur `linkId`s und Codes, kein Wortlaut) |
 
-Die Antworten auf MII-PRO-Questionnaires liegen als JSON unter `input/examples/` und referenzieren die Upstream-Canonicals mit Versionspin `|2027.0.0-ballot.2`; die Antworten auf PCOR-MII-Bögen sind FHIR-Shorthand-Instanzen mit Pin `|0.9.0`. Beide Formen stehen gleichberechtigt im Bundle.
+Die Antworten auf MII-PRO-Questionnaires liegen als JSON unter `input/examples/` und referenzieren die Upstream-Canonicals mit Versionspin `|2027.0.0-ballot.2`; die Antworten auf PCOR-MII-Bögen sind FHIR-Shorthand-Instanzen mit Pin `|1.0.0`. Beide Formen stehen gleichberechtigt im Bundle.
 
 ### Alle Beispielantworten
 
@@ -66,7 +66,7 @@ Die Spalte **Zeigt** nennt, was die Antwort über die bloße Gültigkeit hinaus 
 |---|---|---|
 | [DEMPSSResponse](QuestionnaireResponse-DEMPSSResponse.html) | [DEM](Questionnaire-DEM.html) | Soziodemographie des PSS-Patienten |
 | [MHIPSSResponse](QuestionnaireResponse-MHIPSSResponse.html) | [MHI](Questionnaire-MHI.html) | Vorgeschichte **ohne** die AN-Gruppe; Diagnose, Anthropometrie und Medikation der PSS-Geschichte |
-| [OPDSFKResponse](QuestionnaireResponse-OPDSFKResponse.html) | [OPDSFK](Questionnaire-OPDSFK.html) | zwölf Items, der berechnete Globalwert (Summe 26 von 48; bis 0.9.0 stand hier fälschlich ein Mittelwert) und die drei explorativen Subskalen (11, 8, 7) |
+| [OPDSFKResponse](QuestionnaireResponse-OPDSFKResponse.html) | [OPDSFK](Questionnaire-OPDSFK.html) | zwölf Items, der berechnete Globalwert (Summe 26 von 48; bis 1.0.0 stand hier fälschlich ein Mittelwert) und die drei explorativen Subskalen (11, 8, 7) |
 | [GSLTPAQResponse](QuestionnaireResponse-GSLTPAQResponse.html) | [GSLTPAQ](Questionnaire-GSLTPAQ.html) | Freizeitaktivität |
 | [EXPECTResponse](QuestionnaireResponse-EXPECTResponse.html) | [EXPECT](Questionnaire-EXPECT.html) | drei NRS-Werte zur Verlaufserwartung |
 | [IPQSResponse](QuestionnaireResponse-IPQSResponse.html) | [IPQS](Questionnaire-IPQS.html) | offene Ursachenfrage als Freitext |

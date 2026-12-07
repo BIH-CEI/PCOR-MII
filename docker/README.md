@@ -20,7 +20,7 @@ Dann erreichbar unter:
 |---------|---------|--------|
 | `de.medizininformatikinitiative.kerndatensatz.pros` | 2027.0.0-ballot.2 | Simplifier (Build-Time-Download) |
 | `hl7.fhir.uv.sdc` | 4.0.0 | über MII PRO als Dependency |
-| `pcor-mii` | 0.9.0 | aus diesem Repo (FSH → SUSHI → in den Container) |
+| `pcor-mii` | 1.0.0 | aus diesem Repo (FSH → SUSHI → in den Container) |
 
 Konkrete Ressourcen ad-hoc anzeigen:
 - `GET /fhir/Questionnaire?_summary=true` — alle Questionnaires

@@ -1,14 +1,14 @@
-Diese Seite begleitet **den Wechsel von PCOR-MII auf das MII-PRO-Modul 2027**. Mit Release 0.9.0 ist der Umstieg vollzogen: PCOR-MII erbt von `de.medizininformatikinitiative.kerndatensatz.pros` **2027.0.0-ballot.2** (SDC 4.0.0, ISiK 6.0.0) statt von 2026.7.0. Die Seite hält fest, was damit erledigt ist und was bis zum **finalen 2027-Release** noch offen bleibt — ein Ballot kann sich bis dahin noch ändern, genau dafür ist er da.
+Diese Seite begleitet **den Wechsel von PCOR-MII auf das MII-PRO-Modul 2027**. Mit Release 1.0.0 ist der Umstieg vollzogen: PCOR-MII erbt von `de.medizininformatikinitiative.kerndatensatz.pros` **2027.0.0-ballot.2** (SDC 4.0.0, ISiK 6.0.0) statt von 2026.7.0. Die Seite hält fest, was damit erledigt ist und was bis zum **finalen 2027-Release** noch offen bleibt — ein Ballot kann sich bis dahin noch ändern, genau dafür ist er da.
 
-> **Stand 0.9.0:** Abhängigkeit, alle Pins, der [Validierungs-Container](Bereitstellung.html) und die Validator-Kommandos auf [Validierung](Validierung.html) stehen auf 2027.0.0-ballot.2; die Antwortgewichte heißen `itemWeight`. Der Schritt auf das finale 2027-Release ist ein reiner Versionswechsel, sofern der Ballot-Stand hält.
+> **Stand 1.0.0:** Abhängigkeit, alle Pins, der [Validierungs-Container](Bereitstellung.html) und die Validator-Kommandos auf [Validierung](Validierung.html) stehen auf 2027.0.0-ballot.2; die Antwortgewichte heißen `itemWeight`. Der Schritt auf das finale 2027-Release ist ein reiner Versionswechsel, sofern der Ballot-Stand hält.
 
 ### Was der Umstieg geändert hat
 
-| Änderung upstream (2027) | Umsetzung in PCOR-MII (0.9.0) |
+| Änderung upstream (2027) | Umsetzung in PCOR-MII (1.0.0) |
 |---|---|
 | **SDC 3.0.0 → 4.0.0** — neue Invarianten `sdc-base-1`/`sdc-base-2` (jedes `answerOption.valueCoding` braucht `code` oder `display`, und `code` erzwingt `system`), `sdc-behave-2` (`enableWhen` und `enableWhenExpression` schließen sich aus), `sdc-rend-1` (`page`-Control nur auf Wurzelebene) | Erfüllt. Die inline `answerOption`s (SNOMED-Ja/Nein nach [ADR-013](Designentscheidungen.html)) tragen `system` und `code`; alle übrigen Antworten binden über `answerValueSet`. Komplettvalidierung mit dem IG Publisher gegen SDC 4.0.0 ohne neue Fehler. |
 | **`itemWeight` statt `ordinalValue`** — Gewichte als Extension an `answerOption` (fremde Terminologie) oder als Concept-Property `http://hl7.org/fhir/concept-properties#itemWeight` am eigenen CodeSystem; das Modul schreibt sie nur noch über die RuleSets `WeightedOption`, `WeightedConcept`, `ItemWeightProperty` | Umgesetzt: 15 Antwort-CodeSystems, 72 Konzepte, Gewichte und Codes unverändert; der Score-Ausdruck des OPD-SFK (und des inzwischen entfernten ABQ) rechnet mit `.weight().sum()`. Dieselbe Richtung wie unsere Ballot-Einreichung **HDB-972**. Welche Skalen überhaupt Gewichte tragen (nur ordinale — siehe [UKHD-Zusatzitems](UKHD-Zusatzitems.html)), blieb unverändert. |
-| **PROMIS Scale v1.2 – Global Health** neu im Modul (`mii-qst-pro-promis-global-health`, 10 Items, Status `draft`) | [`PROMISGH`](Questionnaire-PROMISGH.html) ist per `derivedFrom` als 2-Item-Zuschnitt davon ausgewiesen; `linkId`-Angleichung und Fortbestand des lokalen Bogens sind offen (siehe [PROMIS](PROMIS.html)). |
+| **PROMIS Scale v1.2 – Global Health** neu im Modul (`mii-qst-pro-promis-global-health`, 10 Items, Status `draft`) | [`PROMISGH`](Questionnaire-PROMISGH.html) ist per `derivedFrom` als 2-Item-Zuschnitt davon ausgewiesen; entschieden 2026-12-07: der lokale Bogen bleibt mit den `linkId`s `Global01`/`Global02`, die GH-10 bleibt im Modul (siehe [Rechtelage](Rechtelage.html#promis-gh)). |
 | **PROMIS-29 bereinigt** (HDB-1007/-1008/-1009): Gewichte, T-Score-Tabellen und LOINC-Codes der Scores korrigiert, Varianten `-de` und `-minimal` stillgelegt (bleiben als leere Hüllen auflösbar) | Keine Änderung an PCOR-MII-Artefakten; die Manifeste pinnen `mii-qst-pro-promis-29|2027.0.0-ballot.2`. Seite [PROMIS-29](PROMIS-29.html) nachgezogen. |
 | **QR-Profil**: `translation`-Extension auch auf `item.text` und `item.answer.valueCoding.display`; der im ersten Ballot noch enthaltene `ordinalValue`-Slice am Answer ist in ballot.2 nicht mehr da | Antworten **dürfen** mehrsprachige Item-Texte tragen; unsere Beispiele führen bewusst keine. Der Ballot-Kommentar zum `ordinalValue`-Slice erübrigt sich. |
 | **EORTC QLQ-C30 Varianten A/B entfallen** (`eortc-qlq-c30-variant-a`/`-b`) | Keine — PCOR-MII nutzt die Varianten nicht. |
@@ -18,13 +18,12 @@ Diese Seite begleitet **den Wechsel von PCOR-MII auf das MII-PRO-Modul 2027**. M
 
 1. **Versionswechsel** `2027.0.0-ballot.2` → final: `sushi-config.yaml`, alle `|2027.0.0-ballot.2`-Pins (Manifeste, Beispielantworten, Bundles), Container (`docker/`) und Validator-Kommandos — derselbe Lauf wie beim Umstieg, ohne Strukturänderung.
 2. **LOINC-Supplement** `mii-cs-pro-loinc-supplement`: prüfen, ob unsere LOINC-Verweise (ACE-Items, PHQ-Antwortcodes) darauf umgestellt werden sollen.
-3. **PROMIS-GH**: `linkId`s nach [ADR-008](Designentscheidungen.html) an die Upstream-IDs angleichen oder den lokalen Bogen zugunsten der Modul-Definition aufgeben — hängt am Erhebungsplan (2 oder 10 Items).
-4. **Upstream-Abgleich der AN-Langformen:** Mit dem 2027-Zyklus ist auch die geplante PR der AN-Langformen gegen das PRO-Modul neu zu bewerten (Instrument- und Score-Katalog-Einträge, Literaturreferenzen).
+3. **Upstream-Abgleich der AN-Langformen:** Mit dem 2027-Zyklus ist auch die geplante PR der AN-Langformen gegen das PRO-Modul neu zu bewerten (Instrument- und Score-Katalog-Einträge, Literaturreferenzen).
 
 ### Was ausdrücklich *nicht* ansteht
 
 - **Kein Wechsel auf FHIR R5.** Das Modul bleibt R4; `itemWeight` und `artifact-version` sind R5-Backports als Extensions.
-- **Keine Änderung an `linkId`s oder Wortlauten** der PCOR-MII-Bögen durch den Umstieg — Bestandsantworten bleiben gültig, weil die `questionnaire`-Referenzen versioniert sind. (Die einzige Ausnahme steht oben als offener Punkt: PROMIS-GH.)
+- **Keine Änderung an `linkId`s oder Wortlauten** der PCOR-MII-Bögen durch den Umstieg — Bestandsantworten bleiben gültig, weil die `questionnaire`-Referenzen versioniert sind. Das gilt auch für PROMIS-GH: Die `linkId`s bleiben, entschieden 2026-12-07.
 - **Die PHQ-SADS-Recall-Frage** (geteilte Items, 4 vs. 2 Wochen) ist Roadmap 2027 des PRO-Moduls und wird dort gelöst, nicht hier.
 
 Änderungen am Ballot-Stand werden auf dieser Seite nachgeführt; was umgesetzt ist, steht in den [Release Notes](Release-Notes.html).

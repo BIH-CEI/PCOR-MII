@@ -31,6 +31,7 @@ Id: ukhd-an-psychotherapie
 Title: "UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell (Codes)"
 Description: "Drei Zeitbezüge der psychotherapeutischen Behandlung (`bdkm15`): noch nie, früher, zurzeit. Nominale Skala — bewusst ohne `itemWeight`."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-psychotherapie"
 * ^status = #draft
 * ^experimental = true
@@ -44,13 +45,14 @@ Id: ukhd-an-psychotherapie-vs
 Title: "UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell"
 Description: "Drei Zeitbezüge der psychotherapeutischen Behandlung (`bdkm15`)."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-psychotherapie-vs"
 * ^status = #draft
 * ^experimental = true
 * include codes from system UkhdAnPsychotherapieCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-psychotherapie|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-psychotherapie|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-psychotherapie"
 * ^expansion.contains[=].code = #0
 * ^expansion.contains[=].display = "noch nie"
@@ -75,6 +77,7 @@ Id: ukhd-an-arztbesuche
 Title: "UKHD-AN Arztbesuche in den letzten 4 Wochen (Codes)"
 Description: "Vierstufige Häufigkeitsskala der Arztbesuche in den letzten vier Wochen (`bdkm16`). `itemWeight`-Property je Konzept — die Werte sind die Dictionary-Codes 1–4 und damit Rangplätze, **nicht** Besuchszahlen (`gar nicht` = 1, nicht 0)."
 * insert PR_CS_VS_Version
+* insert CrmiCodeSystem
 * ^url = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-arztbesuche"
 * ^status = #draft
 * ^experimental = true
@@ -101,13 +104,14 @@ Id: ukhd-an-arztbesuche-vs
 Title: "UKHD-AN Arztbesuche in den letzten 4 Wochen"
 Description: "Vierstufige Häufigkeitsskala der Arztbesuche in den letzten vier Wochen (`bdkm16`), `itemWeight` 1–4."
 * insert PR_CS_VS_Version
+* insert CrmiValueSet
 * ^url = "https://bih-cei.github.io/PCOR-MII/ValueSet/ukhd-an-arztbesuche-vs"
 * ^status = #draft
 * ^experimental = true
 * include codes from system UkhdAnArztbesucheCS
 * ^expansion.timestamp = "2026-10-01T00:00:00Z"
 * ^expansion.parameter[0].name = "used-codesystem"
-* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-arztbesuche|0.9.0"
+* ^expansion.parameter[0].valueUri = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-arztbesuche|1.0.0"
 * ^expansion.contains[0].system = "https://bih-cei.github.io/PCOR-MII/CodeSystem/ukhd-an-arztbesuche"
 * ^expansion.contains[=].code = #1
 * ^expansion.contains[=].display = "gar nicht"

@@ -39,7 +39,7 @@ Not in NTx: OPD-SFK (PSS and AN only) and PHQ-SI. PROMIS-16 and PROMIS-29 + Cogn
 
 The two licensed instruments BAASIS and MTSOSD-R59 are set up as **variant pairs** per [ADR-014](Designentscheidungen.html): the public definition here carries structure, `linkId`s, answer formats and conditions without the original wording; the collectable variant with wording lives outside the IG and is delivered to licensed centres only.
 
-> **ABQ removed (2026-11-16):** The *Adherence Barriers Questionnaire* (Müller, Kohlmann & Wilke 2015) was included up to 0.9.0 as a metadata-only stub with a sum score. For licensing reasons its data must not be transmitted to the DIZ; the questionnaire, its answer scale, the dictionary codes `ABQ_01`–`ABQ_16`, the example response and the entry in the NTx manifest have therefore been removed. The BAASIS trigger condition (non-adherence) is void within the IG. See [Legal situation](Rechtelage.html#ntx).
+> **ABQ removed (2026-11-16):** The *Adherence Barriers Questionnaire* (Müller, Kohlmann & Wilke 2015) was included up to 1.0.0 as a metadata-only stub with a sum score. For licensing reasons its data must not be transmitted to the DIZ; the questionnaire, its answer scale, the dictionary codes `ABQ_01`–`ABQ_16`, the example response and the entry in the NTx manifest have therefore been removed. The BAASIS trigger condition (non-adherence) is void within the IG. See [Legal situation](Rechtelage.html#ntx).
 
 **Scores**
 
