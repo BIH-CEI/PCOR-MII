@@ -246,9 +246,6 @@ a[name="test"] + h3 + div {
     <a href="Release-Notes.html">Release Notes</a>
   </li>
   <li>
-    <a href="Kommende-Aenderungen.html">Kommende Änderungen</a>
-  </li>
-  <li>
     <a href="artifacts.html">Artefakte</a>
   </li>
 </ul>
@@ -494,7 +491,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Die Variablennamen geben dafür Hinweise: Die meisten sind sprechende Studiendatenbank-Namen (<code class="language-plaintext highlighter-rouge">weight_discharge</code>, <code class="language-plaintext highlighter-rouge">life_event1_screening</code>) — für solche Items ist das Risiko klein. Drei Gruppen tragen dagegen <strong>fremde, opake Kürzelschemata</strong>, die Signatur einer Fremdquelle: <code class="language-plaintext highlighter-rouge">bdkm15</code>/<code class="language-plaintext highlighter-rouge">bdkm16</code> (<a href="Questionnaire-UKHDPT.html">UKHD-PT</a>), <code class="language-plaintext highlighter-rouge">erwEV24</code>–<code class="language-plaintext highlighter-rouge">erwEV26</code> (<code class="language-plaintext highlighter-rouge">UKHD-BI</code>, nicht modelliert) und <code class="language-plaintext highlighter-rouge">edp1</code>–<code class="language-plaintext highlighter-rouge">edp11</code> (<a href="UKHD-EDP.html">UKHD-EDP</a>, EDI-2-Verdacht). Dort kann ein Verlag betroffen sein.</p>
 
-<p>Dass der Wortlaut dennoch aufgenommen ist, ist eine <strong>bewusste Projektentscheidung zur Erprobung und keine geklärte Rechtslage.</strong> Jede der sechs Ressourcen trägt <code class="language-plaintext highlighter-rouge">status = draft</code>, <code class="language-plaintext highlighter-rouge">experimental = true</code> und ein <code class="language-plaintext highlighter-rouge">copyright</code>, das genau das sagt. Ergibt die Rückmeldung des Standorts eine Einschränkung, wird <strong>je Gruppe</strong> auf metadata-only umgestellt (Muster <a href="WAI.html">WAI</a>); die Beispielantworten wären nicht betroffen — sie enthalten keine Itemtexte.</p>
+<p>Dass der Wortlaut dennoch aufgenommen ist, ist eine <strong>bewusste Projektentscheidung zur Erprobung und keine geklärte Rechtslage.</strong> Jede der sechs Ressourcen trägt ein <code class="language-plaintext highlighter-rouge">copyright</code>, das genau das sagt; seit 1.0.0 stehen sie trotzdem auf <code class="language-plaintext highlighter-rouge">status = active</code> (Projektentscheidung 2026-12-07). Ergibt die Rückmeldung des Standorts eine Einschränkung, wird <strong>je Gruppe</strong> auf metadata-only umgestellt (Muster <a href="WAI.html">WAI</a>); die Beispielantworten wären nicht betroffen — sie enthalten keine Itemtexte.</p>
 
 <h3 id="offene-punkte-zum-dictionary">Offene Punkte zum Dictionary</h3>
 
@@ -556,7 +553,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.bihealth.org/">BIH-CEI</a>.  
           Package pcor-mii#1.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-07 10:07:00 +0000">
+  <span title="2026-12-07 12:55:00 +0000">
     2026-12-07
   </span>
 

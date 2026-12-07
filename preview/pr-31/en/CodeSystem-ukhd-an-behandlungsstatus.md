@@ -1,6 +1,6 @@
 # UKHD-AN Aktueller Behandlungsstatus (Codes) - PCOR-MII Implementation Guide v1.0.0
 
-## CodeSystem: UKHD-AN Aktueller Behandlungsstatus (Codes) (Experimental) 
+## CodeSystem: UKHD-AN Aktueller Behandlungsstatus (Codes) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -34,8 +34,8 @@ This Code system is referenced in the definition of the following value sets:
   "version" : "1.0.0",
   "name" : "UkhdAnBehandlungsstatusCS",
   "title" : "UKHD-AN Aktueller Behandlungsstatus (Codes)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

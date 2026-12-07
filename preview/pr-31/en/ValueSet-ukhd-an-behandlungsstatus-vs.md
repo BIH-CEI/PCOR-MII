@@ -1,6 +1,6 @@
 # UKHD-AN Aktueller Behandlungsstatus - PCOR-MII Implementation Guide v1.0.0
 
-## ValueSet: UKHD-AN Aktueller Behandlungsstatus (Experimental) 
+## ValueSet: UKHD-AN Aktueller Behandlungsstatus 
 
  **References** 
 
@@ -40,8 +40,8 @@
   "version" : "1.0.0",
   "name" : "UkhdAnBehandlungsstatusVS",
   "title" : "UKHD-AN Aktueller Behandlungsstatus",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

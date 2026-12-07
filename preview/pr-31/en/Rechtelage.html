@@ -246,9 +246,6 @@ a[name="test"] + h3 + div {
     <a href="Release-Notes.html">Release Notes</a>
   </li>
   <li>
-    <a href="Kommende-Aenderungen.html">Kommende Änderungen</a>
-  </li>
-  <li>
     <a href="artifacts.html">Artefakte</a>
   </li>
 </ul>
@@ -289,7 +286,7 @@ a[name="test"] + h3 + div {
 
             <a href="#bottom">bottom</a>
 
-          | <a href="Kommende-Aenderungen.html">next &gt;</a>
+          | <a href="Release-Notes.html">next &gt;</a>
 
           </span>
 
@@ -456,7 +453,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td><a href="UKHD-Zusatzitems.html">UKHD supplementary items</a> (6 questionnaires) and <code class="language-plaintext highlighter-rouge">UKHD-CTT</code></td>
       <td><strong>not listed</strong> in the DIZ list; origin of the wording per group unresolved</td>
-      <td>complete, <code class="language-plaintext highlighter-rouge">status = draft</code>, <code class="language-plaintext highlighter-rouge">experimental = true</code>, <code class="language-plaintext highlighter-rouge">copyright</code> with reservation — deliberate project decision for piloting</td>
+      <td>complete, <code class="language-plaintext highlighter-rouge">status = active</code> (since 1.0.0), <code class="language-plaintext highlighter-rouge">copyright</code> with reservation — deliberate project decision</td>
       <td><a href="#standortgruppen">site groups</a></td>
     </tr>
     <tr>
@@ -552,7 +549,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Proposal: do not withhold wholesale, but distinguish two kinds.</strong> <em>Trivial factual questions</em> — body weight, AN subtype, medication list. "How much do you currently weigh in kg?" is not a protectable creation, and without the wording the DIZ cannot implement the items uniformly. These 34 remain published; the same holds for the MHH items in <a href="NTx-Instrumente.html">MHI-NTx and the NTx follow-up</a>. <em>Designed item batteries</em> — <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> (6, timing of childhood trauma), <code class="language-plaintext highlighter-rouge">UKHD-BI</code> (3, body image), <code class="language-plaintext highlighter-rouge">UKHD-LE</code> (4, life events), <code class="language-plaintext highlighter-rouge">UKHD-ANB</code> (2), <code class="language-plaintext highlighter-rouge">UKHD-PT</code> (2), <code class="language-plaintext highlighter-rouge">UKHD-CT</code> (1), <code class="language-plaintext highlighter-rouge">UKHD-ND</code> (3), <code class="language-plaintext highlighter-rouge">UKHD_D</code> (2). Here there is authorship from Heidelberg.</p>
 
-<p>Seven of these groups are modelled — six as <strong>one Questionnaire each</strong> (<a href="UKHD-Zusatzitems.html">UKHD supplementary items</a>, one questionnaire per dictionary group per the site-group amendment in ADR-011) and <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> inside the <a href="ACE.html">ACE</a>, which thereby becomes a PCOR-MII composite. That is a <strong>deliberate project decision for piloting and not a clearance</strong>. The rights question itself has been refined: the <code class="language-plaintext highlighter-rouge">UKHD</code> prefix is a <strong>compilation label</strong> of the dictionary, not a statement of authorship — the manual of the master spreadsheet defines the <code class="language-plaintext highlighter-rouge">INSTRUMENT</code> column as the sites' choice of collection tool. Before the clearance question therefore comes a <strong>provenance question</strong>: where does the wording of each group come from — own phrasing, in-house documentation forms or a published instrument? The variable names give hints: most are descriptive study-database names (<code class="language-plaintext highlighter-rouge">weight_discharge</code>, <code class="language-plaintext highlighter-rouge">life_event1_screening</code>), where the risk is small. Three groups carry foreign, opaque abbreviation schemes, the signature of an external source: <code class="language-plaintext highlighter-rouge">bdkm15</code>/<code class="language-plaintext highlighter-rouge">bdkm16</code> (<a href="Questionnaire-UKHDPT.html">UKHD-PT</a>), <code class="language-plaintext highlighter-rouge">erwEV24</code>–<code class="language-plaintext highlighter-rouge">erwEV26</code> (<code class="language-plaintext highlighter-rouge">UKHD-BI</code>) and <code class="language-plaintext highlighter-rouge">edp1</code>–<code class="language-plaintext highlighter-rouge">edp11</code> (<a href="UKHD-EDP.html">UKHD-EDP</a>, see its own point). All resources carry <code class="language-plaintext highlighter-rouge">status = draft</code>, <code class="language-plaintext highlighter-rouge">experimental = true</code> and a <code class="language-plaintext highlighter-rouge">copyright</code> stating the reservation. If the feedback brings a restriction, the switch to metadata-only is made <strong>per group</strong> (pattern <a href="WAI.html">WAI</a>); the example responses would be unaffected because they contain no item texts.</p>
+<p>Seven of these groups are modelled — six as <strong>one Questionnaire each</strong> (<a href="UKHD-Zusatzitems.html">UKHD supplementary items</a>, one questionnaire per dictionary group per the site-group amendment in ADR-011) and <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> inside the <a href="ACE.html">ACE</a>, which thereby becomes a PCOR-MII composite. That is a <strong>deliberate project decision for piloting and not a clearance</strong>. The rights question itself has been refined: the <code class="language-plaintext highlighter-rouge">UKHD</code> prefix is a <strong>compilation label</strong> of the dictionary, not a statement of authorship — the manual of the master spreadsheet defines the <code class="language-plaintext highlighter-rouge">INSTRUMENT</code> column as the sites' choice of collection tool. Before the clearance question therefore comes a <strong>provenance question</strong>: where does the wording of each group come from — own phrasing, in-house documentation forms or a published instrument? The variable names give hints: most are descriptive study-database names (<code class="language-plaintext highlighter-rouge">weight_discharge</code>, <code class="language-plaintext highlighter-rouge">life_event1_screening</code>), where the risk is small. Three groups carry foreign, opaque abbreviation schemes, the signature of an external source: <code class="language-plaintext highlighter-rouge">bdkm15</code>/<code class="language-plaintext highlighter-rouge">bdkm16</code> (<a href="Questionnaire-UKHDPT.html">UKHD-PT</a>), <code class="language-plaintext highlighter-rouge">erwEV24</code>–<code class="language-plaintext highlighter-rouge">erwEV26</code> (<code class="language-plaintext highlighter-rouge">UKHD-BI</code>) and <code class="language-plaintext highlighter-rouge">edp1</code>–<code class="language-plaintext highlighter-rouge">edp11</code> (<a href="UKHD-EDP.html">UKHD-EDP</a>, see its own point). All resources carry a <code class="language-plaintext highlighter-rouge">copyright</code> stating the reservation; since 1.0.0 they are nevertheless <code class="language-plaintext highlighter-rouge">status = active</code> (project decision 2026-12-07). If the feedback brings a restriction, the switch to metadata-only is made <strong>per group</strong> (pattern <a href="WAI.html">WAI</a>); the example responses would be unaffected because they contain no item texts.</p>
 
 <p><code class="language-plaintext highlighter-rouge">UKHD-BI</code> is deliberately not modelled, and not for rights reasons: data collection does not yet use the visual picture scale, and the dictionary lists as answer option only a reference to a picture tab — without the picture template the item cannot be modelled, because the anchors of a visual scale are the object of measurement here, not labelling.</p>
 
@@ -693,13 +690,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Highly sensitive content:</strong> <a href="Questionnaire-UKHDLE.html">UKHD-LE</a> (loss experiences, abuse) and the group <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> inside the <a href="ACE.html">ACE</a> (childhood adversity) need, like the PHQ-SI, a governance of the evaluation.</li>
 </ol>
 
-<p><a name="phq-sads"></a></p>
-
-<h4 id="phq-sads--different-recall-for-shared-items">PHQ-SADS — different recall for shared items</h4>
-<p><strong>Status:</strong> open, <strong>MII PRO module roadmap 2027</strong> (as of 2026-09-02) · <strong>Decision:</strong> MII PRO module</p>
-
-<p>The PHQ-SADS is the joint evaluation of PHQ-15, GAD-7 and PHQ-9. In the shared PHQ-D namespace these are 31 items but only <strong>29 distinct <code class="language-plaintext highlighter-rouge">linkId</code>s</strong>: <code class="language-plaintext highlighter-rouge">phq-phq2c</code> (sleep problems) and <code class="language-plaintext highlighter-rouge">phq-phq2d</code> (tiredness) belong to PHQ-15 <strong>and</strong> PHQ-9. PHQ-15 has a 4-week recall, PHQ-9 and GAD-7 a 2-week recall; the shared item is answered once but enters two scores with different time references. This cannot be solved at item level and must be reflected in the score interpretation. Responsible is the MII PRO module, where the PHQ questionnaires, the namespace and the score <code class="language-plaintext highlighter-rouge">ObservationDefinition</code>s are maintained; PCOR-MII documents the conflict in the "PHQ-SADS" section of the <a href="PHQ.html">PHQ overview</a> and adopts the solution once it is taken upstream.</p>
-
 <h4 id="rows-of-the-collection-plan-not-yet-modelled">Rows of the collection plan not yet modelled</h4>
 
 <p>PROMIS NRS Pain Intensity 1a as a stand-alone instrument (the item is inside PROMIS-29), the summary scores PHS/PCS/MHS/MCS (priority A, no artefact), the PROMIS-16 domain T-scores (upstream roadmap 2027), the UKE healthcare-utilisation items in PSS and <code class="language-plaintext highlighter-rouge">UKHD-BI</code> in AN. Details in the tables of the use-case pages.</p>
@@ -738,7 +728,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
               </td>
               <td style="text-align:var(--ig-right);">&#xA0;
 
-                <a href="Kommende-Aenderungen.html">next &gt;</a>
+                <a href="Release-Notes.html">next &gt;</a>
 
               </td>
             </tr>
@@ -754,7 +744,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.bihealth.org/">BIH-CEI</a>.  
           Package pcor-mii#1.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-07 10:07:00 +0000">
+  <span title="2026-12-07 12:55:00 +0000">
     2026-12-07
   </span>
 

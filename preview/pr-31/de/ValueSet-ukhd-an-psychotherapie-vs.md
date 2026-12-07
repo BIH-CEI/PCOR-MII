@@ -1,6 +1,6 @@
 # UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell - PCOR-MII Implementation Guide v1.0.0
 
-## ValueSet: UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell (Experimentell) 
+## ValueSet: UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell 
 
  **References** 
 
@@ -40,8 +40,8 @@
   "version" : "1.0.0",
   "name" : "UkhdAnPsychotherapieVS",
   "title" : "UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

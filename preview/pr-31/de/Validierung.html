@@ -246,9 +246,6 @@ a[name="test"] + h3 + div {
     <a href="Release-Notes.html">Release Notes</a>
   </li>
   <li>
-    <a href="Kommende-Aenderungen.html">Kommende Änderungen</a>
-  </li>
-  <li>
     <a href="artifacts.html">Artefakte</a>
   </li>
 </ul>
@@ -384,6 +381,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </code></pre></div></div>
 
 <p>Antwort ist ein <code class="language-plaintext highlighter-rouge">OperationOutcome</code> mit <code class="language-plaintext highlighter-rouge">issue</code>-Liste, severity-getaggt. Praktisch für: iterative Mapper-Entwicklung in der Shell, schnelle Roundtrips ohne Java-Setup.</p>
+
+<p>Grenze des Containers: LOINC- und SNOMED-Codes prüft er mangels Terminologieserver nicht gegen das Codesystem; Codes aus den Antwortoptionen und den eigenen CodeSystems schon.</p>
 
 <h4 id="b-hl7-validator-cli-für-ci-pipelines">B. HL7 Validator CLI (für CI-Pipelines)</h4>
 
@@ -563,7 +562,7 @@ java <span class="nt">-jar</span> ~/.fhir/validator_cli.jar my-questionnaire-res
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.bihealth.org/">BIH-CEI</a>.  
           Package pcor-mii#1.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-07 10:07:00 +0000">
+  <span title="2026-12-07 12:55:00 +0000">
     2026-12-07
   </span>
 

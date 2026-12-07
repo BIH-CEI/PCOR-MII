@@ -1,6 +1,6 @@
 # MHI-NTx — Transplantationsanamnese (Ergänzung zum MHI, Nierentransplantation) - PCOR-MII Implementation Guide v1.0.0
 
-## Questionnaire: MHI-NTx — Transplantationsanamnese (Ergänzung zum MHI, Nierentransplantation) (Experimental) 
+## Questionnaire: MHI-NTx — Transplantationsanamnese (Ergänzung zum MHI, Nierentransplantation) 
 
 *  [Tree view](#tabs-tree) 
 *  [Sample Rendering](#tabs-sample) 
@@ -42,8 +42,8 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "version" : "1.0.0",
   "name" : "MHINTX",
   "title" : "MHI-NTx — Transplantationsanamnese (Ergänzung zum MHI, Nierentransplantation)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "subjectType" : ["Patient"],
   "date" : "2026-11-05",
   "publisher" : "BIH-CEI",

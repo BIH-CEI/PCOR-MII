@@ -1,6 +1,6 @@
 # MHI-NTx Spendeart (Codes) - PCOR-MII Implementation Guide v1.0.0
 
-## CodeSystem: MHI-NTx Spendeart (Codes) (Experimental) 
+## CodeSystem: MHI-NTx Spendeart (Codes) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -34,8 +34,8 @@ This Code system is referenced in the definition of the following value sets:
   "version" : "1.0.0",
   "name" : "MhiNtxSpendeartCS",
   "title" : "MHI-NTx Spendeart (Codes)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

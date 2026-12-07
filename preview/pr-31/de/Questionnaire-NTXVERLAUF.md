@@ -1,6 +1,6 @@
 # NTx-Verlaufsbefragung — Verlaufsanamnese nach Nierentransplantation (MHH) - PCOR-MII Implementation Guide v1.0.0
 
-## Questionnaire: NTx-Verlaufsbefragung — Verlaufsanamnese nach Nierentransplantation (MHH) (Experimentell) 
+## Questionnaire: NTx-Verlaufsbefragung — Verlaufsanamnese nach Nierentransplantation (MHH) 
 
 *  [Baumansicht](#tabs-tree) 
 *  [Beispielanzeige](#tabs-sample) 
@@ -42,8 +42,8 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
   "version" : "1.0.0",
   "name" : "NTXVERLAUF",
   "title" : "NTx-Verlaufsbefragung — Verlaufsanamnese nach Nierentransplantation (MHH)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "subjectType" : ["Patient"],
   "date" : "2026-11-05",
   "publisher" : "BIH-CEI",

@@ -1,6 +1,6 @@
 # NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation - PCOR-MII Implementation Guide v1.0.0
 
-## ValueSet: NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation (Experimental) 
+## ValueSet: NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation 
 
  **References** 
 
@@ -40,8 +40,8 @@
   "version" : "1.0.0",
   "name" : "MhhNierenersatzVS",
   "title" : "NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

@@ -1,6 +1,6 @@
 # UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status - PCOR-MII Implementation Guide v1.0.0
 
-## ValueSet: UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status (Experimental) 
+## ValueSet: UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status 
 
  **References** 
 
@@ -40,8 +40,8 @@
   "version" : "1.0.0",
   "name" : "UkhdAnDauerAngabeVS",
   "title" : "UKHD-AN Dauer der Essstoerung — Einheit/Angabe-Status",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

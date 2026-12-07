@@ -75,7 +75,7 @@ The DIZ implementation list covers **published** instruments only and does not k
 
 The variable names give hints: most are descriptive study-database names (`weight_discharge`, `life_event1_screening`) — for these the risk is small. Three groups, however, carry **foreign, opaque abbreviation schemes**, the signature of an external source: `bdkm15`/`bdkm16` ([UKHD-PT](Questionnaire-UKHDPT.md)), `erwEV24`–`erwEV26` (`UKHD-BI`, not modelled) and `edp1`–`edp11` ([UKHD-EDP](UKHD-EDP.md), suspected EDI-2 subset). A publisher may be affected there.
 
-That the wording is included nonetheless is a **deliberate project decision for piloting, not a settled rights situation.** Each of the six resources carries `status = draft`, `experimental = true` and a `copyright` saying exactly that. Should the site's reply impose a restriction, the switch to metadata-only happens **per group** (following the [WAI](WAI.md) pattern); the example responses would be unaffected — they contain no item texts.
+That the wording is included nonetheless is a **deliberate project decision for piloting, not a settled rights situation.** Each of the six resources carries a `copyright` saying exactly that; since 1.0.0 they are nevertheless `status = active` (project decision 2026-12-07). Should the site's reply impose a restriction, the switch to metadata-only happens **per group** (following the [WAI](WAI.md) pattern); the example responses would be unaffected — they contain no item texts.
 
 ### Open points regarding the dictionary
 

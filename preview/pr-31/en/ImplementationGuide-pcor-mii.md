@@ -14,7 +14,7 @@
   "name" : "PCOR_MII",
   "title" : "PCOR-MII Implementation Guide",
   "status" : "active",
-  "date" : "2026-12-07T10:07:03+00:00",
+  "date" : "2026-12-07T12:55:28+00:00",
   "publisher" : "BIH-CEI",
   "contact" : [{
     "name" : "BIH-CEI",
@@ -3398,11 +3398,6 @@
       {
         "nameUrl" : "Rechtelage.html",
         "title" : "Rechtelage und offene Punkte",
-        "generation" : "markdown"
-      },
-      {
-        "nameUrl" : "Kommende-Aenderungen.html",
-        "title" : "Kommende Änderungen (2027 / SDC 4.0.0)",
         "generation" : "markdown"
       },
       {

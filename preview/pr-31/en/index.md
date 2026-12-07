@@ -35,7 +35,7 @@ Reachable from the menu bar:
 1. **Examples**— three example patients, four visit bundles and every example response
 1. **Implementation**,**Validation**,**Deployment**— from questionnaire to response, checking, and how to obtain the definitions
 1. **Design decisions**— the ADRs;**Rights & open points**— the rights situation of every instrument and everything still awaiting an answer
-1. **Release Notes**and**Upcoming changes**— change history and the state relative to the MII PRO module 2027
+1. **Release Notes**— change history
 1. **Artifacts**— the machine-readable FHIR resources (Questionnaires, ValueSets, CodeSystems, Libraries, examples)
 
 ### A note on language

@@ -1,6 +1,6 @@
 # MHI-NTx Spendeart - PCOR-MII Implementation Guide v1.0.0
 
-## ValueSet: MHI-NTx Spendeart (Experimental) 
+## ValueSet: MHI-NTx Spendeart 
 
  **References** 
 
@@ -40,8 +40,8 @@
   "version" : "1.0.0",
   "name" : "MhiNtxSpendeartVS",
   "title" : "MHI-NTx Spendeart",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

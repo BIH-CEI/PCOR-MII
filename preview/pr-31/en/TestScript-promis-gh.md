@@ -16,7 +16,7 @@
   "title" : "PROMIS-GH — Validierung und Persistenz",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-07T10:07:03+00:00",
+  "date" : "2026-12-07T12:55:28+00:00",
   "publisher" : "BIH-CEI",
   "contact" : [{
     "name" : "BIH-CEI",

@@ -1,6 +1,6 @@
 # UKHD-AN Arztbesuche in den letzten 4 Wochen - PCOR-MII Implementation Guide v1.0.0
 
-## ValueSet: UKHD-AN Arztbesuche in den letzten 4 Wochen (Experimentell) 
+## ValueSet: UKHD-AN Arztbesuche in den letzten 4 Wochen 
 
  **References** 
 
@@ -40,8 +40,8 @@
   "version" : "1.0.0",
   "name" : "UkhdAnArztbesucheVS",
   "title" : "UKHD-AN Arztbesuche in den letzten 4 Wochen",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

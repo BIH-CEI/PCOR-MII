@@ -22,18 +22,20 @@ Vorgebauter HAPI FHIR Server mit MII PRO + PCOR-MII pre-loaded. Best für: Bundl
 
 ```
 flowchart LR
-    SIMPLIFIER[("Simplifier")] -->|"mii-pro@2027.0.0-ballot.2"| HAPI
+    PUB[("MII-PRO-Publikation")] -->|"mii-pro@2027.0.0-ballot.2"| HAPI
     REPO[("PCOR-MII Repo")] -->|"als Package"| HAPI
     HAPI_BASE["hapiproject/hapi:v8.12.0"] --> HAPI["PCOR-MII Container<br/>localhost:8097"]
     HAPI -->|"$validate, GET Questionnaire?…"| CLIENT["Implementierer"]
 
     style HAPI fill:#ffe1e1
-    style SIMPLIFIER fill:#e1f5ff
+    style PUB fill:#e1f5ff
     style REPO fill:#e1f5ff
 
 ```
 
 ```
+docker run -p 8097:8080 ghcr.io/bih-cei/pcor-mii-fhir-server:1.0.0   # fertiges Image (linux/amd64)
+# oder selbst bauen:
 docker compose -f docker/docker-compose.yml up --build
 curl http://localhost:8097/fhir/Questionnaire?_summary=true            # alle Definitionen
 curl http://localhost:8097/fhir/Questionnaire?url=…/mii-qst-pro-promis-16   # gezielt

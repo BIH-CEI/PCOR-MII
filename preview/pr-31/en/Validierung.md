@@ -52,6 +52,8 @@ curl -X POST http://localhost:8097/fhir/QuestionnaireResponse/\$validate \
 
 The reply is an `OperationOutcome` with a severity-tagged `issue` list. Good for iterative mapper development in a shell and quick round trips without a Java setup.
 
+Limit of the container: without a terminology server it does not check LOINC and SNOMED codes against the code system.
+
 #### B. HL7 validator CLI (for CI pipelines)
 
 The official Java validator. Preferable when your build system should not call HTTP endpoints.

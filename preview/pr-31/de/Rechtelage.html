@@ -246,9 +246,6 @@ a[name="test"] + h3 + div {
     <a href="Release-Notes.html">Release Notes</a>
   </li>
   <li>
-    <a href="Kommende-Aenderungen.html">Kommende Änderungen</a>
-  </li>
-  <li>
     <a href="artifacts.html">Artefakte</a>
   </li>
 </ul>
@@ -289,7 +286,7 @@ a[name="test"] + h3 + div {
 
             <a href="#bottom">Ende</a>
 
-          | <a href="Kommende-Aenderungen.html">weiter &gt;</a>
+          | <a href="Release-Notes.html">weiter &gt;</a>
 
           </span>
 
@@ -454,7 +451,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td><a href="UKHD-Zusatzitems.html">UKHD-Zusatzitems</a> (6 Bögen) und <code class="language-plaintext highlighter-rouge">UKHD-CTT</code></td>
       <td>in der DIZ-Liste <strong>nicht geführt</strong>; Herkunft des Wortlauts je Gruppe ungeklärt</td>
-      <td>vollständig, <code class="language-plaintext highlighter-rouge">status = draft</code>, <code class="language-plaintext highlighter-rouge">experimental = true</code>, <code class="language-plaintext highlighter-rouge">copyright</code> mit Vorbehalt — bewusste Projektentscheidung zur Erprobung</td>
+      <td>vollständig, <code class="language-plaintext highlighter-rouge">status = active</code> (seit 1.0.0), <code class="language-plaintext highlighter-rouge">copyright</code> mit Vorbehalt — bewusste Projektentscheidung</td>
       <td><a href="#standortgruppen">Standortgruppen</a></td>
     </tr>
     <tr>
@@ -582,7 +579,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Vorschlag: nicht pauschal zurückhalten, sondern zwei Sorten unterscheiden.</strong> <em>Triviale Faktenfragen</em> — Körpergewicht, AN-Subtyp, Medikamentenliste. „Wie viel wiegen Sie aktuell in kg?“ ist keine schutzfähige Schöpfung, und ohne den Wortlaut können die DIZ die Items nicht einheitlich implementieren. Diese 34 bleiben publiziert; dasselbe gilt für die MHH-Items in <a href="NTx-Instrumente.html">MHI-NTx und NTx-Verlaufsbefragung</a>. <em>Entworfene Item-Batterien</em> — <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> (6, Zeitangaben zu Kindheitstraumata), <code class="language-plaintext highlighter-rouge">UKHD-BI</code> (3, Körperbild), <code class="language-plaintext highlighter-rouge">UKHD-LE</code> (4, Lebensereignisse), <code class="language-plaintext highlighter-rouge">UKHD-ANB</code> (2), <code class="language-plaintext highlighter-rouge">UKHD-PT</code> (2), <code class="language-plaintext highlighter-rouge">UKHD-CT</code> (1), <code class="language-plaintext highlighter-rouge">UKHD-ND</code> (3), <code class="language-plaintext highlighter-rouge">UKHD_D</code> (2). Hier steckt Autorenschaft aus Heidelberg.</p>
 
-<p>Sieben dieser Gruppen sind modelliert — sechs als <strong>je ein eigenes Questionnaire</strong> (<a href="UKHD-Zusatzitems.html">UKHD-Zusatzitems</a>, ein Bogen je Dictionary-Gruppe nach der Standortgruppen-Ergänzung in ADR-011) und <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> im <a href="ACE.html">ACE</a>, der dadurch ein PCOR-MII-Komposit ist. Das ist eine <strong>bewusste Projektentscheidung zur Erprobung und keine Freigabe</strong>. Die Rechtefrage selbst ist präzisiert: Das <code class="language-plaintext highlighter-rouge">UKHD</code>-Präfix ist ein <strong>Zusammenstellungs-Etikett</strong> des Dictionary, keine Autorenschaftsangabe — die Handanweisung des Master-Excel definiert die <code class="language-plaintext highlighter-rouge">INSTRUMENT</code>-Spalte als Auswahl des Erhebungswerkzeugs durch die Standorte. Vor der Freigabefrage steht darum eine <strong>Herkunftsfrage</strong>: Woher stammt der Wortlaut je Gruppe — eigene Formulierung, klinikinterne Dokumentationsbögen oder ein publiziertes Instrument? Die Variablennamen geben Hinweise: Die meisten sind sprechende Studiendatenbank-Namen (<code class="language-plaintext highlighter-rouge">weight_discharge</code>, <code class="language-plaintext highlighter-rouge">life_event1_screening</code>), für solche Items ist das Risiko klein. Drei Gruppen tragen dagegen fremde, opake Kürzelschemata, die Signatur einer Fremdquelle: <code class="language-plaintext highlighter-rouge">bdkm15</code>/<code class="language-plaintext highlighter-rouge">bdkm16</code> (<a href="Questionnaire-UKHDPT.html">UKHD-PT</a>), <code class="language-plaintext highlighter-rouge">erwEV24</code>–<code class="language-plaintext highlighter-rouge">erwEV26</code> (<code class="language-plaintext highlighter-rouge">UKHD-BI</code>) und <code class="language-plaintext highlighter-rouge">edp1</code>–<code class="language-plaintext highlighter-rouge">edp11</code> (<a href="UKHD-EDP.html">UKHD-EDP</a>, siehe eigener Punkt). Alle Ressourcen tragen <code class="language-plaintext highlighter-rouge">status = draft</code>, <code class="language-plaintext highlighter-rouge">experimental = true</code> und ein <code class="language-plaintext highlighter-rouge">copyright</code>, das den Vorbehalt ausweist. Ergibt die Rückmeldung eine Einschränkung, wird <strong>je Gruppe</strong> auf metadata-only umgestellt (Muster <a href="WAI.html">WAI</a>); die Beispielantworten blieben davon unberührt, weil sie keine Itemtexte enthalten.</p>
+<p>Sieben dieser Gruppen sind modelliert — sechs als <strong>je ein eigenes Questionnaire</strong> (<a href="UKHD-Zusatzitems.html">UKHD-Zusatzitems</a>, ein Bogen je Dictionary-Gruppe nach der Standortgruppen-Ergänzung in ADR-011) und <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> im <a href="ACE.html">ACE</a>, der dadurch ein PCOR-MII-Komposit ist. Das ist eine <strong>bewusste Projektentscheidung zur Erprobung und keine Freigabe</strong>. Die Rechtefrage selbst ist präzisiert: Das <code class="language-plaintext highlighter-rouge">UKHD</code>-Präfix ist ein <strong>Zusammenstellungs-Etikett</strong> des Dictionary, keine Autorenschaftsangabe — die Handanweisung des Master-Excel definiert die <code class="language-plaintext highlighter-rouge">INSTRUMENT</code>-Spalte als Auswahl des Erhebungswerkzeugs durch die Standorte. Vor der Freigabefrage steht darum eine <strong>Herkunftsfrage</strong>: Woher stammt der Wortlaut je Gruppe — eigene Formulierung, klinikinterne Dokumentationsbögen oder ein publiziertes Instrument? Die Variablennamen geben Hinweise: Die meisten sind sprechende Studiendatenbank-Namen (<code class="language-plaintext highlighter-rouge">weight_discharge</code>, <code class="language-plaintext highlighter-rouge">life_event1_screening</code>), für solche Items ist das Risiko klein. Drei Gruppen tragen dagegen fremde, opake Kürzelschemata, die Signatur einer Fremdquelle: <code class="language-plaintext highlighter-rouge">bdkm15</code>/<code class="language-plaintext highlighter-rouge">bdkm16</code> (<a href="Questionnaire-UKHDPT.html">UKHD-PT</a>), <code class="language-plaintext highlighter-rouge">erwEV24</code>–<code class="language-plaintext highlighter-rouge">erwEV26</code> (<code class="language-plaintext highlighter-rouge">UKHD-BI</code>) und <code class="language-plaintext highlighter-rouge">edp1</code>–<code class="language-plaintext highlighter-rouge">edp11</code> (<a href="UKHD-EDP.html">UKHD-EDP</a>, siehe eigener Punkt). Alle Ressourcen tragen ein <code class="language-plaintext highlighter-rouge">copyright</code>, das den Vorbehalt ausweist; seit 1.0.0 stehen sie trotzdem auf <code class="language-plaintext highlighter-rouge">status = active</code> (Projektentscheidung 2026-12-07). Ergibt die Rückmeldung eine Einschränkung, wird <strong>je Gruppe</strong> auf metadata-only umgestellt (Muster <a href="WAI.html">WAI</a>); die Beispielantworten blieben davon unberührt, weil sie keine Itemtexte enthalten.</p>
 
 <p><code class="language-plaintext highlighter-rouge">UKHD-BI</code> ist bewusst nicht modelliert, und nicht aus Rechtegründen: Die Erhebung läuft noch nicht mit der visuellen Bildskala, und das Dictionary führt als Antwortoption nur einen Verweis auf einen Bilder-Reiter — ohne die Bildvorlage ist das Item nicht modellierbar, weil die Anker einer visuellen Skala hier der Messgegenstand sind und nicht Beschriftung.</p>
 
@@ -723,13 +720,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Hochsensible Inhalte:</strong> <a href="Questionnaire-UKHDLE.html">UKHD-LE</a> (Verlusterfahrungen, Missbrauch) und die im <a href="ACE.html">ACE</a> liegende Gruppe <code class="language-plaintext highlighter-rouge">UKHD-CTT</code> (Kindheitsbelastungen) brauchen wie der PHQ-SI eine Governance der Auswertung.</li>
 </ol>
 
-<p><a name="phq-sads"></a></p>
-
-<h4 id="phq-sads--unterschiedlicher-recall-bei-geteilten-items">PHQ-SADS — unterschiedlicher Recall bei geteilten Items</h4>
-<p><strong>Status:</strong> offen, <strong>Roadmap 2027 des MII-PRO-Moduls</strong> (Stand 2026-09-02) · <strong>Entscheidung:</strong> MII-PRO-Modul</p>
-
-<p>Der PHQ-SADS ist die gemeinsame Auswertung von PHQ-15, GAD-7 und PHQ-9. Im geteilten PHQ-D-Namespace sind das 31 Items, aber nur <strong>29 verschiedene <code class="language-plaintext highlighter-rouge">linkId</code>s</strong>: <code class="language-plaintext highlighter-rouge">phq-phq2c</code> (Schlafstörungen) und <code class="language-plaintext highlighter-rouge">phq-phq2d</code> (Müdigkeit) gehören zu PHQ-15 <strong>und</strong> PHQ-9. PHQ-15 hat einen 4-Wochen-Recall, PHQ-9 und GAD-7 einen 2-Wochen-Recall; das geteilte Item wird einmal beantwortet, fließt aber in zwei Scores mit unterschiedlichem Zeitbezug ein. Das ist auf Item-Ebene nicht lösbar und muss sich in der Score-Interpretation niederschlagen. Zuständig ist das MII-PRO-Modul, wo die PHQ-Questionnaires, der Namespace und die Score-<code class="language-plaintext highlighter-rouge">ObservationDefinition</code>s gepflegt werden; PCOR-MII dokumentiert den Konflikt im Abschnitt „PHQ-SADS“ der <a href="PHQ.html">PHQ-Übersicht</a> und übernimmt die Lösung, sobald sie upstream getroffen ist.</p>
-
 <h4 id="noch-nicht-modellierte-zeilen-des-erhebungsplans">Noch nicht modellierte Zeilen des Erhebungsplans</h4>
 
 <p>PROMIS NRS Pain Intensity 1a als Einzelinstrument (das Item steckt im PROMIS-29), die Summary-Scores PHS/PCS/MHS/MCS (Prio A, kein Artefakt), die PROMIS-16-Domänen-T-Scores (upstream Roadmap 2027), die UKE-Versorgungsitems in PSS und <code class="language-plaintext highlighter-rouge">UKHD-BI</code> in AN. Einzelheiten in den Tabellen der Use-Case-Seiten.</p>
@@ -768,7 +758,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
               </td>
               <td style="text-align:var(--ig-right);">&#xA0;
 
-                <a href="Kommende-Aenderungen.html">weiter &gt;</a>
+                <a href="Release-Notes.html">weiter &gt;</a>
 
               </td>
             </tr>
@@ -784,7 +774,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.bihealth.org/">BIH-CEI</a>.  
           Package pcor-mii#1.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-07 10:07:00 +0000">
+  <span title="2026-12-07 12:55:00 +0000">
     2026-12-07
   </span>
 

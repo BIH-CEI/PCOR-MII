@@ -246,9 +246,6 @@ a[name="test"] + h3 + div {
     <a href="Release-Notes.html">Release Notes</a>
   </li>
   <li>
-    <a href="Kommende-Aenderungen.html">Kommende Änderungen</a>
-  </li>
-  <li>
     <a href="artifacts.html">Artefakte</a>
   </li>
 </ul>
@@ -610,8 +607,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Ob PHQ-SADS und PHQ-4 zusätzlich als <strong>eigene abgeleitete Questionnaires</strong> ausgeprägt werden (Subset-Definition mit <code class="language-plaintext highlighter-rouge">derivedFrom</code> auf die drei Basis-Questionnaires, statt sie nur über <code class="language-plaintext highlighter-rouge">linkId</code>s auszuwerten), ist offen. Nötig ist es für die Erhebung nicht — beide sind über die vorhandenen Definitionen vollständig abgedeckt.</p>
 
-<p>Zu beachten: Der PHQ-15 hat einen <strong>4-Wochen-Recall</strong>, PHQ-9 und GAD-7 einen <strong>2-Wochen-Recall</strong>. Die beiden geteilten Items stehen im PHQ-15 damit unter einem anderen Zeitbezug als im PHQ-9 — bei gemeinsamer Erhebung ist festzulegen, welcher Recall gilt, und die Abweichung zu dokumentieren.</p>
-
 <p>Werden mehrere PHQ-Instrumente derselben Person verarbeitet und die QuestionnaireResponses allein über <code class="language-plaintext highlighter-rouge">item.linkId</code> zusammengeführt, kollidieren die geteilten Items. Bei getrennter Verarbeitung (Regelfall) hat der geteilte Namespace keine Auswirkung.</p>
 
 <h3 id="linkid-migration-phq-9-20264x--ab-202650">linkId-Migration PHQ-9 (2026.4.x → ab 2026.5.0)</h3>
@@ -807,7 +802,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.bihealth.org/">BIH-CEI</a>.  
           Package pcor-mii#1.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-07 10:07:00 +0000">
+  <span title="2026-12-07 12:55:00 +0000">
     2026-12-07
   </span>
 

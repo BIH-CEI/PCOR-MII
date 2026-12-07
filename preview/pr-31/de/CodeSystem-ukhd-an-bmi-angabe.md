@@ -1,6 +1,6 @@
 # UKHD-AN Niedrigster BMI — Angabe-Status (Codes) - PCOR-MII Implementation Guide v1.0.0
 
-## CodeSystem: UKHD-AN Niedrigster BMI — Angabe-Status (Codes) (Experimentell) 
+## CodeSystem: UKHD-AN Niedrigster BMI — Angabe-Status (Codes) 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -34,8 +34,8 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "version" : "1.0.0",
   "name" : "UkhdAnBmiAngabeCS",
   "title" : "UKHD-AN Niedrigster BMI — Angabe-Status (Codes)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

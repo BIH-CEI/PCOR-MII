@@ -79,8 +79,6 @@ Die drei Skalen umfassen zusammen **31 Items, aber nur 29 verschiedene `linkId`s
 
 Ob PHQ-SADS und PHQ-4 zusätzlich als **eigene abgeleitete Questionnaires** ausgeprägt werden (Subset-Definition mit `derivedFrom` auf die drei Basis-Questionnaires, statt sie nur über `linkId`s auszuwerten), ist offen. Nötig ist es für die Erhebung nicht — beide sind über die vorhandenen Definitionen vollständig abgedeckt.
 
-Zu beachten: Der PHQ-15 hat einen **4-Wochen-Recall**, PHQ-9 und GAD-7 einen **2-Wochen-Recall**. Die beiden geteilten Items stehen im PHQ-15 damit unter einem anderen Zeitbezug als im PHQ-9 — bei gemeinsamer Erhebung ist festzulegen, welcher Recall gilt, und die Abweichung zu dokumentieren.
-
 Werden mehrere PHQ-Instrumente derselben Person verarbeitet und die QuestionnaireResponses allein über `item.linkId` zusammengeführt, kollidieren die geteilten Items. Bei getrennter Verarbeitung (Regelfall) hat der geteilte Namespace keine Auswirkung.
 
 ### linkId-Migration PHQ-9 (2026.4.x → ab 2026.5.0)

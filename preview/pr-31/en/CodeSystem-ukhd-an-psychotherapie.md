@@ -1,6 +1,6 @@
 # UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell (Codes) - PCOR-MII Implementation Guide v1.0.0
 
-## CodeSystem: UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell (Codes) (Experimental) 
+## CodeSystem: UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell (Codes) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -34,8 +34,8 @@ This Code system is referenced in the definition of the following value sets:
   "version" : "1.0.0",
   "name" : "UkhdAnPsychotherapieCS",
   "title" : "UKHD-AN Psychotherapeutische Behandlung, frueher/aktuell (Codes)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

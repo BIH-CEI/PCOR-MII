@@ -246,9 +246,6 @@ a[name="test"] + h3 + div {
     <a href="Release-Notes.html">Release Notes</a>
   </li>
   <li>
-    <a href="Kommende-Aenderungen.html">Kommende Änderungen</a>
-  </li>
-  <li>
     <a href="artifacts.html">Artefakte</a>
   </li>
 </ul>
@@ -379,17 +376,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Vorgebauter HAPI FHIR Server mit MII PRO + PCOR-MII pre-loaded. Best für: Bundle gegen <code class="language-plaintext highlighter-rouge">$validate</code> prüfen, Definitionen ad-hoc per FHIR-API ziehen.</p>
 
 <pre><code class="language-mermaid">flowchart LR
-    SIMPLIFIER[("Simplifier")] --&gt;|"mii-pro@2027.0.0-ballot.2"| HAPI
+    PUB[("MII-PRO-Publikation")] --&gt;|"mii-pro@2027.0.0-ballot.2"| HAPI
     REPO[("PCOR-MII Repo")] --&gt;|"als Package"| HAPI
     HAPI_BASE["hapiproject/hapi:v8.12.0"] --&gt; HAPI["PCOR-MII Container&lt;br/&gt;localhost:8097"]
     HAPI --&gt;|"$validate, GET Questionnaire?…"| CLIENT["Implementierer"]
 
     style HAPI fill:#ffe1e1
-    style SIMPLIFIER fill:#e1f5ff
+    style PUB fill:#e1f5ff
     style REPO fill:#e1f5ff
 </code></pre>
 
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker compose <span class="nt">-f</span> docker/docker-compose.yml up <span class="nt">--build</span>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker run <span class="nt">-p</span> 8097:8080 ghcr.io/bih-cei/pcor-mii-fhir-server:1.0.0   <span class="c"># fertiges Image (linux/amd64)</span>
+<span class="c"># oder selbst bauen:</span>
+docker compose <span class="nt">-f</span> docker/docker-compose.yml up <span class="nt">--build</span>
 curl http://localhost:8097/fhir/Questionnaire?_summary<span class="o">=</span><span class="nb">true</span>            <span class="c"># alle Definitionen</span>
 curl http://localhost:8097/fhir/Questionnaire?url<span class="o">=</span>…/mii-qst-pro-promis-16   <span class="c"># gezielt</span>
 </code></pre></div></div>
@@ -527,7 +526,7 @@ curl http://localhost:8097/fhir/Questionnaire?url<span class="o">=</span>…/mii
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.bihealth.org/">BIH-CEI</a>.  
           Package pcor-mii#1.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-07 10:07:00 +0000">
+  <span title="2026-12-07 12:55:00 +0000">
     2026-12-07
   </span>
 

@@ -1,6 +1,6 @@
 # MHI-NTx Anzahl Spendernieren (Codes) - PCOR-MII Implementation Guide v1.0.0
 
-## CodeSystem: MHI-NTx Anzahl Spendernieren (Codes) (Experimentell) 
+## CodeSystem: MHI-NTx Anzahl Spendernieren (Codes) 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -34,8 +34,8 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "version" : "1.0.0",
   "name" : "MhiNtxSpendernierenCS",
   "title" : "MHI-NTx Anzahl Spendernieren (Codes)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

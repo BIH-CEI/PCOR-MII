@@ -1,6 +1,6 @@
 # NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation (Codes) - PCOR-MII Implementation Guide v1.0.0
 
-## CodeSystem: NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation (Codes) (Experimental) 
+## CodeSystem: NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation (Codes) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -34,8 +34,8 @@ This Code system is referenced in the definition of the following value sets:
   "version" : "1.0.0",
   "name" : "MhhNierenersatzCS",
   "title" : "NTx-Verlaufsbefragung Nierenersatztherapie vor Transplantation (Codes)",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{

@@ -1,6 +1,6 @@
 # MHI-NTx Anzahl Spendernieren - PCOR-MII Implementation Guide v1.0.0
 
-## ValueSet: MHI-NTx Anzahl Spendernieren (Experimentell) 
+## ValueSet: MHI-NTx Anzahl Spendernieren 
 
  **References** 
 
@@ -40,8 +40,8 @@
   "version" : "1.0.0",
   "name" : "MhiNtxSpendernierenVS",
   "title" : "MHI-NTx Anzahl Spendernieren",
-  "status" : "draft",
-  "experimental" : true,
+  "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-07",
   "publisher" : "BIH-CEI",
   "contact" : [{
