@@ -1,4 +1,4 @@
-This page collects **every example of the IG in one place**: three synthetic example patients, four visit bundles and 45 example responses. The use-case pages [PSS](PSS.html), [AN](AN.html) and [NTx](NTx.html) point here; their tables name, per questionnaire, the example response that exercises it.
+This page collects **every example of the IG in one place**: three synthetic example patients, four visit bundles, 46 example responses and three generated test cases. The use-case pages [PSS](PSS.html), [AN](AN.html) and [NTx](NTx.html) point here; their tables name, per questionnaire, the example response that exercises it.
 
 The examples are not unconnected test data but **coherent data sets**: every response belongs to one person and one assessment visit, and the answer values are coordinated, not rolled. What is not collected at a visit is **absent** from its bundle rather than present but empty — that is how the `TIMING` column of the Item Level Dictionary becomes visible, which is deliberately not modelled in the questionnaires.
 
@@ -20,7 +20,7 @@ One `Bundle` of type `collection` per assessment visit, with the patient resourc
 |---|---|---|--:|---|
 | [AN — initial](Bundle-pcor-mii-exa-bundle-an-initial.html) | AN | 2026-06-18 | 13 | DEM, MHI, the five AN instruments and five UKHD questionnaires; UKHD-ND is deliberately absent because none of its items is collected at the initial visit |
 | [AN — monitoring](Bundle-pcor-mii-exa-bundle-an-monitoring.html) | AN | 2026-07-30 | 10 | nine follow-up responses six weeks later, slightly improved, not remitted: ERQ-6, EDE-Q6, ANSOCQ-2, SSUK-2, UKHD-PT (only `bdkm16`), UKHD-CT, UKHD-LE, the **first UKHD-ND response** and the metadata-only response to UKHD-EDP. ACE, UKHD-ANB, UKHD-D and `bdkm15` are initial items and are not repeated |
-| [PSS — screening](Bundle-pcor-mii-exa-bundle-pss-screening.html) | PSS | 2026-06-25 | 21 | the complete PSS battery: DEM, MHI, OPD-SFK, GSLTPAQ, EXPECT, IPQ-S, WAI and PHQ-D panic block as PCOR-MII questionnaires plus twelve responses to MII PRO questionnaires (PHQ-9, GAD-7, PHQ-15, SSD-12, WHODAS-12, EURONET-SOMA, WI-7, SCOFF, ISR-Z, PC-PTSD, PROMIS-16, PROMIS Cognitive Function). The full PHQ-9 is answered because the screening visit is an on-site visit with an immediate physician contact |
+| [PSS — screening](Bundle-pcor-mii-exa-bundle-pss-screening.html) | PSS | 2026-06-25 | 22 | the complete PSS battery: DEM, MHI, OPD-SFK, GSLTPAQ, EXPECT, IPQ-S, WAI, PHQ-D panic block and PROMIS-GH as PCOR-MII questionnaires plus twelve responses to MII PRO questionnaires (PHQ-9, GAD-7, PHQ-15, SSD-12, WHODAS-12, EURONET-SOMA, WI-7, SCOFF, ISR-Z, PC-PTSD, PROMIS-16, PROMIS Cognitive Function). The full PHQ-9 is answered because the screening visit is an on-site visit with an immediate physician contact |
 | [NTx — initial assessment](Bundle-pcor-mii-exa-bundle-ntx-erstbefragung.html) | NTx | 2026-10-06 | 5 | MHI-NTx (screening), NTx follow-up questionnaire and the two **metadata-only responses** to BAASIS and MTSOSD-R59 (only `linkId`s and codes, no wording) |
 
 The responses to MII PRO questionnaires are JSON files under `input/examples/` and reference the upstream canonicals with the version pin `|2027.0.0-ballot.2`; the responses to PCOR-MII questionnaires are FHIR Shorthand instances with the pin `|0.9.0`. Both forms sit side by side in the bundle.
@@ -72,6 +72,7 @@ The **Shows** column names what the response demonstrates beyond mere validity. 
 | [IPQSResponse](QuestionnaireResponse-IPQSResponse.html) | [IPQS](Questionnaire-IPQS.html) | open causal question as free text |
 | [WAIResponse](QuestionnaireResponse-WAIResponse.html) | [WAI](Questionnaire-WAI.html) | response to the metadata-only questionnaire WAI (6/10) |
 | [PHQPANIKResponse](QuestionnaireResponse-PHQPANIKResponse.html) | [PHQPANIK](Questionnaire-PHQPANIK.html) | panic block with skip rule: `phq-phq3a` affirmed, so the follow-up items are enabled and answered (3b yes, 3c no, 3d yes); the excerpt on [Implementation](Implementation.html) is taken from here |
+| [PROMISGHResponse](QuestionnaireResponse-PROMISGHResponse.html) | [PROMISGH](Questionnaire-PROMISGH.html) | general health "Fair", quality of life "Good" — two different values so that swapped items show up; no score, because GPH/GMH need four items each of the GH-10 |
 | [PHQ-9](QuestionnaireResponse-pcor-mii-exa-pss-phq-9-response.html) | MII PRO | full PHQ-9 (PHQ-8 = 9 plus the suicidality item), permissible only at the on-site visit |
 | [GAD-7](QuestionnaireResponse-pcor-mii-exa-pss-gad-7-response.html) | MII PRO | GAD-7 = 7 |
 | [PHQ-15](QuestionnaireResponse-pcor-mii-exa-pss-phq-15-response.html) | MII PRO | PHQ-15 = 12, displays from the German designations of the module CodeSystem |
@@ -95,6 +96,20 @@ The **Shows** column names what the response demonstrates beyond mere validity. 
 | [MTSOSDR59Response](QuestionnaireResponse-MTSOSDR59Response.html) | [MTSOSDR59](Questionnaire-MTSOSDR59.html) | eleven symptoms present, distress only there; tremor and diarrhoea most distressing; no free-text symptoms |
 
 The responses to BAASIS and MTSOSD-R59 carry only `linkId`s and codes, no wording — exactly as responses to licensed questionnaires arrive in exchange ([ADR-014](Designentscheidungen.html)).
+
+<a name="tests"></a>
+
+### Test cases
+
+[PROMIS-GH](Questionnaire-PROMISGH.html) has tests following the pattern of the MII PRO module. One case file (`scripts/data/test-cases/promis-gh-cases.json`) is the single source. From it, `scripts/generate-promis-gh-tests.py` generates three fixtures and the TestScript [promis-gh](TestScript-promis-gh.html).
+
+| Layer | What runs | Where |
+|---|---|---|
+| Definition | The subset against the GH-10 of the MII PRO module (`mii-qst-pro-promis-global-health`): `derivedFrom` pin, LOINC codes, German wording, answer scale with order and weights, test cases and all example responses | `scripts/check-promis-gh.py` (CI) |
+| Fixtures | floor, ceiling, asymmetric: [promis-gh-floor](QuestionnaireResponse-promis-gh-floor.html), [promis-gh-ceil](QuestionnaireResponse-promis-gh-ceil.html), [promis-gh-asym](QuestionnaireResponse-promis-gh-asym.html) | validated by the IG Publisher on every build |
+| Server | per case `$validate` without errors and `create` | [TestScript promis-gh](TestScript-promis-gh.html), runnable with [AEGIS Touchstone](https://touchstone.aegis.net/) or the [testscript-engine](https://github.com/fhir-crucible/testscript-engine); not yet in CI |
+
+There is no score. The case file therefore records the expected weight per answer from the upstream definition.
 
 ### Validation status
 

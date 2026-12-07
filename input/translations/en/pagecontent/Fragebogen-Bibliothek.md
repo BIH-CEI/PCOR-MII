@@ -47,7 +47,7 @@ Sorted project-wide collective questionnaires first, then by use-case breadth. �
 
 ### Example patients and bundles
 
-Three synthetic example patients (AN, PSS, NTx), four visit bundles and 45 example responses are described on the [Examples](Beispiele.html) page — with profile, visit, bundle contents and what each response demonstrates. The tables above list the example response per questionnaire.
+Three synthetic example patients (AN, PSS, NTx), four visit bundles and 46 example responses are described on the [Examples](Beispiele.html) page — with profile, visit, bundle contents and what each response demonstrates. The tables above list the example response per questionnaire.
 
 <a name="use-cases"></a>
 
