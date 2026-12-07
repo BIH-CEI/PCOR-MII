@@ -198,13 +198,6 @@ Beim Modellieren der [UKHD-Zusatzitems](UKHD-Zusatzitems.html) sind Auffälligke
 8. **`UKHD-D` überschneidet sich mit dem [MHI](MHI.html).** Dort erheben `CPCOR-DIAG` und `GIPS13` kodiert, was hier als Freitext erhoben wird. Welche Darstellung für die Auswertung maßgeblich ist, ist fachlich zu klären.
 9. **Hochsensible Inhalte:** [UKHD-LE](Questionnaire-UKHDLE.html) (Verlusterfahrungen, Missbrauch) und die im [ACE](ACE.html) liegende Gruppe `UKHD-CTT` (Kindheitsbelastungen) brauchen wie der PHQ-SI eine Governance der Auswertung.
 
-<a name="phq-sads"></a>
-
-#### PHQ-SADS — unterschiedlicher Recall bei geteilten Items
-**Status:** offen, **Roadmap 2027 des MII-PRO-Moduls** (Stand 2026-09-02) · **Entscheidung:** MII-PRO-Modul
-
-Der PHQ-SADS ist die gemeinsame Auswertung von PHQ-15, GAD-7 und PHQ-9. Im geteilten PHQ-D-Namespace sind das 31 Items, aber nur **29 verschiedene `linkId`s**: `phq-phq2c` (Schlafstörungen) und `phq-phq2d` (Müdigkeit) gehören zu PHQ-15 **und** PHQ-9. PHQ-15 hat einen 4-Wochen-Recall, PHQ-9 und GAD-7 einen 2-Wochen-Recall; das geteilte Item wird einmal beantwortet, fließt aber in zwei Scores mit unterschiedlichem Zeitbezug ein. Das ist auf Item-Ebene nicht lösbar und muss sich in der Score-Interpretation niederschlagen. Zuständig ist das MII-PRO-Modul, wo die PHQ-Questionnaires, der Namespace und die Score-`ObservationDefinition`s gepflegt werden; PCOR-MII dokumentiert den Konflikt im Abschnitt „PHQ-SADS“ der [PHQ-Übersicht](PHQ.html) und übernimmt die Lösung, sobald sie upstream getroffen ist.
-
 #### Noch nicht modellierte Zeilen des Erhebungsplans
 
 PROMIS NRS Pain Intensity 1a als Einzelinstrument (das Item steckt im PROMIS-29), die Summary-Scores PHS/PCS/MHS/MCS (Prio A, kein Artefakt), die PROMIS-16-Domänen-T-Scores (upstream Roadmap 2027), die UKE-Versorgungsitems in PSS und `UKHD-BI` in AN. Einzelheiten in den Tabellen der Use-Case-Seiten.

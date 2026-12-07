@@ -191,13 +191,6 @@ While modelling the [UKHD supplementary items](UKHD-Zusatzitems.html), issues su
 8. **`UKHD-D` overlaps with the [MHI](MHI.html).** There `CPCOR-DIAG` and `GIPS13` collect as codes what is collected here as free text. Which representation is authoritative for the analysis is to be settled clinically.
 9. **Highly sensitive content:** [UKHD-LE](Questionnaire-UKHDLE.html) (loss experiences, abuse) and the group `UKHD-CTT` inside the [ACE](ACE.html) (childhood adversity) need, like the PHQ-SI, a governance of the evaluation.
 
-<a name="phq-sads"></a>
-
-#### PHQ-SADS — different recall for shared items
-**Status:** open, **MII PRO module roadmap 2027** (as of 2026-09-02) · **Decision:** MII PRO module
-
-The PHQ-SADS is the joint evaluation of PHQ-15, GAD-7 and PHQ-9. In the shared PHQ-D namespace these are 31 items but only **29 distinct `linkId`s**: `phq-phq2c` (sleep problems) and `phq-phq2d` (tiredness) belong to PHQ-15 **and** PHQ-9. PHQ-15 has a 4-week recall, PHQ-9 and GAD-7 a 2-week recall; the shared item is answered once but enters two scores with different time references. This cannot be solved at item level and must be reflected in the score interpretation. Responsible is the MII PRO module, where the PHQ questionnaires, the namespace and the score `ObservationDefinition`s are maintained; PCOR-MII documents the conflict in the "PHQ-SADS" section of the [PHQ overview](PHQ.html) and adopts the solution once it is taken upstream.
-
 #### Rows of the collection plan not yet modelled
 
 PROMIS NRS Pain Intensity 1a as a stand-alone instrument (the item is inside PROMIS-29), the summary scores PHS/PCS/MHS/MCS (priority A, no artefact), the PROMIS-16 domain T-scores (upstream roadmap 2027), the UKE healthcare-utilisation items in PSS and `UKHD-BI` in AN. Details in the tables of the use-case pages.
