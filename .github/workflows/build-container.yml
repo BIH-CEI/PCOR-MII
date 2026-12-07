@@ -8,12 +8,14 @@ on:
       - "input/fsh/**"
       - "sushi-config.yaml"
       - "docker/**"
+      - "scripts/container-*.sh"
       - ".github/workflows/build-container.yml"
   pull_request:
     paths:
       - "input/fsh/**"
       - "sushi-config.yaml"
       - "docker/**"
+      - "scripts/container-*.sh"
       - ".github/workflows/build-container.yml"
   workflow_dispatch:
 
@@ -65,24 +67,18 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
-          build-args: |
-            MII_PRO_VERSION=2026.4.1
+          # MII_PRO_VERSION kommt aus dem Dockerfile-Default (passend zu application.yaml)
 
-      - name: Smoke test (only on PR, no push)
+      - name: SUSHI (Beispielantworten für den Smoke-Test)
+        if: github.event_name == 'pull_request'
+        run: npm install -g fsh-sushi && sushi .
+
+      - name: Smoke test (only on PR, no push) — dieselben Prüfungen wie lokal
         if: github.event_name == 'pull_request'
         run: |
-          docker build --build-arg MII_PRO_VERSION=2026.4.1 -t pcor-mii-fhir-server:test -f docker/Dockerfile .
-          # Container starten, auf /fhir/metadata warten, dann clean
-          docker run -d --name pcor-mii-test -p 8080:8080 pcor-mii-fhir-server:test
-          for i in $(seq 1 30); do
-            if curl -sf http://localhost:8080/fhir/metadata > /dev/null; then
-              echo "Server up after $i × 5s"
-              break
-            fi
-            sleep 5
-          done
-          # Check: ist mii-qst-pro-promis-16 vorgeladen?
-          curl -s "http://localhost:8080/fhir/Questionnaire?url=https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-16&_summary=count" | \
-            jq -e '.total >= 1' && echo "✓ PROMIS-16 loaded"
-          docker logs pcor-mii-test | tail -50
+          docker build -t pcor-mii-fhir-server:test -f docker/Dockerfile --load .
+          docker run -d --name pcor-mii-test -p 8097:8080 pcor-mii-fhir-server:test
+          rc=0; scripts/container-checks.sh http://localhost:8097/fhir || rc=$?
+          docker logs pcor-mii-test 2>&1 | tail -40
           docker stop pcor-mii-test
+          exit $rc

@@ -2,7 +2,9 @@
   "name": "pcor-mii",
   "version": "1.0.0",
   "description": "PCOR-MII Implementation Guide — referenziert das MII PRO-Modul und ergänzt eigene Definitionen für die Patient Centered Outcomes Research within MII.",
-  "fhirVersions": ["4.0.1"],
+  "fhirVersions": [
+    "4.0.1"
+  ],
   "type": "IG",
   "license": "CC-BY-4.0",
   "canonical": "https://bih-cei.github.io/PCOR-MII",
@@ -10,6 +12,7 @@
   "author": "BIH-CEI",
   "dependencies": {
     "de.medizininformatikinitiative.kerndatensatz.pros": "2027.0.0-ballot.2",
-    "hl7.fhir.uv.sdc": "4.0.0"
+    "hl7.fhir.uv.sdc": "4.0.0",
+    "hl7.fhir.uv.crmi": "2.0.0"
   }
 }
